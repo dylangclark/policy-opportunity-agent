@@ -1,6 +1,52 @@
 {
-  "changes": [],
-  "generated_at": "2026-11-28T19:17:41.273056+00:00",
-  "run_id": "20261128T191741Z-4a44a1d0",
+  "changes": [
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-11-29T07:20:33.256393Z",
+      "event_id": "bcuc-proceedings:418cc53078ad4e6c7eae",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Optional Fixed Bill Plus Rate — A-4: BCUC Information Request No. 1 to BC Hydro"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-11-29T07:20:33.256393Z",
+      "event_id": "bcuc-proceedings:df56f6b6aecae18368c4",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "FAES-KVULP CPCN for the Kwasen Village District TES — B-5: FAES-KVULP submitting confirmation of social media reminder posts in compliance with G-230-26"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-11-29T07:20:33.256393Z",
+      "event_id": "bcuc-proceedings:b86f86a472a768fd7cdd",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "FEI Section 71 BPA Amending Agreements CFR Credits — B-3-1: Replaced by Exhibit B-4-1"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-11-29T07:20:33.256393Z",
+      "event_id": "bcuc-proceedings:19a976b4f74e4d9d86e3",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "FEI Section 71 BPA Amending Agreements CFR Credits — B-3: Replaced by Exhibit B-4"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-11-29T07:20:33.256393Z",
+      "event_id": "boc-speeches:a1a82447eeeb63f2eec4",
+      "schema_version": "1.0",
+      "source_id": "boc-speeches",
+      "title": "John Kuszczak Memorial Lecture 2026"
+    }
+  ],
+  "generated_at": "2026-11-29T07:20:33.256393+00:00",
+  "run_id": "20261129T072033Z-9ed1960e",
   "schema_version": "1.0"
 }
