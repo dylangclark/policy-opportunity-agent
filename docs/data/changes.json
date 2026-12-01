@@ -3,277 +3,405 @@
     {
       "change_type": "changed",
       "changed_fields": [
-        "description",
-        "identifiers",
+        "published_at",
         "content_hash"
       ],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "iaac-major-projects:b437cebb59e4d5e35bda",
-      "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Lazy Head Marine Terminal Project: — The public comment period on the summary of the Initial Project Description closed on November 23, 2026."
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-key-indicators:44cac339bca2b045a624",
-      "schema_version": "1.0",
-      "source_id": "statcan-key-indicators",
-      "title": "Gross domestic product by industry"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "description",
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-key-indicators:268ea622f5da062e0148",
-      "schema_version": "1.0",
-      "source_id": "statcan-key-indicators",
-      "title": "Gross domestic product, income and expenditure"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "bcuc-proceedings:d615dee475d05f07f2f2",
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:0b07b5f68b12ea028893",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "Big White Fiscal 2027 to 2031 Permanent Rates — G-257-26: Docket filing"
+      "title": "BC Hydro Site C Reporting — F2016: Docket filing"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "published_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:3a7067a946b1a1760a11",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Site C Reporting — F2018: Docket filing"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "published_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:92768c4c8dd38a44b028",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Site C Reporting — F2019: Docket filing"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "published_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:a34ac3e92421c6e92103",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Site C Reporting — July-11: Docket filing"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "published_at",
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:08230a09d7583a6d414d",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Site C Reporting — July-1: Docket filing"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "published_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:d2a9ce267862c4add24b",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Site C Reporting — July-2015: Docket filing"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "published_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:8975446a6018674b0a38",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Site C Reporting — July-31: Docket filing"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "published_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:3fd9cd319d18915f594a",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Site C Reporting — June-10: Docket filing"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "published_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:f95c3bc55a218a86053b",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Site C Reporting — June-16: Docket filing"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "published_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:31a20cc4ea070e3fc8f1",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Site C Reporting — June-18: Docket filing"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "published_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:9d8d8bbcd1154182fdbf",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Site C Reporting — June-2017: Docket filing"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "published_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:8eb8cccf124ac0bbb67f",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Site C Reporting — June-2019: Docket filing"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "published_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:94933fb4a4a58029394b",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Site C Reporting — June-2021: Docket filing"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "published_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:fa1f96d2b6befdd6de53",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Site C Reporting — June-22: Docket filing"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "published_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:0f90c09e0c07cfa63f1e",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Site C Reporting — June-23: Docket filing"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "published_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:29caf869b4652250056d",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Site C Reporting — June-29: Docket filing"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "published_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:96b1dbc00a4918a84f9d",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Site C Reporting — June-30: Docket filing"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "published_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:7be170cbe2f6fdda1de3",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Site C Reporting — June-5: Docket filing"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "published_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:46f23db9e1c8e7d458ce",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Site C Reporting — May-21: Docket filing"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "finance-canada-news:2165a16aefd454d06a62",
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:61099dc540401afe1671",
       "schema_version": "1.0",
-      "source_id": "finance-canada-news",
-      "title": "Minister Champagne signs the Articles of Agreement to establish the DSRB and strengthens economic ties with Europe"
+      "source_id": "bcuc-proceedings",
+      "title": "FBC 2027 Annual Review of Rates — G-259-26: Docket filing"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "gazette-part-i:e46ea2e26b581bbd3812",
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bcuc-proceedings:0a5e1b8079bccaf7b9c2",
       "schema_version": "1.0",
-      "source_id": "gazette-part-i",
-      "title": "Canada Gazette - Part I, November 30, 2026, volume 160, extra number 9"
+      "source_id": "bcuc-proceedings",
+      "title": "FEI 2027 Annual Review of Delivery Rates — G-258-26: Docket filing"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:05e87e11eeeae9273ea4",
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "cer-news:64a375e1ae23b70d5aff",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Census of Environment: Marine and terrestrial conserved area"
+      "source_id": "cer-news",
+      "title": "Correspondence - CER CEO response to letter from the Minister Energy and Natural Resources on Getting Major Projects Built in Canada"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:0d5e1768424e5c00ffbd",
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "house-committee-reports:1a2f8d9951fff48267dc",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Couriers and Messengers Services Price Index, <span class=\"refper\">October 2026</span>"
+      "source_id": "house-committee-reports",
+      "title": "Committee report presented: CIMM — Beyond Numbers: Rethinking Canada’s Immigration System"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:7f01d1d66c6375ea6b6e",
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "house-committee-reports:22c1acb313a559af4ff2",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Energy statistics, <span class=\"refper\">September 2026</span>"
+      "source_id": "house-committee-reports",
+      "title": "Committee report presented: HUMA — Bill C-266, An Act to establish a national framework respecting skilled trades and labour mobility"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:5ec13c57c1b1d40434a1",
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "house-committee-reports:6659a13414d826d59e3d",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "For-hire Motor Carrier Freight Services Price Index, <span class=\"refper\">third quarter 2026</span>"
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: PROC — The Impact Of U.S. Tariffs on the Tool, Die, Mould and Metallurgical Manufacturing Industries in Canada"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:9127a9bf724670fd6f0c",
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "house-committee-reports:f331ad5dbbe5ba8b6705",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Gross domestic product by industry, <span class=\"refper\">September 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:c1782eb92f296de6c287",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Gross domestic product, income and expenditure, <span class=\"refper\">third quarter 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:ae9a5c12bce82373b34e",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "National Travel Survey and Visitor Travel Survey, <span class=\"refper\">second quarter 2026</span>"
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: SRSR — Bill C-244, An Act to amend the Canadian Environmental Protection Act, 1999 and the Wrecked, Abandoned or Hazardous Vessels Act"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "bc-regulations:59bcea29fa850a4650f7",
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bc-legal-orders:84d1878394a4546f5d00",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Ministerial Order 317: WATER, LAND AND RESOURCE STEWARDSHIP Ministry of Lands, Parks and Housing, s. 9 (1) The described Crown land shall be disposed of under section 9 of the Ministry of Lands, Parks..."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bc-legal-orders:b42cb22a845fbfa3275c",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Ministerial Order 318: WATER, LAND AND RESOURCE STEWARDSHIP Ministry of Lands, Parks and Housing, s. 9 (1) (a) 1. MO 237/2023, dated August 10, 2023, is repealed. 2. The disposition of the described C..."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bc-legal-orders:e81847d36e80a221f0b9",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Ministerial Order 322: HEALTH Emergency Health Services, s. 2 Douglas Alan LePard is designated as Chair of the British Columbia Emergency Health Services for a term ending December 31, 2026."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bc-legal-orders:7c615d199816c53a579d",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Ministerial Order 324: HEALTH Pharmaceutical Services, Drug Price Regulation, s. 14 (1) Effective September 3, 2026, MO 61/2017 is amended in Schedule 4 — Provisional Drugs by adding the drugs listed..."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bc-legal-orders:01b0b80b652440638ab6",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 388: Constitution, ss. 10, 13 and 14 Appendices A and B of OIC 596/2024 are amended as described. [re: duties, powers and functions of the Minister of Finance respecting the Innovati..."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "bc-regulations:772ad91a99ba6b522211",
       "schema_version": "1.0",
       "source_id": "bc-regulations",
-      "title": "M374/2026 Amends B.C. Reg. 2/2012 — British Columbia Teachers’ Council Regulation 165/2026 October 15, 2026"
+      "title": "357/2026 Amends B.C. Reg. 143/2026 — Residential Tenancy (Supportive Housing) Regulation, effective December 1, 2026 144/2026 July 23, 2026"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:443644ec0602fc5fc569",
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "finance-canada-news:4197cfb50c131da11855",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Aircraft movement statistics, <span class=\"refper\">August 2026</span>"
+      "source_id": "finance-canada-news",
+      "title": "Parliamentary Secretary Turnbull to attend APEC Finance Ministers’ Meeting in Hong Kong, advance Canada's diversification and multilateral agenda"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:6778cd3fd00cb995acf5",
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "house-committee-reports:db12f6c05b73b2bc4a5c",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Building construction price indexes, <span class=\"refper\">third quarter 2026</span>"
+      "source_id": "house-committee-reports",
+      "title": "Committee report presented: INAN — Beyond Enforcement: Supporting Indigenous-Led Public Safety and Well-being Initiatives"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:c0649b86a9e6aeb89d83",
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "house-committee-reports:ff6c30aa2253874d4bb6",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Canada's Core Public Infrastructure Survey, <span class=\"refper\">2024</span>"
+      "source_id": "house-committee-reports",
+      "title": "Committee report presented: INAN — Collaborative Approaches to Enforcement of Laws in Indigenous Communities"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:f5896e4e963ed3498361",
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "house-committee-reports:0e9e47a299c8b19b81e9",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Canadian Coroner and Medical Examiner Database, <span class=\"refper\">January 2006 to June 2026</span>"
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: HESA — Bill C-38, An Act to amend the Excise Tax Act (extension of the federal fuel excise tax relief)"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:13e859bbd8b74a285fb4",
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "house-committee-reports:7db6f0682d819fef453c",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Couriers and Messengers Services Price Index, <span class=\"refper\">September 2026</span>"
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: HUMA — Structural Challenges in Canada's Beef and Pork Supply Chains: Toward Greater Food Sovereignty"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:b5279bbf6630d9c58cab",
+      "detected_at": "2026-12-01T07:23:23.843680Z",
+      "event_id": "house-committee-reports:b77ad6a994918d8d8794",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Data availability: Life expectancy by health region and peer group, <span class=\"refper\">2023 boundaries and names</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:dc664986b4d5c06e639e",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Energy statistics, <span class=\"refper\">August 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:d01e7f4c228fcf8160aa",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Food services and drinking places, <span class=\"refper\">August 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:104a1ff81af438d6e578",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Freight Rail Services Price Index, <span class=\"refper\">October 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:6b8971ff497dc4d5d2a5",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Gross domestic product by industry, <span class=\"refper\">August 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:65a97fc23f0ccb15f249",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Monthly estimates of business openings and closures, <span class=\"refper\">July 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:87229376599a75f3b380",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Payroll employment, earnings and hours, and job vacancies, <span class=\"refper\">August 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:66983d47a5afb1da3bfd",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Poultry and egg statistics, <span class=\"refper\">October 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-daily:3390186a14e9c7a4f469",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Screened passenger traffic at Canadian airports, <span class=\"refper\">September 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-11-30T19:23:36.475657Z",
-      "event_id": "statcan-key-indicators:3ffb3f69ec45e93f278e",
-      "schema_version": "1.0",
-      "source_id": "statcan-key-indicators",
-      "title": "Consumer Price Index"
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: JUST — Proposals from the House of Commons Standing Committee on Official Languages Regarding the Draft Proposed Regulations Under Part VII of the Official Languages Act"
     }
   ],
-  "generated_at": "2026-11-30T19:23:36.475657+00:00",
-  "run_id": "20261130T192336Z-08649a01",
+  "generated_at": "2026-12-01T07:23:23.843680+00:00",
+  "run_id": "20261201T072323Z-0d03c96d",
   "schema_version": "1.0"
 }
