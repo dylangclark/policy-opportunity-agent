@@ -3,266 +3,41 @@
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "bcuc-deadlines:96e95822e4a7440b5a0d",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Utilities Commission — Metergy Solutions Inc. Status as a Public Utility — BCUC Information Request (IR) No. 2 to Metergy"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "bcuc-deadlines:677fec3c572c0239b3da",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Utilities Commission — Metergy Solutions Inc. Status as a Public Utility — Letters of comment deadline"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "bcuc-deadlines:ed0706290e6865311e15",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Utilities Commission — Metergy Solutions Inc. Status as a Public Utility — Metergy responses to BCUC IR No. 2"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "bcuc-deadlines:ebe76f7822aed7af67b6",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Utilities Commission — Metergy Solutions Inc. Status as a Public Utility — Metergy responses to letters of comment and final argument"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "bcuc-deadlines:b29dc1e04a304ab49075",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Utilities Commission — Metergy Solutions Inc. Status as a Public Utility — Metergy to post further revised Public Notice"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "bcuc-deadlines:5d7e072e8e6f799ad7be",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Utilities Commission — Metergy Solutions Inc. Status as a Public Utility — Metergy to provide confirmation of compliance with further revised Public Notice requirements"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "bcuc-proceedings:d803072db447b25247a0",
+      "detected_at": "2026-12-02T07:16:55.698226Z",
+      "event_id": "bcuc-proceedings:05701b74602ce89e9a7d",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — A-7: Order G-260-26 amending the regulatory timetable and Public Notice"
+      "title": "Wesgroup SV Acquisition of a Reviewable Interest in RDE — B-4: Wesgroup SV submitting response to BCUC Information Request No. 1"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "bcuc-proceedings:867fc982435c40f9ecfd",
+      "detected_at": "2026-12-02T07:16:55.698226Z",
+      "event_id": "finance-canada-news:96c3f928bddc42740384",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — BCUC Information Request (IR) No. 2 to Metergy"
+      "source_id": "finance-canada-news",
+      "title": "Remarks by the Honourable François-Philippe Champagne, Minister of Finance and National Revenue of Canada on the signing of the founding Articles of Agreement of the Defence, Security and Resilience Bank"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "bcuc-proceedings:b994958e983372599d68",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — D-33: GREWAL, V. (GREWAL) – Letter of Comment"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "bcuc-proceedings:008c1e9aeb9e45db00ca",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — Letters of comment deadline"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "bcuc-proceedings:47167a8843f04e5d7287",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — Metergy responses to BCUC IR No. 2"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "bcuc-proceedings:61e0e28b9a2166d40296",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — Metergy responses to letters of comment and final argument"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "bcuc-proceedings:0fbf3f88291f1f12c775",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — Metergy to post further revised Public Notice"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "bcuc-proceedings:3596a71516afff63cfdf",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — Metergy to provide confirmation of compliance with further revised Public Notice requirements"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "boc-press-releases:8ed9187788654771cc22",
-      "schema_version": "1.0",
-      "source_id": "boc-press-releases",
-      "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "house-committee-reports:00aaab6663247fac7f41",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Committee report presented: HESA — Review of the Governor in Council’s and the Minister’s Exercise of Their Powers and Performance of Their Duties and Functions Under the Building Canada Act"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "house-committee-reports:dc7add722fa5e0fcbd80",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Committee report presented: HUMA — Bill S-233, An Act to amend the Criminal Code (assault against persons who provide health services and first responders)"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "house-committee-reports:e94243617e776e66c8c1",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: LANG — Proposals from the House of Commons Standing Committee on Official Languages Regarding the Draft Proposed Regulations Under Part VII of the Official Languages Act"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "iaac-major-projects:460a663f9b7136a67626",
+      "detected_at": "2026-12-02T07:16:55.698226Z",
+      "event_id": "iaac-major-projects:313aa93a456b275fef60",
       "schema_version": "1.0",
       "source_id": "iaac-major-projects",
-      "title": "Troilus Mining Project: — The Impact Assessment Agency of Canada has extended the time limit for Troilus Mining Corporation to provide the information or studies required for the project’s impact assessment that are set out in the notice of com"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "statcan-daily:ce4454b272687a76f303",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Canadian foreign post indexes, <span class=\"refper\">December 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "statcan-daily:16a0ff94add55acc342e",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Canadian Health Survey on Children and Youth, <span class=\"refper\">2025</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "statcan-daily:dbea0db0be776bba95a4",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Gross domestic expenditures on research and development"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "statcan-daily:d2eaf6a663565cc569e2",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Quarterly capital spending: Oil and gas industries, <span class=\"refper\">third quarter 2026</span>"
+      "title": "Contrecœur Port Terminal Expansion Project: — The President of the Impact Assessment Agency of Canada issued an amended Environmental Assessment Decision Statement to the proponent."
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "bcuc-deadlines:eef62950bee662cf4ffa",
+      "detected_at": "2026-12-02T07:16:55.698226Z",
+      "event_id": "bc-legal-orders:7870e2cd218452a987f9",
       "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Hydro — Certificate of Public Convenience and Necessity for the Mica Units 1 and 2 Turbine Upgrade — Letters of comment deadline"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "bcuc-proceedings:c82188dbe3089b180cc7",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — Letters of comment deadline"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "house-committee-reports:3ff1bcea5ddc3eeb2708",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Committee report presented: ENVI — Protecting Canadian Residents from Extreme Weather Events"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "house-committee-reports:6659a13414d826d59e3d",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: PROC — The Impact Of U.S. Tariffs on the Tool, Die, Mould and Metallurgical Manufacturing Industries in Canada"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "house-committee-reports:f331ad5dbbe5ba8b6705",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: SRSR — Bill C-244, An Act to amend the Canadian Environmental Protection Act, 1999 and the Wrecked, Abandoned or Hazardous Vessels Act"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-01T19:22:33.156753Z",
-      "event_id": "statcan-key-indicators:1fbc934a4e3e44a3a1e3",
-      "schema_version": "1.0",
-      "source_id": "statcan-key-indicators",
-      "title": "Canada's international transactions in securities"
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 357: HOUSING AND MUNICIPAL AFFAIRS Residential Tenancy, s. 97; Residential Tenancy Amendment, 2026, s. 20 Effective December 1, 2026, (a) sections 7, 17 and 18 of the Residential Ten..."
     }
   ],
-  "generated_at": "2026-12-01T19:22:33.156753+00:00",
-  "run_id": "20261201T192233Z-62b51dd6",
+  "generated_at": "2026-12-02T07:16:55.698226+00:00",
+  "run_id": "20261202T071655Z-2e664565",
   "schema_version": "1.0"
 }
