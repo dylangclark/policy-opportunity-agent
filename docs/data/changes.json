@@ -3,41 +3,131 @@
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-02T07:16:55.698226Z",
-      "event_id": "bcuc-proceedings:05701b74602ce89e9a7d",
+      "detected_at": "2026-12-02T19:16:49.348562Z",
+      "event_id": "cer-news:2589be4739e2dafd9ed1",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Wesgroup SV Acquisition of a Reviewable Interest in RDE — B-4: Wesgroup SV submitting response to BCUC Information Request No. 1"
+      "source_id": "cer-news",
+      "title": "Market Snapshot: After Canada entered the global LNG market in 2025, growth hinges on new project development"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-02T07:16:55.698226Z",
-      "event_id": "finance-canada-news:96c3f928bddc42740384",
+      "detected_at": "2026-12-02T19:16:49.348562Z",
+      "event_id": "gazette-part-ii:386b330d7d2abec60e21",
       "schema_version": "1.0",
-      "source_id": "finance-canada-news",
-      "title": "Remarks by the Honourable François-Philippe Champagne, Minister of Finance and National Revenue of Canada on the signing of the founding Articles of Agreement of the Defence, Security and Resilience Bank"
+      "source_id": "gazette-part-ii",
+      "title": "Canada Gazette - Part II, December 2, 2026, volume 160, number 24"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-02T07:16:55.698226Z",
-      "event_id": "iaac-major-projects:313aa93a456b275fef60",
+      "detected_at": "2026-12-02T19:16:49.348562Z",
+      "event_id": "statcan-daily:546cc60e901c04fe2a6e",
       "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Contrecœur Port Terminal Expansion Project: — The President of the Impact Assessment Agency of Canada issued an amended Environmental Assessment Decision Statement to the proponent."
+      "source_id": "statcan-daily",
+      "title": "Canadian Coroner and Medical Examiner Database, <span class=\"refper\">January 2006 to September 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-02T19:16:49.348562Z",
+      "event_id": "statcan-daily:bdb805c9669afc088663",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Fiscal Arrangements Certificates: Federal Equalization Program, <span class=\"refper\">2027/2028</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-02T19:16:49.348562Z",
+      "event_id": "statcan-daily:d42fbf0c57917b651c35",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Foreign-controlled enterprises in Canada, by financial characteristics and selected country of control, <span class=\"refper\">2010 to 2024</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-02T19:16:49.348562Z",
+      "event_id": "statcan-daily:03277f2e4d62f5503529",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Monthly average retail prices for selected products, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-02T19:16:49.348562Z",
+      "event_id": "statcan-daily:ab715b86bfce1e481a62",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Oral health in Canada: Latest findings indicate ongoing challenges for lower-income households and those without private dental insurance, <span class=\"refper\">2022 to 2024</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-02T07:16:55.698226Z",
-      "event_id": "bc-legal-orders:7870e2cd218452a987f9",
+      "detected_at": "2026-12-02T19:16:49.348562Z",
+      "event_id": "bcuc-deadlines:19bd3e17fc7faa6f64ed",
       "schema_version": "1.0",
-      "source_id": "bc-legal-orders",
-      "title": "B.C. Order in Council 357: HOUSING AND MUNICIPAL AFFAIRS Residential Tenancy, s. 97; Residential Tenancy Amendment, 2026, s. 20 Effective December 1, 2026, (a) sections 7, 17 and 18 of the Residential Ten..."
+      "source_id": "bcuc-deadlines",
+      "title": "Other — Wesgroup Strategic Ventures Limited Partnership and Wesgroup Strategic Ventures Ltd. Acquisition of a Reviewable Interest in River District Energy Limited Partnership and River District Ltd. — Wesgroup SV responses to BCUC IR No. 1"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-02T19:16:49.348562Z",
+      "event_id": "bcuc-proceedings:f2007e1bb06b051be7c4",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Wesgroup SV Acquisition of a Reviewable Interest in RDE — Wesgroup SV responses to BCUC IR No. 1"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-02T19:16:49.348562Z",
+      "event_id": "cer-news:79e2818109c2a28f565d",
+      "schema_version": "1.0",
+      "source_id": "cer-news",
+      "title": "Crude Oil Exports – September 2026"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-02T19:16:49.348562Z",
+      "event_id": "cer-news:30da20786054cb3a0eb1",
+      "schema_version": "1.0",
+      "source_id": "cer-news",
+      "title": "Refined Petroleum Products – September 2026"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-02T19:16:49.348562Z",
+      "event_id": "gazette-part-ii:5c79b1e4e44cb897cc5c",
+      "schema_version": "1.0",
+      "source_id": "gazette-part-ii",
+      "title": "Canada Gazette - Part II, August 26, 2026, volume 160, number 17"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-02T19:16:49.348562Z",
+      "event_id": "statcan-daily:977ef11b2d03b4403eb8",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Census of Environment: Harvesting benefits from nature"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-02T19:16:49.348562Z",
+      "event_id": "statcan-daily:1f621ba9adf664a752cd",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Machinery and Equipment Price Index, <span class=\"refper\">August 2026</span>"
     }
   ],
-  "generated_at": "2026-12-02T07:16:55.698226+00:00",
-  "run_id": "20261202T071655Z-2e664565",
+  "generated_at": "2026-12-02T19:16:49.348562+00:00",
+  "run_id": "20261202T191649Z-1b665a34",
   "schema_version": "1.0"
 }
