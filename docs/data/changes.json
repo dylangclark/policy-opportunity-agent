@@ -3,131 +3,149 @@
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-02T19:16:49.348562Z",
-      "event_id": "cer-news:2589be4739e2dafd9ed1",
+      "detected_at": "2026-12-03T07:20:34.336233Z",
+      "event_id": "govtogether-bc:65e174ff10798b2c4fec",
       "schema_version": "1.0",
-      "source_id": "cer-news",
-      "title": "Market Snapshot: After Canada entered the global LNG market in 2025, growth hinges on new project development"
+      "source_id": "govtogether-bc",
+      "title": "Robson Valley Timber Supply Area"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-02T19:16:49.348562Z",
-      "event_id": "gazette-part-ii:386b330d7d2abec60e21",
+      "detected_at": "2026-12-03T07:20:34.336233Z",
+      "event_id": "house-committee-reports:5819c7b3cb7d4bc2bc24",
       "schema_version": "1.0",
-      "source_id": "gazette-part-ii",
-      "title": "Canada Gazette - Part II, December 2, 2026, volume 160, number 24"
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: FAAE — Bill C-38, An Act to amend the Excise Tax Act (extension of the federal fuel excise tax relief)"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-02T19:16:49.348562Z",
-      "event_id": "statcan-daily:546cc60e901c04fe2a6e",
+      "detected_at": "2026-12-03T07:20:34.336233Z",
+      "event_id": "house-committee-reports:e92ee1e4749b4ac82af3",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Canadian Coroner and Medical Examiner Database, <span class=\"refper\">January 2006 to September 2026</span>"
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: HESA — Proposals from the House of Commons Standing Committee on Official Languages Regarding the Draft Proposed Regulations Under Part VII of the Official Languages Act"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-02T19:16:49.348562Z",
-      "event_id": "statcan-daily:bdb805c9669afc088663",
+      "detected_at": "2026-12-03T07:20:34.336233Z",
+      "event_id": "house-committee-reports:4d03128f3eaa28706f6e",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Fiscal Arrangements Certificates: Federal Equalization Program, <span class=\"refper\">2027/2028</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-02T19:16:49.348562Z",
-      "event_id": "statcan-daily:d42fbf0c57917b651c35",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Foreign-controlled enterprises in Canada, by financial characteristics and selected country of control, <span class=\"refper\">2010 to 2024</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-02T19:16:49.348562Z",
-      "event_id": "statcan-daily:03277f2e4d62f5503529",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Monthly average retail prices for selected products, <span class=\"refper\">October 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-02T19:16:49.348562Z",
-      "event_id": "statcan-daily:ab715b86bfce1e481a62",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Oral health in Canada: Latest findings indicate ongoing challenges for lower-income households and those without private dental insurance, <span class=\"refper\">2022 to 2024</span>"
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: SECU — Bill C-244, An Act to amend the Canadian Environmental Protection Act, 1999 and the Wrecked, Abandoned or Hazardous Vessels Act"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-02T19:16:49.348562Z",
-      "event_id": "bcuc-deadlines:19bd3e17fc7faa6f64ed",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "Other — Wesgroup Strategic Ventures Limited Partnership and Wesgroup Strategic Ventures Ltd. Acquisition of a Reviewable Interest in River District Energy Limited Partnership and River District Ltd. — Wesgroup SV responses to BCUC IR No. 1"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-02T19:16:49.348562Z",
-      "event_id": "bcuc-proceedings:f2007e1bb06b051be7c4",
+      "detected_at": "2026-12-03T07:20:34.336233Z",
+      "event_id": "bcuc-proceedings:bc9762e5fdac7d0f39a3",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "Wesgroup SV Acquisition of a Reviewable Interest in RDE — Wesgroup SV responses to BCUC IR No. 1"
+      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — C1-2: Shuswap Band submitting Information Request No. 1 to BC Hydro"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-02T19:16:49.348562Z",
-      "event_id": "cer-news:79e2818109c2a28f565d",
+      "detected_at": "2026-12-03T07:20:34.336233Z",
+      "event_id": "bcuc-proceedings:bab8c45dee19d95c8e50",
       "schema_version": "1.0",
-      "source_id": "cer-news",
-      "title": "Crude Oil Exports – September 2026"
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — C2-2: CEC submitting Information Request No. 1 to BC Hydro"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-02T19:16:49.348562Z",
-      "event_id": "cer-news:30da20786054cb3a0eb1",
+      "detected_at": "2026-12-03T07:20:34.336233Z",
+      "event_id": "bcuc-proceedings:44e83536ff238c194d17",
       "schema_version": "1.0",
-      "source_id": "cer-news",
-      "title": "Refined Petroleum Products – September 2026"
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — C3-3: COSCO submitting Information Request No. 1 to BC Hydro"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-02T19:16:49.348562Z",
-      "event_id": "gazette-part-ii:5c79b1e4e44cb897cc5c",
+      "detected_at": "2026-12-03T07:20:34.336233Z",
+      "event_id": "bcuc-proceedings:21a613c91d001091888d",
       "schema_version": "1.0",
-      "source_id": "gazette-part-ii",
-      "title": "Canada Gazette - Part II, August 26, 2026, volume 160, number 17"
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — C4-2: RCIA submitting Information Request No. 1 to BC Hydro"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-02T19:16:49.348562Z",
-      "event_id": "statcan-daily:977ef11b2d03b4403eb8",
+      "detected_at": "2026-12-03T07:20:34.336233Z",
+      "event_id": "bcuc-proceedings:0e458b73a13affa65ead",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Census of Environment: Harvesting benefits from nature"
+      "source_id": "bcuc-proceedings",
+      "title": "PNG GSA with BC Hydro at Vanderhoof Camp — B-1: PACIFIC NORTHERN GAS LTD. (PNG) – Application for Gas Sales Agreement with British Columbia Hydro and Power Authority at Vanderhoof Work Camp"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-02T19:16:49.348562Z",
-      "event_id": "statcan-daily:1f621ba9adf664a752cd",
+      "detected_at": "2026-12-03T07:20:34.336233Z",
+      "event_id": "house-committee-reports:00aaab6663247fac7f41",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Machinery and Equipment Price Index, <span class=\"refper\">August 2026</span>"
+      "source_id": "house-committee-reports",
+      "title": "Committee report presented: HESA — Review of the Governor in Council’s and the Minister’s Exercise of Their Powers and Performance of Their Duties and Functions Under the Building Canada Act"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-03T07:20:34.336233Z",
+      "event_id": "house-committee-reports:dc7add722fa5e0fcbd80",
+      "schema_version": "1.0",
+      "source_id": "house-committee-reports",
+      "title": "Committee report presented: HUMA — Bill S-233, An Act to amend the Criminal Code (assault against persons who provide health services and first responders)"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-03T07:20:34.336233Z",
+      "event_id": "house-committee-reports:c58f99723bba6c30a671",
+      "schema_version": "1.0",
+      "source_id": "house-committee-reports",
+      "title": "Committee report presented: INDU — The Impact Of U.S. Tariffs on the Tool, Die, Mould and Metallurgical Manufacturing Industries in Canada"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-03T07:20:34.336233Z",
+      "event_id": "house-committee-reports:e94243617e776e66c8c1",
+      "schema_version": "1.0",
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: LANG — Proposals from the House of Commons Standing Committee on Official Languages Regarding the Draft Proposed Regulations Under Part VII of the Official Languages Act"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-03T07:20:34.336233Z",
+      "event_id": "house-committee-reports:48b8a711567f35401983",
+      "schema_version": "1.0",
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: PACP — National Trade Corridors Fund - Transport Canada"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-03T07:20:34.336233Z",
+      "event_id": "house-committee-reports:129ace761b9f677bff4f",
+      "schema_version": "1.0",
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: TRAN — Northern, Rural and Remote Air Travel: A Critical Lifeline"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-03T07:20:34.336233Z",
+      "event_id": "house-committee-reports:34668a55ebb83691a78f",
+      "schema_version": "1.0",
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: TRAN — Strengthening the Regulation of Recreational Boating"
     }
   ],
-  "generated_at": "2026-12-02T19:16:49.348562+00:00",
-  "run_id": "20261202T191649Z-1b665a34",
+  "generated_at": "2026-12-03T07:20:34.336233+00:00",
+  "run_id": "20261203T072034Z-52424f29",
   "schema_version": "1.0"
 }
