@@ -1,106 +1,436 @@
 {
   "changes": [
     {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-04T07:15:57.072897Z",
-      "event_id": "bcuc-proceedings:e6208a6d7475f13ea698",
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "statcan-key-indicators:c8114cc4dc1edc45afe2",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC FPTA Fee Framework — G-262-26: Docket filing"
+      "source_id": "statcan-key-indicators",
+      "title": "Labour Force Survey"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "statcan-key-indicators:9c0fe6101e53a9873260",
+      "schema_version": "1.0",
+      "source_id": "statcan-key-indicators",
+      "title": "Production of principal field crops"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-04T07:15:57.072897Z",
-      "event_id": "bcuc-proceedings:b313fce89c77f4ecbc3b",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — A-8: PUBLIC – BCUC Information Request No. 2 to Metergy"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-04T07:15:57.072897Z",
-      "event_id": "bcuc-proceedings:49e7c4c2ea370a37769d",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — A-9: CONFIDENTIAL – BCUC Information Request No. 2 to Metergy"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-04T07:15:57.072897Z",
-      "event_id": "iaac-major-projects:38907ef2a1e5a4f1d397",
-      "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Lazy Head Marine Terminal Project: — The participant funding application period closed on December 3, 2026."
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-04T07:15:57.072897Z",
-      "event_id": "bc-legal-orders:6fefb8f3f90bef5b6d4a",
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "bc-legal-orders:3e43e4cec60745fdfc27",
       "schema_version": "1.0",
       "source_id": "bc-legal-orders",
-      "title": "B.C. Order in Council 392: HEALTH Public Health, s. 71 Dr. Tribesty Nguyen is designated as a medical health officer for the Vancouver Island Health Authority."
+      "title": "B.C. Ministerial Order 386: ENERGY, MINES AND PETROLEUM RESOURCES Utilities Commission, s. 22 The Transmission Upgrade Exemption Regulation, B.C. Reg. 140/2013, is amended as set out in the Schedule."
     },
     {
-      "change_type": "removed",
+      "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-04T07:15:57.072897Z",
-      "event_id": "bc-legal-orders:2880e1d01e89207654f4",
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "bc-legal-orders:dce071e3312f6cb08c9a",
       "schema_version": "1.0",
       "source_id": "bc-legal-orders",
-      "title": "B.C. Order in Council 393: HEALTH Public Health, s. 71 Dr. Alexander Wong is designated as a medical health officer for the Vancouver Island Health Authority."
+      "title": "B.C. Ministerial Order 392: HEALTH Pharmaceutical Services; Drug Price Regulation, s. 14 (1) Effective December 3, 2026, MO 61/2017 is amended in Schedule 4 — Provisional Drugs by adding the drugs listed i..."
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "bc-legal-orders:1717119314299fbed20d",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 439: Constitution, s. 12 Section 3 of the Schedule to OIC 420/2026 is amended by striking out \"Parliamentary Secretary for Children and Youth with Special Needs\" and substituting \"Pa..."
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "bc-legal-orders:15c770e7f8fba682e662",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 440: Public Service, s. 15 Effective November 26, 2026, Jennifer Carla Chalmers is appointed as an Executive Director in the Office of the Premier, as described."
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "bc-legal-orders:22d32a04e3ba553eeab5",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 441: Public Service, s. 15 Effective November 27, 2026, Ayla Pearl Dumais is appointed as a Special Advisor in the Office of the Premier, as described."
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "bc-legal-orders:b4339816d2699f4bf738",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 442: Public Service, s. 12 Effective November 28, 2026, the described appointments made by OIC 441/2022, OIC 334/2016 and OIC 602/2024 are rescinded. [re: Assistant Deputy Ministers,..."
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "bc-regulations:e34231e20bc3b3c918b6",
+      "schema_version": "1.0",
+      "source_id": "bc-regulations",
+      "title": "Chief Gold Commissioner Amends B.C. Reg. 210/2025 — Mineral and Coal Land Reserve (Klappan) Regulation 170/2026 December 1, 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "bc-regulations:721e675bc1fa95fcfc36",
+      "schema_version": "1.0",
+      "source_id": "bc-regulations",
+      "title": "General Manager Amends B.C. Reg. 215/2025 — Lottery Scheme Marketing, Advertising and Promotion Regulation 169/2026 November 27, 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "bc-regulations:ac5ead142d89b3bab328",
+      "schema_version": "1.0",
+      "source_id": "bc-regulations",
+      "title": "M386/2026 Amends B.C. Reg. 140/2013 — Transmission Upgrade Exemption Regulation 168/2026 November 27, 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "bc-regulations:a2cd3f3e58adf48ec8cf",
+      "schema_version": "1.0",
+      "source_id": "bc-regulations",
+      "title": "Workers' Compensation Board Adjustment to dollar amounts referred to in Act resulting from changes to Consumer Price Index (deemed amendments), effective January 1, 2027 Repeals B.C. Reg. 206/2025, effective January 1, 2027 167/2026 November 25, 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "bcuc-proceedings:f5876c4e210252c79e5b",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Optional Fixed Bill Plus Rate — B-1-2: PUBLIC – BC Hydro submitting Errata No. 1 to the Application"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "bcuc-proceedings:e230a349f59bf538917a",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Optional Fixed Bill Plus Rate — B-1-3: CONFIDENTIAL – BC Hydro submitting Errata No. 1 to the Application"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "bcuc-proceedings:c4ddb65a2fb31d21a287",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Optional Fixed Bill Plus Rate — B-4-1: CONFIDENTIAL – BC Hydro submitting response to BCUC Information Request No. 1"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "bcuc-proceedings:c21c0955ca79975aafc5",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Optional Fixed Bill Plus Rate — B-4: PUBLIC – BC Hydro submitting response to BCUC Information Request No. 1"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "bcuc-proceedings:c38b4a1b371a12efcde3",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro Optional Fixed Bill Plus Rate — B-5: BC Hydro submitting response to Intervener Information Request No. 1"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "boc-speeches:dd97d14a8cb1bf21f966",
+      "schema_version": "1.0",
+      "source_id": "boc-speeches",
+      "title": "Press Conference: Policy Rate Announcement — December 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "gazette-part-i:dbde7c7a9292ad3fee25",
+      "schema_version": "1.0",
+      "source_id": "gazette-part-i",
+      "title": "Canada Gazette - Part I, December 5, 2026, volume 160, number 49"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "house-committee-reports:00aaab6663247fac7f41",
+      "schema_version": "1.0",
+      "source_id": "house-committee-reports",
+      "title": "Committee report presented: HESA — Review of the Governor in Council’s and the Minister’s Exercise of Their Powers and Performance of Their Duties and Functions Under the Building Canada Act"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "house-committee-reports:bb890811064c75f43f11",
+      "schema_version": "1.0",
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: INDU — The Impact Of U.S. Tariffs on the Tool, Die, Mould and Metallurgical Manufacturing Industries in Canada"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "house-committee-reports:db8a9ea4da4a5c0aedbd",
+      "schema_version": "1.0",
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: PROC — Proposals from the House of Commons Standing Committee on Official Languages Regarding the Draft Proposed Regulations Under Part VII of the Official Languages Act"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "house-committee-reports:e58d25b86ae7908cc9a7",
+      "schema_version": "1.0",
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: SECU — Bill C-244, An Act to amend the Canadian Environmental Protection Act, 1999 and the Wrecked, Abandoned or Hazardous Vessels Act"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "statcan-daily:25b177f47c4c4c5533d0",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Canadian potato production, <span class=\"refper\">2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "statcan-daily:14abb19b5060ad4eddb9",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Farm operating revenues and expenses, <span class=\"refper\">2025</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "statcan-daily:fa35630141cb03790a72",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Labour Force Survey, <span class=\"refper\">November 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "statcan-daily:9abe7c55d41c949cfa20",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Production of principal field crops, <span class=\"refper\">November 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "statcan-daily:a81710cec2067bb59bf0",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Sawmills, <span class=\"refper\">September 2026</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-04T07:15:57.072897Z",
-      "event_id": "bcuc-deadlines:96e95822e4a7440b5a0d",
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "bcuc-deadlines:b29dc1e04a304ab49075",
       "schema_version": "1.0",
       "source_id": "bcuc-deadlines",
-      "title": "BC Utilities Commission — Metergy Solutions Inc. Status as a Public Utility — BCUC Information Request (IR) No. 2 to Metergy"
+      "title": "BC Utilities Commission — Metergy Solutions Inc. Status as a Public Utility — Metergy to post further revised Public Notice"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-04T07:15:57.072897Z",
-      "event_id": "bcuc-proceedings:867fc982435c40f9ecfd",
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "bcuc-proceedings:7b9079f111b1b9173033",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — BCUC Information Request (IR) No. 2 to Metergy"
+      "title": "BC Hydro Exception to Applicability of RS 2289 and Updated RS 2290 — A-1: Panel Appointment"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-04T07:15:57.072897Z",
-      "event_id": "bcuc-proceedings:b6d884bf37037fcf0ee4",
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "bcuc-proceedings:dd1644a4652f4d206e2b",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "PNG West Metering Infrastructure Replacement and AMR Expenditures — B-3: PUBLIC – PNG submitting response to BCUC Information Request No. 1"
+      "title": "BC Hydro Exception to Applicability of RS 2289 and Updated RS 2290 — G-256-26: Docket filing"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-04T07:15:57.072897Z",
-      "event_id": "bcuc-proceedings:3b61947dd198e62b17dd",
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "bcuc-proceedings:0fbf3f88291f1f12c775",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "PNG West Metering Infrastructure Replacement and AMR Expenditures — B-4: CONFIDENTIAL – PNG submitting response to BCUC Confidential Information Request No. 1"
+      "title": "BCUC Metergy Status as a Public Utility — Metergy to post further revised Public Notice"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-04T07:15:57.072897Z",
-      "event_id": "iaac-major-projects:b437cebb59e4d5e35bda",
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "finance-canada-news:d68e1e7682ad0d9a66b1",
       "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Lazy Head Marine Terminal Project: — The public comment period on the summary of the Initial Project Description closed on November 23, 2026."
+      "source_id": "finance-canada-news",
+      "title": "Government of Canada to release Budget 2026 on November‎ 5"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "gazette-part-i:48670783d9cdf6a2f76c",
+      "schema_version": "1.0",
+      "source_id": "gazette-part-i",
+      "title": "Canada Gazette - Part I, October 17, 2026, volume 160, number 42"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "house-committee-reports:d6d47ed3a34083deedbf",
+      "schema_version": "1.0",
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: INDU — Canada's Defence Industrial Strategy: From Innovation to Readiness"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "house-committee-reports:6659a13414d826d59e3d",
+      "schema_version": "1.0",
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: PROC — The Impact Of U.S. Tariffs on the Tool, Die, Mould and Metallurgical Manufacturing Industries in Canada"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "house-committee-reports:f331ad5dbbe5ba8b6705",
+      "schema_version": "1.0",
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: SRSR — Bill C-244, An Act to amend the Canadian Environmental Protection Act, 1999 and the Wrecked, Abandoned or Hazardous Vessels Act"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "statcan-daily:566c1c5d7056f13a4636",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "2021 Census of Population—Data tables for the Families, households, and marital status topic"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "statcan-daily:1c5c393971a9927d38bd",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Biannual Survey of Suppliers of Business Financing, <span class=\"refper\">first half of 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "statcan-daily:974cc0985c19a3793a8e",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Canadian international merchandise trade, <span class=\"refper\">September 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "statcan-daily:d5dddd65e5c46d88a8f4",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Canadian international trade in services, <span class=\"refper\">September 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "statcan-daily:e5c7e1860135fef1a0d4",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Elementary and secondary education: Enrolment growth slows, as school populations shift toward higher grades, <span class=\"refper\">2024/2025</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "statcan-daily:903b375df74711735ba9",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Monthly average retail prices for selected products, <span class=\"refper\">September 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "statcan-daily:2dc07e605dd932b22056",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Provisional poverty estimates, <span class=\"refper\">2025</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "statcan-daily:7be5435892b5a67e4cc6",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Sawmills, <span class=\"refper\">August 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "statcan-daily:fe27fe0c15e1de0e761b",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Study: Belonging and barriers: Understanding quality of life for transgender, non-binary and 2SLGBTQ+ Canadians"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-04T19:17:27.540878Z",
+      "event_id": "statcan-key-indicators:9b47861a841192f62e4d",
+      "schema_version": "1.0",
+      "source_id": "statcan-key-indicators",
+      "title": "Retail trade"
     }
   ],
-  "generated_at": "2026-12-04T07:15:57.072897+00:00",
-  "run_id": "20261204T071557Z-138a8832",
+  "generated_at": "2026-12-04T19:17:27.540878+00:00",
+  "run_id": "20261204T191727Z-852d6f69",
   "schema_version": "1.0"
 }
