@@ -1,61 +1,6 @@
 {
-  "changes": [
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-05T07:19:30.646134Z",
-      "event_id": "iaac-major-projects:eb44dd72633dbb612cd8",
-      "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Regional Assessment of Oil and Gas Exploratory Drilling in the Canada-Nova Scotia Offshore Area: — The public comment period on the draft Regional Assessment Report closed on December 4, 2026."
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-05T07:19:30.646134Z",
-      "event_id": "bcuc-deadlines:216b439b88a127337833",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Hydro — Optional Fixed Bill Plus Rate — BC Hydro responses to BCUC and Intervener IR No. 1"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-05T07:19:30.646134Z",
-      "event_id": "bcuc-proceedings:e63fa6d7434b384ed9eb",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro Optional Fixed Bill Plus Rate — BC Hydro responses to BCUC and Intervener IR No. 1"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-05T07:19:30.646134Z",
-      "event_id": "bcuc-proceedings:277308e8037c0491c14b",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro Optional Fixed Bill Plus Rate — C1-2: BCSEA submitting Information Request No. 1 to BC Hydro"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-05T07:19:30.646134Z",
-      "event_id": "cer-news:89b4b5214d22f52648bc",
-      "schema_version": "1.0",
-      "source_id": "cer-news",
-      "title": "New project added to Regulatory Framework Plan: 2026 to 2029"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-05T07:19:30.646134Z",
-      "event_id": "govtogether-bc:a1f317b3f85283fdeb55",
-      "schema_version": "1.0",
-      "source_id": "govtogether-bc",
-      "title": "Health Care Assistant Regulation"
-    }
-  ],
-  "generated_at": "2026-12-05T07:19:30.646134+00:00",
-  "run_id": "20261205T071930Z-44c3023b",
+  "changes": [],
+  "generated_at": "2026-12-05T19:15:10.072273+00:00",
+  "run_id": "20261205T191510Z-fe856761",
   "schema_version": "1.0"
 }
