@@ -1,88 +1,190 @@
 {
   "changes": [
     {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-07T07:17:20.637975Z",
-      "event_id": "bcuc-proceedings:ab8b54cc664144f9d35a",
+      "change_type": "changed",
+      "changed_fields": [
+        "description",
+        "identifiers",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-07T19:16:41.150420Z",
+      "event_id": "iaac-major-projects:3d2d9a1d4fd19eb32e68",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — B-6: Metergy submitting request for confidential treatment"
+      "source_id": "iaac-major-projects",
+      "title": "Eastern Bridge Project: — The Impact Assessment Agency of Canada decided that an impact assessment for the designated project is required and has issued its impact assessment decision with reasons."
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "description",
+        "identifiers",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-07T19:16:41.150420Z",
+      "event_id": "iaac-major-projects:38907ef2a1e5a4f1d397",
+      "schema_version": "1.0",
+      "source_id": "iaac-major-projects",
+      "title": "Lazy Head Marine Terminal Project: — The participant funding application period closed on December 3, 2026."
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "description",
+        "identifiers",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-07T19:16:41.150420Z",
+      "event_id": "iaac-major-projects:460a663f9b7136a67626",
+      "schema_version": "1.0",
+      "source_id": "iaac-major-projects",
+      "title": "Troilus Mining Project: — The Impact Assessment Agency of Canada has extended the time limit for Troilus Mining Corporation to provide the information or studies required for the project’s impact assessment that are set out in the notice of com"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-07T19:16:41.150420Z",
+      "event_id": "gazette-part-ii:b5232dc0001c279bf4ff",
+      "schema_version": "1.0",
+      "source_id": "gazette-part-ii",
+      "title": "Canada Gazette - Part II, December 7, 2026, volume 160, Extra number 2"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-07T19:16:41.150420Z",
+      "event_id": "iaac-major-projects:2738b6996e2cf201d930",
+      "schema_version": "1.0",
+      "source_id": "iaac-major-projects",
+      "title": "Spruce Lake AI Data Centre Project: — The President of the Impact Assessment Agency of Canada has determined that the Spruce Lake AI Data Centre Project proposed by Beacon New Brunswick Inc."
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-07T19:16:41.150420Z",
+      "event_id": "statcan-daily:1fddecff74100fbc4ba3",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Accommodation services, <span class=\"refper\">2025</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-07T19:16:41.150420Z",
+      "event_id": "statcan-daily:8d5a63dc9d8c951badde",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Farm Product Price Index, <span class=\"refper\">September 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-07T19:16:41.150420Z",
+      "event_id": "statcan-daily:965edd621b165f616d63",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Retail Commodity Survey, <span class=\"refper\">September 2026</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-07T07:17:20.637975Z",
-      "event_id": "bcuc-proceedings:10863bffa58a6dc24bc3",
+      "detected_at": "2026-12-07T19:16:41.150420Z",
+      "event_id": "bcuc-proceedings:9c694b6f49da2c7c7346",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — B-7-1: CONFIDENTIAL – Metergy submitting response to BCUC Information Request No. 1"
+      "title": "FEI CNG Fuelling for A&A at the Annacis Island Station – Permanent Rates — A-1: Panel Appointment"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-07T07:17:20.637975Z",
-      "event_id": "bcuc-proceedings:6e656343cf6613fb599e",
+      "detected_at": "2026-12-07T19:16:41.150420Z",
+      "event_id": "bcuc-proceedings:4e97e4afd6977a4f29a4",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — B-7: PUBLIC – Metergy submitting response to BCUC Information Request No. 1"
+      "title": "FEI CNG Fuelling for A&A at the Annacis Island Station – Permanent Rates — G-244-26: Docket filing"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-07T07:17:20.637975Z",
-      "event_id": "bcuc-proceedings:d613b674d70cbec93056",
+      "detected_at": "2026-12-07T19:16:41.150420Z",
+      "event_id": "statcan-daily:fb62a3f839048823261a",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — B-8: CONFIDENTIAL – Metergy submitting response to BCUC Confidential Information Request No. 1"
+      "source_id": "statcan-daily",
+      "title": "Canadian foreign post indexes, <span class=\"refper\">November 2026</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-07T07:17:20.637975Z",
-      "event_id": "bcuc-proceedings:427d5e8c3fe0f17449e2",
+      "detected_at": "2026-12-07T19:16:41.150420Z",
+      "event_id": "statcan-daily:d28851beb8dbacc48e6d",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FAES-KVULP CPCN for the Kwasen Village District TES — A-6: Order G-242-26 amending the regulatory timetable"
+      "source_id": "statcan-daily",
+      "title": "Labour Force Survey, <span class=\"refper\">October 2026</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-07T07:17:20.637975Z",
-      "event_id": "bcuc-proceedings:14c3598bec6aa96c1293",
+      "detected_at": "2026-12-07T19:16:41.150420Z",
+      "event_id": "statcan-daily:88ad8712c217be598949",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Powell River Energy Inc. Rates — A-1: Panel Appointment"
+      "source_id": "statcan-daily",
+      "title": "Mortality trends among adults with a history of incarceration, <span class=\"refper\">2015/2016 to 2023/2024</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-07T07:17:20.637975Z",
-      "event_id": "bcuc-proceedings:a37bb665d7438e16882d",
+      "detected_at": "2026-12-07T19:16:41.150420Z",
+      "event_id": "statcan-daily:aaa6d391daf9dde8cd20",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Powell River Energy Inc. Rates — A-2: Order G-241-26 establishing a regulatory timetable and public notice"
+      "source_id": "statcan-daily",
+      "title": "Ontario First Nations Point-of-Sale Exemption Survey, <span class=\"refper\">2025</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-07T07:17:20.637975Z",
-      "event_id": "bcuc-proceedings:74ef8446af7076917ad5",
+      "detected_at": "2026-12-07T19:16:41.150420Z",
+      "event_id": "statcan-daily:e5f4c02669d04723e820",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Wesgroup SV Acquisition of a Reviewable Interest in RDE — A-1: Panel Appointment"
+      "source_id": "statcan-daily",
+      "title": "Provincial and territorial economic accounts, <span class=\"refper\">2025</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-07T07:17:20.637975Z",
-      "event_id": "bcuc-proceedings:1658a2027ec878cd3be9",
+      "detected_at": "2026-12-07T19:16:41.150420Z",
+      "event_id": "statcan-daily:4ed7e7836a6866f48a9d",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Wesgroup SV Acquisition of a Reviewable Interest in RDE — A-2: Order G-243-26 establishing a timetable with public notice"
+      "source_id": "statcan-daily",
+      "title": "Retail Commodity Survey, <span class=\"refper\">August 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-07T19:16:41.150420Z",
+      "event_id": "statcan-daily:1b4e47a68a04fd945985",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Supply and use tables, <span class=\"refper\">2023</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-07T19:16:41.150420Z",
+      "event_id": "statcan-key-indicators:40f59cb3e0ca5642cb6f",
+      "schema_version": "1.0",
+      "source_id": "statcan-key-indicators",
+      "title": "Quarterly financial statistics for enterprises"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-07T19:16:41.150420Z",
+      "event_id": "statcan-key-indicators:8970f2e39417a683ad24",
+      "schema_version": "1.0",
+      "source_id": "statcan-key-indicators",
+      "title": "Travel between Canada and other countries"
     }
   ],
-  "generated_at": "2026-12-07T07:17:20.637975+00:00",
-  "run_id": "20261207T071720Z-6eb46384",
+  "generated_at": "2026-12-07T19:16:41.150420+00:00",
+  "run_id": "20261207T191641Z-eac71f55",
   "schema_version": "1.0"
 }
