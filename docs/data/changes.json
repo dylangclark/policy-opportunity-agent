@@ -3,407 +3,152 @@
     {
       "change_type": "changed",
       "changed_fields": [
-        "start_at",
+        "source_url",
         "content_hash"
       ],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-proceedings:a6cc11bfa9d660aeae5e",
+      "detected_at": "2026-12-08T19:22:40.236600Z",
+      "event_id": "statcan-key-indicators:00f3e4e63e17ababdf60",
+      "schema_version": "1.0",
+      "source_id": "statcan-key-indicators",
+      "title": "Canadian international merchandise trade"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-08T19:22:40.236600Z",
+      "event_id": "bcuc-proceedings:2d0694de4b8a9bd64e7b",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "BC Hydro Optional Fixed Bill Plus Rate — BC Hydro confirmation of compliance with public notice requirements to residential customers"
+      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — A-1: Panel Appointment"
     },
     {
-      "change_type": "changed",
-      "changed_fields": [
-        "start_at",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-proceedings:6f45c67f918f8d7f3d9e",
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-08T19:22:40.236600Z",
+      "event_id": "bcuc-proceedings:59e48c655593cdfb823e",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "BC Hydro Optional Fixed Bill Plus Rate — BC Hydro final argument"
+      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — B-1: CREATIVE ENERGY MOUNT PLEASANT LIMITED PARTNERSHIP (CEMP) - 2027-2029 District Cooling System Rates Application"
     },
     {
-      "change_type": "changed",
-      "changed_fields": [
-        "start_at",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-proceedings:f068d1fe9040a0db81cf",
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-08T19:22:40.236600Z",
+      "event_id": "bcuc-proceedings:0228b76416e84f4913bf",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "BC Hydro Optional Fixed Bill Plus Rate — BC Hydro reply argument"
+      "title": "PNG West Metering Infrastructure Replacement and AMR Expenditures — A-6: BCUC Information Request No. 2 to PNG"
     },
     {
-      "change_type": "changed",
-      "changed_fields": [
-        "start_at",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-proceedings:efa536bd760fa21aa689",
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-08T19:22:40.236600Z",
+      "event_id": "statcan-daily:f741844d73a43c63f185",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Canadian international merchandise trade, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-08T19:22:40.236600Z",
+      "event_id": "statcan-daily:1f750c0341b405f07a8c",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Canadian international trade in services, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-08T19:22:40.236600Z",
+      "event_id": "statcan-daily:55987021cf6b21415797",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Electric Power Selling Price Index, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-08T19:22:40.236600Z",
+      "event_id": "statcan-daily:e72dd0cd8d829e4d73c3",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Real estate agents and brokers, <span class=\"refper\">2025</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-08T19:22:40.236600Z",
+      "event_id": "statcan-daily:b50020233d4eba802cc5",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Securities statistics, <span class=\"refper\">third quarter 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-08T19:22:40.236600Z",
+      "event_id": "bcuc-deadlines:32d577665dca10d741da",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Pacific Northern Gas — West Division Metering Infrastructure Replacement and Automated Meter Reading Expenditures — BCUC Information Request (IR) No. 2 to PNG"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-08T19:22:40.236600Z",
+      "event_id": "bcuc-proceedings:d615dee475d05f07f2f2",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "BC Hydro Optional Fixed Bill Plus Rate — Intervener final argument"
+      "title": "Big White Fiscal 2027 to 2031 Permanent Rates — G-257-26: Docket filing"
     },
     {
-      "change_type": "changed",
-      "changed_fields": [
-        "start_at",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-proceedings:859d466127f98f6a6f73",
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-08T19:22:40.236600Z",
+      "event_id": "bcuc-proceedings:61099dc540401afe1671",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "BC Hydro Optional Fixed Bill Plus Rate — Letters of comment deadline"
+      "title": "FBC 2027 Annual Review of Rates — G-259-26: Docket filing"
     },
     {
-      "change_type": "new",
+      "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-deadlines:6f5a44e17aa1cefadec0",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Hydro — Optional Fixed Bill Plus Rate — BC Hydro confirmation of compliance with public notice requirements to residential customers"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-deadlines:9dedff1d569c222581fd",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Hydro — Optional Fixed Bill Plus Rate — BC Hydro final argument"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-deadlines:c8bc6c0888d3ecfa4034",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Hydro — Optional Fixed Bill Plus Rate — BC Hydro reply argument"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-deadlines:ae26dbebf3b9166c4349",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Hydro — Optional Fixed Bill Plus Rate — Intervener final argument"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-deadlines:72211e13eea05f2786a2",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Hydro — Optional Fixed Bill Plus Rate — Letters of comment deadline"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-proceedings:08140817dd3c12a406c6",
+      "detected_at": "2026-12-08T19:22:40.236600Z",
+      "event_id": "bcuc-proceedings:0a5e1b8079bccaf7b9c2",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "BC Hydro Optional Fixed Bill Plus Rate — A-5: Order G-265-26 amending the regulatory timetable"
+      "title": "FEI 2027 Annual Review of Delivery Rates — G-258-26: Docket filing"
     },
     {
-      "change_type": "new",
+      "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-proceedings:68e4943c76d530fc2d10",
+      "detected_at": "2026-12-08T19:22:40.236600Z",
+      "event_id": "bcuc-proceedings:50249802317a73c27e1e",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "BC Hydro Optional Fixed Bill Plus Rate — B-6: BC Hydro submitting extension request for notice to residential customers"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-proceedings:d74583a4e6f9a471ed63",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — B-9: Metergy confirmation of compliance with further revised Public Notice requirements"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "elections-finance-calendar:47a5154825048f741afe",
-      "schema_version": "1.0",
-      "source_id": "elections-finance-calendar",
-      "title": "Political financing deadline — April 7 Candidates' and third parties' electoral campaign returns (, by-elections)"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "house-committee-reports:ed23acd2e4471fd7cb07",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Committee report presented: HESA — Supplementary Estimates (B), 2026-27: Votes 1b and 5b under Atlantic Canada Opportunities Agency, Vote 5b under Canadian Northern Economic Development Agency, Votes 1b, 5b and 10b under Canadian Space Agency, Votes 1b, 5b and 10b under Department of Industry, Votes 1b and 5b under Department of Western Economic Diversification, Votes 1b and 5b under Economic Development Agency of Canada for the Regions of Quebec, Votes 1b and 5b under Federal Economic Development Agency for Northern Ontario, Votes 1b and 5b under Federal Economic Development Agency for Southern Ontario, Votes 1b, 5b and 10b under National Research Council of Canada, Votes 1b and 5b under Natural Sciences and Engineering Research Council, Votes 1b and 5b under Pacific Economic Development Agency of Canada, Vote 5b under Social Sciences and Humanities Research Council, Vote 1b under Standards Council of Canada, Vote 1b under Statistics Canada"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "house-committee-reports:02729789572cc4bba434",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Committee report presented: HESA — Supplementary Estimates (B), 2026-27: Votes 1b and 5b under Canadian Food Inspection Agency, Vote 5b under Canadian Institutes of Health Research, Votes 1b and 10b under Department of Health and Votes 1b and 10b under Public Health Agency of Canada"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "house-committee-reports:57263755eb8cc6daac88",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Committee report presented: INDU — Supplementary Estimates (B), 2026-27: Votes 1b and 5b under Atlantic Canada Opportunities Agency, Vote 5b under Canadian Northern Economic Development Agency, Votes 1b, 5b and 10b under Canadian Space Agency, Votes 1b, 5b and 10b under Department of Industry, Votes 1b and 5b under Department of Western Economic Diversification, Votes 1b and 5b under Economic Development Agency of Canada for the Regions of Quebec, Votes 1b and 5b under Federal Economic Development Agency for Northern Ontario, Votes 1b and 5b under Federal Economic Development Agency for Southern Ontario, Votes 1b, 5b and 10b under National Research Council of Canada, Votes 1b and 5b under Natural Sciences and Engineering Research Council, Votes 1b and 5b under Pacific Economic Development Agency of Canada, Vote 5b under Social Sciences and Humanities Research Council, Vote 1b under Standards Council of Canada, Vote 1b under Statistics Canada"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "house-committee-reports:954c6c0953383cc485eb",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: CHPC — The Impact Of U.S. Tariffs on the Tool, Die, Mould and Metallurgical Manufacturing Industries in Canada"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "house-committee-reports:f29b8123770d610deb1f",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: ENVI — Proposals from the House of Commons Standing Committee on Official Languages Regarding the Draft Proposed Regulations Under Part VII of the Official Languages Act"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "house-committee-reports:8d7954264dda1f9c6237",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: FINA — Structural Challenges in Canada's Beef and Pork Supply Chains: Toward Greater Food Sovereignty"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "house-committee-reports:71590c8f10638b48c646",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: INDU — Bill C-38, An Act to amend the Excise Tax Act (extension of the federal fuel excise tax relief)"
+      "title": "PNG West Metering Infrastructure Replacement and AMR Expenditures — BCUC Information Request (IR) No. 2 to PNG"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bc-legal-orders:9bc3ad0a858410cf3559",
-      "schema_version": "1.0",
-      "source_id": "bc-legal-orders",
-      "title": "B.C. Ministerial Order 327: INDIGENOUS RELATIONS AND RECONCILIATION First Peoples’ Heritage, Language and Culture, s. 2 Effective August 31, 2026, the appointment, made by MO 233/2026, is rescinded. [re: a..."
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bc-legal-orders:263c6cfccc92ccfb9a86",
-      "schema_version": "1.0",
-      "source_id": "bc-legal-orders",
-      "title": "B.C. Ministerial Order 329: INDIGENOUS RELATIONS AND RECONCILIATION First Peoples’ Heritage, Language and Culture, s. 2 (2) Effective September 1, 2026, various individuals are appointed, based on their La..."
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bc-legal-orders:e03712e8ed070d69ad03",
-      "schema_version": "1.0",
-      "source_id": "bc-legal-orders",
-      "title": "B.C. Ministerial Order 334: HOUSING AND MUNICIPAL AFFAIRS Local Government, ss. 50, 71 (5) and 167 Effective July 25, 2026, an exception is provided to the District of Sooke regarding the public notice of..."
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bc-legal-orders:abfcd731dbdffd98f566",
-      "schema_version": "1.0",
-      "source_id": "bc-legal-orders",
-      "title": "B.C. Ministerial Order 335: FINANCE Property Transfer Tax, s. 14 (3) (v) The transfers, as set out in the Appendix, from the government to the transferee, are designated as exempt from the payment of taxes..."
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bc-legal-orders:9d4b1e8a8b15877f34b6",
-      "schema_version": "1.0",
-      "source_id": "bc-legal-orders",
-      "title": "B.C. Order in Council 394: EDUCATION AND CHILD CARE Safe Access to Schools, ss. 3 and 8 The Safe Access to Schools Regulation is made."
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-deadlines:be1cbcbdf4c14a1c648f",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Hydro — Certificate of Public Convenience and Necessity for the Mica Units 1 and 2 Turbine Upgrade — BC Hydro final argument"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-deadlines:080bf24a9e5e2ba9cf92",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Hydro — Optional Fixed Bill Plus Rate — BC Hydro confirmation of compliance with public notice requirements to residential customers"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-deadlines:31d446dafddcca952f1b",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Hydro — Optional Fixed Bill Plus Rate — BC Hydro final argument"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-deadlines:ef75f5c2e9248ee99a00",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Hydro — Optional Fixed Bill Plus Rate — BC Hydro reply argument"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-deadlines:a1b7b74d6d577cf899b0",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Hydro — Optional Fixed Bill Plus Rate — Intervener final argument"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-deadlines:69259053697f8db2edd4",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Hydro — Optional Fixed Bill Plus Rate — Letters of comment deadline"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-deadlines:5d7e072e8e6f799ad7be",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Utilities Commission — Metergy Solutions Inc. Status as a Public Utility — Metergy to provide confirmation of compliance with further revised Public Notice requirements"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-proceedings:2c3b2fc0eb0ce8209819",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — BC Hydro final argument"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "bcuc-proceedings:3596a71516afff63cfdf",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — Metergy to provide confirmation of compliance with further revised Public Notice requirements"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "cer-news:64a375e1ae23b70d5aff",
-      "schema_version": "1.0",
-      "source_id": "cer-news",
-      "title": "Correspondence - CER CEO response to letter from the Minister Energy and Natural Resources on Getting Major Projects Built in Canada"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "house-committee-reports:00aaab6663247fac7f41",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Committee report presented: HESA — Review of the Governor in Council’s and the Minister’s Exercise of Their Powers and Performance of Their Duties and Functions Under the Building Canada Act"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "house-committee-reports:623e5d672a991ed7a354",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: CIIT — Canada’s Involvement in Rules-Based International Trade and Investment Systems"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "house-committee-reports:eac93715c0bc2d3c335e",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: HUMA — Workers in the Seasonal Industry and the Employment Insurance Program"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "house-committee-reports:bb890811064c75f43f11",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: INDU — The Impact Of U.S. Tariffs on the Tool, Die, Mould and Metallurgical Manufacturing Industries in Canada"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "house-committee-reports:db8a9ea4da4a5c0aedbd",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: PROC — Proposals from the House of Commons Standing Committee on Official Languages Regarding the Draft Proposed Regulations Under Part VII of the Official Languages Act"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "house-committee-reports:e58d25b86ae7908cc9a7",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: SECU — Bill C-244, An Act to amend the Canadian Environmental Protection Act, 1999 and the Wrecked, Abandoned or Hazardous Vessels Act"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T07:23:43.367294Z",
-      "event_id": "iaac-major-projects:460a663f9b7136a67626",
+      "detected_at": "2026-12-08T19:22:40.236600Z",
+      "event_id": "iaac-major-projects:313aa93a456b275fef60",
       "schema_version": "1.0",
       "source_id": "iaac-major-projects",
-      "title": "Troilus Mining Project: — The Impact Assessment Agency of Canada has extended the time limit for Troilus Mining Corporation to provide the information or studies required for the project’s impact assessment that are set out in the notice of com"
+      "title": "Contrecœur Port Terminal Expansion Project: — The President of the Impact Assessment Agency of Canada issued an amended Environmental Assessment Decision Statement to the proponent."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-08T19:22:40.236600Z",
+      "event_id": "statcan-key-indicators:6a94696f85a3ba86e47f",
+      "schema_version": "1.0",
+      "source_id": "statcan-key-indicators",
+      "title": "Farm income"
     }
   ],
-  "generated_at": "2026-12-08T07:23:43.367294+00:00",
-  "run_id": "20261208T072343Z-7074afcf",
+  "generated_at": "2026-12-08T19:22:40.236600+00:00",
+  "run_id": "20261208T192240Z-b2d1efd0",
   "schema_version": "1.0"
 }

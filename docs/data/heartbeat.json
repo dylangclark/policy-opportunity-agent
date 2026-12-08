@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T07:23:43.367294+00:00",
-  "run_id": "20261208T072343Z-7074afcf",
+  "generated_at": "2026-12-08T19:22:40.236600+00:00",
+  "run_id": "20261208T192240Z-b2d1efd0",
   "schema_version": "1.0",
   "source_summary": {
     "disabled": 3,
-    "not_modified": 11,
-    "ok": 15,
+    "not_modified": 6,
+    "ok": 20,
     "partial": 2
   },
   "status": "partial"
