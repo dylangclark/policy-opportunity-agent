@@ -1,154 +1,34 @@
 {
   "changes": [
     {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-08T19:22:40.236600Z",
-      "event_id": "statcan-key-indicators:00f3e4e63e17ababdf60",
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-09T07:24:51.692133Z",
+      "event_id": "house-committees:b321010053c216590c14",
       "schema_version": "1.0",
-      "source_id": "statcan-key-indicators",
-      "title": "Canadian international merchandise trade"
+      "source_id": "house-committees",
+      "title": "Public Safety and National Security (SECU) — Friday, December 11, 2026"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-08T19:22:40.236600Z",
-      "event_id": "bcuc-proceedings:2d0694de4b8a9bd64e7b",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — A-1: Panel Appointment"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T19:22:40.236600Z",
-      "event_id": "bcuc-proceedings:59e48c655593cdfb823e",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — B-1: CREATIVE ENERGY MOUNT PLEASANT LIMITED PARTNERSHIP (CEMP) - 2027-2029 District Cooling System Rates Application"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T19:22:40.236600Z",
-      "event_id": "bcuc-proceedings:0228b76416e84f4913bf",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "PNG West Metering Infrastructure Replacement and AMR Expenditures — A-6: BCUC Information Request No. 2 to PNG"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T19:22:40.236600Z",
-      "event_id": "statcan-daily:f741844d73a43c63f185",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Canadian international merchandise trade, <span class=\"refper\">October 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T19:22:40.236600Z",
-      "event_id": "statcan-daily:1f750c0341b405f07a8c",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Canadian international trade in services, <span class=\"refper\">October 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T19:22:40.236600Z",
-      "event_id": "statcan-daily:55987021cf6b21415797",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Electric Power Selling Price Index, <span class=\"refper\">October 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T19:22:40.236600Z",
-      "event_id": "statcan-daily:e72dd0cd8d829e4d73c3",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Real estate agents and brokers, <span class=\"refper\">2025</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T19:22:40.236600Z",
-      "event_id": "statcan-daily:b50020233d4eba802cc5",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Securities statistics, <span class=\"refper\">third quarter 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T19:22:40.236600Z",
-      "event_id": "bcuc-deadlines:32d577665dca10d741da",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "Pacific Northern Gas — West Division Metering Infrastructure Replacement and Automated Meter Reading Expenditures — BCUC Information Request (IR) No. 2 to PNG"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T19:22:40.236600Z",
-      "event_id": "bcuc-proceedings:d615dee475d05f07f2f2",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Big White Fiscal 2027 to 2031 Permanent Rates — G-257-26: Docket filing"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T19:22:40.236600Z",
-      "event_id": "bcuc-proceedings:61099dc540401afe1671",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2027 Annual Review of Rates — G-259-26: Docket filing"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T19:22:40.236600Z",
-      "event_id": "bcuc-proceedings:0a5e1b8079bccaf7b9c2",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FEI 2027 Annual Review of Delivery Rates — G-258-26: Docket filing"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T19:22:40.236600Z",
-      "event_id": "bcuc-proceedings:50249802317a73c27e1e",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "PNG West Metering Infrastructure Replacement and AMR Expenditures — BCUC Information Request (IR) No. 2 to PNG"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-08T19:22:40.236600Z",
-      "event_id": "iaac-major-projects:313aa93a456b275fef60",
+      "detected_at": "2026-12-09T07:24:51.692133Z",
+      "event_id": "iaac-major-projects:6588fe1e2b83042b92b5",
       "schema_version": "1.0",
       "source_id": "iaac-major-projects",
-      "title": "Contrecœur Port Terminal Expansion Project: — The President of the Impact Assessment Agency of Canada issued an amended Environmental Assessment Decision Statement to the proponent."
+      "title": "Marban Gold Mine Project: — The Impact Assessment Agency of Canada is inviting Indigenous Peoples and the public to provide comments by December 9, 2026, on the draft tailored information and studies guidelines."
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-08T19:22:40.236600Z",
-      "event_id": "statcan-key-indicators:6a94696f85a3ba86e47f",
+      "detected_at": "2026-12-09T07:24:51.692133Z",
+      "event_id": "house-committees:7ed949bdc7c3c24985a3",
       "schema_version": "1.0",
-      "source_id": "statcan-key-indicators",
-      "title": "Farm income"
+      "source_id": "house-committees",
+      "title": "Transport, Infrastructure and Communities (TRAN) — Monday, November 16, 2026"
     }
   ],
-  "generated_at": "2026-12-08T19:22:40.236600+00:00",
-  "run_id": "20261208T192240Z-b2d1efd0",
+  "generated_at": "2026-12-09T07:24:51.692133+00:00",
+  "run_id": "20261209T072451Z-ac23ab64",
   "schema_version": "1.0"
 }
