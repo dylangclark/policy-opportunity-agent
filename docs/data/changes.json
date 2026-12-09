@@ -3,32 +3,122 @@
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-09T07:24:51.692133Z",
-      "event_id": "house-committees:b321010053c216590c14",
+      "detected_at": "2026-12-09T19:20:01.130017Z",
+      "event_id": "boc-press-releases:d46ca2b1f7d3639334e7",
       "schema_version": "1.0",
-      "source_id": "house-committees",
-      "title": "Public Safety and National Security (SECU) — Friday, December 11, 2026"
+      "source_id": "boc-press-releases",
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-09T07:24:51.692133Z",
-      "event_id": "iaac-major-projects:6588fe1e2b83042b92b5",
+      "detected_at": "2026-12-09T19:20:01.130017Z",
+      "event_id": "boc-speeches:9117507b19aca98d9040",
+      "schema_version": "1.0",
+      "source_id": "boc-speeches",
+      "title": "Monetary Policy Decision Press Conference Opening Statement"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-09T19:20:01.130017Z",
+      "event_id": "finance-canada-news:712acb45009950e5ff14",
+      "schema_version": "1.0",
+      "source_id": "finance-canada-news",
+      "title": "Minister Champagne to host provincial and territorial Finance Ministers in Ottawa, promote shared growth agenda"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-09T19:20:01.130017Z",
+      "event_id": "iaac-major-projects:96e8de0706dbcb8da7fe",
       "schema_version": "1.0",
       "source_id": "iaac-major-projects",
-      "title": "Marban Gold Mine Project: — The Impact Assessment Agency of Canada is inviting Indigenous Peoples and the public to provide comments by December 9, 2026, on the draft tailored information and studies guidelines."
+      "title": "Suncor Base Plant Water Treatment Plant Project: — The President of the Impact Assessment Agency of Canada has determined that the Suncor Base Plant Water Treatment Plant Project proposed by Suncor Energy Inc."
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-09T19:20:01.130017Z",
+      "event_id": "statcan-daily:e4e7a8de7735fdd6142b",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Activities of multinational enterprises in Canada and abroad, <span class=\"refper\">2024 (actual) and 2025 (preliminary)</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-09T19:20:01.130017Z",
+      "event_id": "statcan-daily:18c98d71a7d6e23b9339",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Canadian System of Environmental–Economic Accounts: Energy use and greenhouse gas emissions, <span class=\"refper\">2024</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-09T19:20:01.130017Z",
+      "event_id": "statcan-daily:ab4c30b29f2082534209",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Employment by industry in rural Canada: Interactive dashboard, <span class=\"refper\">November 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-09T19:20:01.130017Z",
+      "event_id": "statcan-daily:afa41fc8a49e2a61369e",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Non-financial co-operatives in Canada, <span class=\"refper\">2024</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-09T19:20:01.130017Z",
+      "event_id": "statcan-daily:3fffd4830918a6bf7afc",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Revenue growth slows at Canadian colleges in 2024/2025 as provincial funding offsets lower tuition, <span class=\"refper\">2024/2025</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-09T07:24:51.692133Z",
-      "event_id": "house-committees:7ed949bdc7c3c24985a3",
+      "detected_at": "2026-12-09T19:20:01.130017Z",
+      "event_id": "bcuc-deadlines:c3befe158d190d8d2eaf",
       "schema_version": "1.0",
-      "source_id": "house-committees",
-      "title": "Transport, Infrastructure and Communities (TRAN) — Monday, November 16, 2026"
+      "source_id": "bcuc-deadlines",
+      "title": "Other — Wesgroup Strategic Ventures Limited Partnership and Wesgroup Strategic Ventures Ltd. Acquisition of a Reviewable Interest in River District Energy Limited Partnership and River District Ltd. — Letters of comment deadline"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-09T19:20:01.130017Z",
+      "event_id": "bcuc-proceedings:c61557f215cd09fba446",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Wesgroup SV Acquisition of a Reviewable Interest in RDE — Letters of comment deadline"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-09T19:20:01.130017Z",
+      "event_id": "iaac-major-projects:38907ef2a1e5a4f1d397",
+      "schema_version": "1.0",
+      "source_id": "iaac-major-projects",
+      "title": "Lazy Head Marine Terminal Project: — The participant funding application period closed on December 3, 2026."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-09T19:20:01.130017Z",
+      "event_id": "statcan-daily:e453fdfc49a6fe4738f9",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Accounting services, <span class=\"refper\">2025</span>"
     }
   ],
-  "generated_at": "2026-12-09T07:24:51.692133+00:00",
-  "run_id": "20261209T072451Z-ac23ab64",
+  "generated_at": "2026-12-09T19:20:01.130017+00:00",
+  "run_id": "20261209T192001Z-847df00e",
   "schema_version": "1.0"
 }
