@@ -1,277 +1,320 @@
 {
   "changes": [
     {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "cer-news:64a375e1ae23b70d5aff",
+      "change_type": "changed",
+      "changed_fields": [
+        "title",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "statcan-daily:3fffd4830918a6bf7afc",
       "schema_version": "1.0",
-      "source_id": "cer-news",
-      "title": "Correspondence - CER CEO response to letter from the Minister Energy and Natural Resources on Getting Major Projects Built in Canada"
+      "source_id": "statcan-daily",
+      "title": "Revenue growth slows at Canadian colleges in 2024/2025 as provincial funding offsets lower tuition"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "description",
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "statcan-key-indicators:e738468976405fe765d6",
+      "schema_version": "1.0",
+      "source_id": "statcan-key-indicators",
+      "title": "Canada's international investment position"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "house-committee-reports:86807d80e7153fe3f41a",
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "boc-speeches:11e3bd754260126bd177",
+      "schema_version": "1.0",
+      "source_id": "boc-speeches",
+      "title": "Media Availability: Greater Vancouver Board of Trade"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "boc-speeches:34c21e95d3cd8d205488",
+      "schema_version": "1.0",
+      "source_id": "boc-speeches",
+      "title": "Speech: Greater Vancouver Board of Trade"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "boc-upcoming:7917e51192dfcd838aa7",
+      "schema_version": "1.0",
+      "source_id": "boc-upcoming",
+      "title": "Interest Rate Announcement"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "finance-canada-news:bef6637a59db4937fdb6",
+      "schema_version": "1.0",
+      "source_id": "finance-canada-news",
+      "title": "Canada Growth Fund invests $125 million to expand Indigenous ownership of Northern telecommunications infrastructure and improve connectivity across the North"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "house-committee-reports:edf6e9ee554f787fb92d",
       "schema_version": "1.0",
       "source_id": "house-committee-reports",
-      "title": "Committee report presented: PACP — ArriveCAN"
+      "title": "Committee report presented: ENVI — The Road to Electric Vehicles: Balancing Emissions Reductions, A Competitive Automotive Sector and Consumer Choice"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "house-committee-reports:84d11412138a012f919a",
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "house-committee-reports:00aaab6663247fac7f41",
       "schema_version": "1.0",
       "source_id": "house-committee-reports",
-      "title": "Committee report presented: PACP — Current and Future Use of Federal Office Space"
+      "title": "Committee report presented: HESA — Review of the Governor in Council’s and the Minister’s Exercise of Their Powers and Performance of Their Duties and Functions Under the Building Canada Act"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "house-committee-reports:37dce937b22b288f76a2",
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "house-committee-reports:dc7add722fa5e0fcbd80",
       "schema_version": "1.0",
       "source_id": "house-committee-reports",
-      "title": "Committee report presented: PACP — Cyber Security Of Government Networks And Systems"
+      "title": "Committee report presented: HUMA — Bill S-233, An Act to amend the Criminal Code (assault against persons who provide health services and first responders)"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "house-committee-reports:6ea853e7f17262e48f4a",
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "house-committee-reports:e94243617e776e66c8c1",
       "schema_version": "1.0",
       "source_id": "house-committee-reports",
-      "title": "Committee report presented: PACP — Follow-up Study on Report 3, Access to Safe Drinking Water in First Nations Communities — Indigenous Services Canada"
+      "title": "Government response tabled: LANG — Proposals from the House of Commons Standing Committee on Official Languages Regarding the Draft Proposed Regulations Under Part VII of the Official Languages Act"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "house-committee-reports:5365ae25d986554a9d3b",
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "iaac-major-projects:4cd4d3f2bc5c0cb92d87",
+      "schema_version": "1.0",
+      "source_id": "iaac-major-projects",
+      "title": "Bruce C Nuclear Project: — The Impact Assessment Agency of Canada has reviewed the Impact Statement submitted by the proponent on November 27, 2026."
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "iaac-major-projects:829ff85e9dd7e4f504c5",
+      "schema_version": "1.0",
+      "source_id": "iaac-major-projects",
+      "title": "Lazy Head Marine Terminal Project: — The Impact Assessment Agency of Canada issued the Summary of Issues to the proponent on December 7, 2026, for the preparation of its response to the Summary of Issues."
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "statcan-daily:9da24019411ab4aca23b",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Canada's international investment position, <span class=\"refper\">third quarter 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "statcan-daily:ce0c018e3188c86f0147",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Canadian Community Health Survey, <span class=\"refper\">2025</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "statcan-daily:945cb202267d48a32978",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Leading indicator of international arrivals to Canada, <span class=\"refper\">November 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "statcan-daily:0d8b8acc06514ecabbbb",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Maple products, <span class=\"refper\">2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "bcuc-proceedings:03ec0f31e4612bd18004",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BCUC Enerpro Status as a Public Utility — G-261-26: Docket filing"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "bcuc-proceedings:e6208a6d7475f13ea698",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BCUC FPTA Fee Framework — G-262-26: Docket filing"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "boc-speeches:deac24a67efa25e39dbb",
+      "schema_version": "1.0",
+      "source_id": "boc-speeches",
+      "title": "Talking about an uncertain future"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "boc-upcoming:0cfd249e3c4657a91efb",
+      "schema_version": "1.0",
+      "source_id": "boc-upcoming",
+      "title": "Interest Rate Announcement"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "finance-canada-news:a24442abb11eae4057c5",
+      "schema_version": "1.0",
+      "source_id": "finance-canada-news",
+      "title": "Statement by the Minister of Finance and National Revenue on the establishment of the Defence, Security and Resilience Bank"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "house-committee-reports:4a605d41bae53b6b7b14",
       "schema_version": "1.0",
       "source_id": "house-committee-reports",
-      "title": "Committee report presented: PACP — The Canada-Wide Early Learning and Child Care System"
+      "title": "Government response tabled: FAAE — More than a Moment: Investing in Canada’s Arctic Security"
     },
     {
-      "change_type": "new",
+      "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "house-committee-reports:e75dae78f697f1d52fdf",
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "house-committee-reports:354f67820e661e728a19",
       "schema_version": "1.0",
       "source_id": "house-committee-reports",
-      "title": "Government response due: PACP — Follow-up Study on Report 3, Access to Safe Drinking Water in First Nations Communities — Indigenous Services Canada"
+      "title": "Government response tabled: FAAE — Securing Ukraine's Future"
     },
     {
-      "change_type": "new",
+      "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
+      "detected_at": "2026-12-10T19:22:19.606188Z",
       "event_id": "house-committee-reports:6659a13414d826d59e3d",
       "schema_version": "1.0",
       "source_id": "house-committee-reports",
       "title": "Government response tabled: PROC — The Impact Of U.S. Tariffs on the Tool, Die, Mould and Metallurgical Manufacturing Industries in Canada"
     },
     {
-      "change_type": "new",
+      "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
+      "detected_at": "2026-12-10T19:22:19.606188Z",
       "event_id": "house-committee-reports:f331ad5dbbe5ba8b6705",
       "schema_version": "1.0",
       "source_id": "house-committee-reports",
       "title": "Government response tabled: SRSR — Bill C-244, An Act to amend the Canadian Environmental Protection Act, 1999 and the Wrecked, Abandoned or Hazardous Vessels Act"
     },
     {
-      "change_type": "new",
+      "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "iaac-major-projects:e1186c0555e0c7d8dfe7",
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "iaac-major-projects:eb44dd72633dbb612cd8",
       "schema_version": "1.0",
       "source_id": "iaac-major-projects",
-      "title": "Marban Gold Mine Project: — The public comment period on the draft tailored information and studies guidelines closed on December 9, 2026."
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "iaac-major-projects:abf30f90c15bb72de49a",
-      "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "North Island Mine Project: — The Impact Assessment Agency of Canada and British Columbia’s Environmental Assessment Office invite Indigenous Peoples and the public to review the summary of the Initial Project Description for the North Island Mine"
+      "title": "Regional Assessment of Oil and Gas Exploratory Drilling in the Canada-Nova Scotia Offshore Area: — The public comment period on the draft Regional Assessment Report closed on December 4, 2026."
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "bc-legal-orders:6f5844691a429e5a7fd9",
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "statcan-daily:66b1f0c3bddd679e8928",
       "schema_version": "1.0",
-      "source_id": "bc-legal-orders",
-      "title": "B.C. Order in Council 395: PUBLIC SAFETY AND SOLICITOR GENERAL Motor Vehicle, s. 83.1 (8) Effective September 30, 2026, the Motor Vehicle Act Regulations, B.C. Reg. 26/58, are amended as set out in the Sc..."
+      "source_id": "statcan-daily",
+      "title": "Adult criminal court and youth court, preliminary quarterly data, <span class=\"refper\">first quarter of 2026/2027</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "bc-legal-orders:758d2b9d122e01e02e7e",
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "statcan-daily:ef3f6315ae0fbca40b66",
       "schema_version": "1.0",
-      "source_id": "bc-legal-orders",
-      "title": "B.C. Order in Council 397: WATER, LAND AND RESOURCE STEWARDSHIP Wildlife, s. 108 (2) and (3) (a) Paragraph (a) of B.C. Reg. 66/2026 is repealed, and (b) effective October 1, 2026, the Designation and Exem..."
+      "source_id": "statcan-daily",
+      "title": "Electric Power Selling Price Index, <span class=\"refper\">September 2026</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "bcuc-deadlines:73a53b339f7c00451144",
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "statcan-daily:80b6aba29ab8a88f6ec5",
       "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "FortisBC Alternative Energy Services — Certificate of Public Convenience and Necessity for the Kwasen Village District Thermal Energy System — KVULP reply to letters of comment, if any, and final arguments"
+      "source_id": "statcan-daily",
+      "title": "Energy supply and demand, <span class=\"refper\">2025</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "bcuc-proceedings:359a2f291bd873ea3dbc",
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "statcan-daily:dd8afcb64f7e30b3af09",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro Optional Fixed Bill Plus Rate — C2-2: RCIA submitting Information Request No. 1 to BC Hydro"
+      "source_id": "statcan-daily",
+      "title": "Farm product prices, <span class=\"refper\">September 2026</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "bcuc-proceedings:1f38e07cef091c79f46d",
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "statcan-daily:04827efb7fb2f435d8bc",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro Optional Fixed Bill Plus Rate — C3-2: COSCO submitting Information Request No. 1 to BC Hydro"
+      "source_id": "statcan-daily",
+      "title": "Industrial Water Survey, <span class=\"refper\">2024</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "bcuc-proceedings:206f477334e20e6bd68c",
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "statcan-daily:cdcf30ebe7fbae24fbd1",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro Optional Fixed Bill Plus Rate — C4-2: CSC submitting Information Request No. 1 to BC Hydro"
+      "source_id": "statcan-daily",
+      "title": "Prepared Food and Beverage Sales Survey, <span class=\"refper\">2025</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "bcuc-proceedings:991fbbcecd13c204f9c7",
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "statcan-daily:e0c4f9d267313666f8d6",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro Optional Fixed Bill Plus Rate — D-2: SHAFFER, C. (SHAFFER) – Letter of Comment"
+      "source_id": "statcan-daily",
+      "title": "Trends in police-reported family violence and intimate partner violence in Canada, <span class=\"refper\">2025</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "bcuc-proceedings:cee552ddf4dbca53631c",
+      "detected_at": "2026-12-10T19:22:19.606188Z",
+      "event_id": "statcan-key-indicators:c3bf3d5adb13ff6baddb",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FAES-KVULP CPCN for the Kwasen Village District TES — KVULP reply to letters of comment, if any, and final arguments"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "house-committee-reports:ed23acd2e4471fd7cb07",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Committee report presented: HESA — Supplementary Estimates (B), 2026-27: Votes 1b and 5b under Atlantic Canada Opportunities Agency, Vote 5b under Canadian Northern Economic Development Agency, Votes 1b, 5b and 10b under Canadian Space Agency, Votes 1b, 5b and 10b under Department of Industry, Votes 1b and 5b under Department of Western Economic Diversification, Votes 1b and 5b under Economic Development Agency of Canada for the Regions of Quebec, Votes 1b and 5b under Federal Economic Development Agency for Northern Ontario, Votes 1b and 5b under Federal Economic Development Agency for Southern Ontario, Votes 1b, 5b and 10b under National Research Council of Canada, Votes 1b and 5b under Natural Sciences and Engineering Research Council, Votes 1b and 5b under Pacific Economic Development Agency of Canada, Vote 5b under Social Sciences and Humanities Research Council, Vote 1b under Standards Council of Canada, Vote 1b under Statistics Canada"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "house-committee-reports:954c6c0953383cc485eb",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: CHPC — The Impact Of U.S. Tariffs on the Tool, Die, Mould and Metallurgical Manufacturing Industries in Canada"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "house-committee-reports:f29b8123770d610deb1f",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: ENVI — Proposals from the House of Commons Standing Committee on Official Languages Regarding the Draft Proposed Regulations Under Part VII of the Official Languages Act"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "house-committee-reports:22fb0a14294298aeaea9",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: FAAE — A War on Civilians: Addressing the Human Toll of the Conflict in Sudan"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "house-committee-reports:8d7954264dda1f9c6237",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: FINA — Structural Challenges in Canada's Beef and Pork Supply Chains: Toward Greater Food Sovereignty"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "house-committee-reports:0caf8f675bb3bbfc2140",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: INAN — 2025 Reports of the Auditor General of Canada: Follow-Up on Programs for First Nations"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "house-committee-reports:71590c8f10638b48c646",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: INDU — Bill C-38, An Act to amend the Excise Tax Act (extension of the federal fuel excise tax relief)"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "house-committee-reports:fa6db0ef389aa7d1d6b3",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: INDU — Improving Productivity in Canada"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "house-committee-reports:5540174a00356d21a773",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: LANG — Proposals from the House of Commons Standing Committee on Official Languages Regarding the Proposed Official Languages Administrative Monetary Penalties Regulations"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "iaac-major-projects:3d2d9a1d4fd19eb32e68",
-      "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Eastern Bridge Project: — The Impact Assessment Agency of Canada decided that an impact assessment for the designated project is required and has issued its impact assessment decision with reasons."
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T07:25:01.923470Z",
-      "event_id": "iaac-major-projects:6588fe1e2b83042b92b5",
-      "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Marban Gold Mine Project: — The Impact Assessment Agency of Canada is inviting Indigenous Peoples and the public to provide comments by December 9, 2026, on the draft tailored information and studies guidelines."
+      "source_id": "statcan-key-indicators",
+      "title": "Payroll employment, earnings and hours, and job vacancies"
     }
   ],
-  "generated_at": "2026-12-10T07:25:01.923470+00:00",
-  "run_id": "20261210T072501Z-98e526fb",
+  "generated_at": "2026-12-10T19:22:19.606188+00:00",
+  "run_id": "20261210T192219Z-da4cfa19",
   "schema_version": "1.0"
 }
