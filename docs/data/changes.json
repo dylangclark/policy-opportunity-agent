@@ -1,320 +1,124 @@
 {
   "changes": [
     {
-      "change_type": "changed",
-      "changed_fields": [
-        "title",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "statcan-daily:3fffd4830918a6bf7afc",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Revenue growth slows at Canadian colleges in 2024/2025 as provincial funding offsets lower tuition"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "description",
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "statcan-key-indicators:e738468976405fe765d6",
-      "schema_version": "1.0",
-      "source_id": "statcan-key-indicators",
-      "title": "Canada's international investment position"
-    },
-    {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "boc-speeches:11e3bd754260126bd177",
-      "schema_version": "1.0",
-      "source_id": "boc-speeches",
-      "title": "Media Availability: Greater Vancouver Board of Trade"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "boc-speeches:34c21e95d3cd8d205488",
-      "schema_version": "1.0",
-      "source_id": "boc-speeches",
-      "title": "Speech: Greater Vancouver Board of Trade"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "boc-upcoming:7917e51192dfcd838aa7",
-      "schema_version": "1.0",
-      "source_id": "boc-upcoming",
-      "title": "Interest Rate Announcement"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "finance-canada-news:bef6637a59db4937fdb6",
-      "schema_version": "1.0",
-      "source_id": "finance-canada-news",
-      "title": "Canada Growth Fund invests $125 million to expand Indigenous ownership of Northern telecommunications infrastructure and improve connectivity across the North"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "house-committee-reports:edf6e9ee554f787fb92d",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Committee report presented: ENVI — The Road to Electric Vehicles: Balancing Emissions Reductions, A Competitive Automotive Sector and Consumer Choice"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "house-committee-reports:00aaab6663247fac7f41",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Committee report presented: HESA — Review of the Governor in Council’s and the Minister’s Exercise of Their Powers and Performance of Their Duties and Functions Under the Building Canada Act"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "house-committee-reports:dc7add722fa5e0fcbd80",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Committee report presented: HUMA — Bill S-233, An Act to amend the Criminal Code (assault against persons who provide health services and first responders)"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "house-committee-reports:e94243617e776e66c8c1",
-      "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: LANG — Proposals from the House of Commons Standing Committee on Official Languages Regarding the Draft Proposed Regulations Under Part VII of the Official Languages Act"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "iaac-major-projects:4cd4d3f2bc5c0cb92d87",
-      "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Bruce C Nuclear Project: — The Impact Assessment Agency of Canada has reviewed the Impact Statement submitted by the proponent on November 27, 2026."
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "iaac-major-projects:829ff85e9dd7e4f504c5",
-      "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Lazy Head Marine Terminal Project: — The Impact Assessment Agency of Canada issued the Summary of Issues to the proponent on December 7, 2026, for the preparation of its response to the Summary of Issues."
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "statcan-daily:9da24019411ab4aca23b",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Canada's international investment position, <span class=\"refper\">third quarter 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "statcan-daily:ce0c018e3188c86f0147",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Canadian Community Health Survey, <span class=\"refper\">2025</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "statcan-daily:945cb202267d48a32978",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Leading indicator of international arrivals to Canada, <span class=\"refper\">November 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "statcan-daily:0d8b8acc06514ecabbbb",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Maple products, <span class=\"refper\">2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "bcuc-proceedings:03ec0f31e4612bd18004",
+      "detected_at": "2026-12-11T07:23:33.125983Z",
+      "event_id": "bcuc-proceedings:0dd0ce7f9023cb7fa519",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "BCUC Enerpro Status as a Public Utility — G-261-26: Docket filing"
+      "title": "FEI 2027 LNG Rate Schedules 46 and 48 Permanent Rates — A-1: Panel Appointment"
     },
     {
-      "change_type": "removed",
+      "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "bcuc-proceedings:e6208a6d7475f13ea698",
+      "detected_at": "2026-12-11T07:23:33.125983Z",
+      "event_id": "bcuc-proceedings:ebda1b71a9858ee612c1",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "BCUC FPTA Fee Framework — G-262-26: Docket filing"
+      "title": "FEI 2027 LNG Rate Schedules 46 and 48 Permanent Rates — B-1: FORTISBC ENERGY INC. (FEI) - 2027 LNG Rate Schedules 46 and 48 Permanent Rates Application"
     },
     {
-      "change_type": "removed",
+      "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "boc-speeches:deac24a67efa25e39dbb",
+      "detected_at": "2026-12-11T07:23:33.125983Z",
+      "event_id": "bcuc-proceedings:f3cb8b363abc84350ab2",
       "schema_version": "1.0",
-      "source_id": "boc-speeches",
-      "title": "Talking about an uncertain future"
+      "source_id": "bcuc-proceedings",
+      "title": "FEI 2027 LNG Rate Schedules 46 and 48 Permanent Rates — G-270-26: Docket filing"
     },
     {
-      "change_type": "removed",
+      "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "boc-upcoming:0cfd249e3c4657a91efb",
+      "detected_at": "2026-12-11T07:23:33.125983Z",
+      "event_id": "bcuc-proceedings:a4ca1e94ccfa3fcb6aee",
       "schema_version": "1.0",
-      "source_id": "boc-upcoming",
-      "title": "Interest Rate Announcement"
+      "source_id": "bcuc-proceedings",
+      "title": "PNG West 2027 Revenue Stabilization Adjustment Mechanism Change — A-1: Panel Appointment"
     },
     {
-      "change_type": "removed",
+      "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "finance-canada-news:a24442abb11eae4057c5",
+      "detected_at": "2026-12-11T07:23:33.125983Z",
+      "event_id": "bcuc-proceedings:b3c2383c80707ae1f20b",
       "schema_version": "1.0",
-      "source_id": "finance-canada-news",
-      "title": "Statement by the Minister of Finance and National Revenue on the establishment of the Defence, Security and Resilience Bank"
+      "source_id": "bcuc-proceedings",
+      "title": "PNG West 2027 Revenue Stabilization Adjustment Mechanism Change — B-1: PACIFIC NORTHERN GAS (WEST) LTD. (PNG WEST) - 2027 Revenue Stabilization Adjustment Mechanism Change Application"
     },
     {
-      "change_type": "removed",
+      "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "house-committee-reports:4a605d41bae53b6b7b14",
+      "detected_at": "2026-12-11T07:23:33.125983Z",
+      "event_id": "bcuc-proceedings:353d5c0150b85859a6d9",
       "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: FAAE — More than a Moment: Investing in Canada’s Arctic Security"
+      "source_id": "bcuc-proceedings",
+      "title": "PNG West 2027 Revenue Stabilization Adjustment Mechanism Change — G-266-26: Docket filing"
     },
     {
-      "change_type": "removed",
+      "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "house-committee-reports:354f67820e661e728a19",
+      "detected_at": "2026-12-11T07:23:33.125983Z",
+      "event_id": "bcuc-proceedings:6a37c88b2415d6e1f1fd",
       "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: FAAE — Securing Ukraine's Future"
+      "source_id": "bcuc-proceedings",
+      "title": "PNG(NE) 2027 Revenue Stabilization Adjustment Mechanism Change — A-1: Panel Appointment"
     },
     {
-      "change_type": "removed",
+      "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "house-committee-reports:6659a13414d826d59e3d",
+      "detected_at": "2026-12-11T07:23:33.125983Z",
+      "event_id": "bcuc-proceedings:a103f71fc4de44d71983",
       "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: PROC — The Impact Of U.S. Tariffs on the Tool, Die, Mould and Metallurgical Manufacturing Industries in Canada"
+      "source_id": "bcuc-proceedings",
+      "title": "PNG(NE) 2027 Revenue Stabilization Adjustment Mechanism Change — B-1: PACIFIC NORTHERN GAS (N.E.) LTD. (PNG(NE)) - 2027 Revenue Stabilization Adjustment Mechanism Change for Fort St. John/Dawson Creek and Tumbler Ridge Service Areas Application"
     },
     {
-      "change_type": "removed",
+      "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "house-committee-reports:f331ad5dbbe5ba8b6705",
+      "detected_at": "2026-12-11T07:23:33.125983Z",
+      "event_id": "bcuc-proceedings:a6c09e678cb1c3d37af1",
       "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: SRSR — Bill C-244, An Act to amend the Canadian Environmental Protection Act, 1999 and the Wrecked, Abandoned or Hazardous Vessels Act"
+      "source_id": "bcuc-proceedings",
+      "title": "PNG(NE) 2027 Revenue Stabilization Adjustment Mechanism Change — G-267-26: Docket filing"
     },
     {
-      "change_type": "removed",
+      "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "iaac-major-projects:eb44dd72633dbb612cd8",
+      "detected_at": "2026-12-11T07:23:33.125983Z",
+      "event_id": "iaac-major-projects:6f7ee9040d71992ab8d9",
       "schema_version": "1.0",
       "source_id": "iaac-major-projects",
-      "title": "Regional Assessment of Oil and Gas Exploratory Drilling in the Canada-Nova Scotia Offshore Area: — The public comment period on the draft Regional Assessment Report closed on December 4, 2026."
+      "title": "North Island Mine Project: — The public comment period on the summary of the Initial Project Description, British Columbia's Environmental Assessment Office's substitution request, and the funding application period are now closed."
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "statcan-daily:66b1f0c3bddd679e8928",
+      "detected_at": "2026-12-11T07:23:33.125983Z",
+      "event_id": "bcuc-proceedings:4dd1b2df74247190e364",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Adult criminal court and youth court, preliminary quarterly data, <span class=\"refper\">first quarter of 2026/2027</span>"
+      "source_id": "bcuc-proceedings",
+      "title": "BCUC Metergy Status as a Public Utility — D-32: HUNT, R. (HUNT) – Letter of Comment"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "statcan-daily:ef3f6315ae0fbca40b66",
+      "detected_at": "2026-12-11T07:23:33.125983Z",
+      "event_id": "bcuc-proceedings:72133a0a6d0ef453f855",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Electric Power Selling Price Index, <span class=\"refper\">September 2026</span>"
+      "source_id": "bcuc-proceedings",
+      "title": "PNG West Metering Infrastructure Replacement and AMR Expenditures — B-5: PNG submitting confirmation of social media reminder posts in compliance with Order G-199-26"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "statcan-daily:80b6aba29ab8a88f6ec5",
+      "detected_at": "2026-12-11T07:23:33.125983Z",
+      "event_id": "iaac-major-projects:abf30f90c15bb72de49a",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Energy supply and demand, <span class=\"refper\">2025</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "statcan-daily:dd8afcb64f7e30b3af09",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Farm product prices, <span class=\"refper\">September 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "statcan-daily:04827efb7fb2f435d8bc",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Industrial Water Survey, <span class=\"refper\">2024</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "statcan-daily:cdcf30ebe7fbae24fbd1",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Prepared Food and Beverage Sales Survey, <span class=\"refper\">2025</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "statcan-daily:e0c4f9d267313666f8d6",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Trends in police-reported family violence and intimate partner violence in Canada, <span class=\"refper\">2025</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-10T19:22:19.606188Z",
-      "event_id": "statcan-key-indicators:c3bf3d5adb13ff6baddb",
-      "schema_version": "1.0",
-      "source_id": "statcan-key-indicators",
-      "title": "Payroll employment, earnings and hours, and job vacancies"
+      "source_id": "iaac-major-projects",
+      "title": "North Island Mine Project: — The Impact Assessment Agency of Canada and British Columbia’s Environmental Assessment Office invite Indigenous Peoples and the public to review the summary of the Initial Project Description for the North Island Mine"
     }
   ],
-  "generated_at": "2026-12-10T19:22:19.606188+00:00",
-  "run_id": "20261210T192219Z-da4cfa19",
+  "generated_at": "2026-12-11T07:23:33.125983+00:00",
+  "run_id": "20261211T072333Z-490ba230",
   "schema_version": "1.0"
 }
