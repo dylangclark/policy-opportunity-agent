@@ -1,124 +1,269 @@
 {
   "changes": [
     {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-11T07:23:33.125983Z",
-      "event_id": "bcuc-proceedings:0dd0ce7f9023cb7fa519",
+      "change_type": "changed",
+      "changed_fields": [
+        "title",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "statcan-daily:ce0c018e3188c86f0147",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FEI 2027 LNG Rate Schedules 46 and 48 Permanent Rates — A-1: Panel Appointment"
+      "source_id": "statcan-daily",
+      "title": "Exploring Mental Health Among Men and Boys in Canada, <span class=\"refper\">2025</span>"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "statcan-key-indicators:2047f243cd77610b7ff6",
+      "schema_version": "1.0",
+      "source_id": "statcan-key-indicators",
+      "title": "Building permits"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "description",
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "statcan-key-indicators:4ea32d59dbac8053c1f3",
+      "schema_version": "1.0",
+      "source_id": "statcan-key-indicators",
+      "title": "National balance sheet and financial flow accounts"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T07:23:33.125983Z",
-      "event_id": "bcuc-proceedings:ebda1b71a9858ee612c1",
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "bc-regulations:276f87d0022062d7b4be",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FEI 2027 LNG Rate Schedules 46 and 48 Permanent Rates — B-1: FORTISBC ENERGY INC. (FEI) - 2027 LNG Rate Schedules 46 and 48 Permanent Rates Application"
+      "source_id": "bc-regulations",
+      "title": "453/2026 Amends, effective February 8, 2027, B.C. Regs. 4/2013 — Identification Card Regulation 26/58 — Motor Vehicle Act Regulations 172/2026 December 4, 2026"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T07:23:33.125983Z",
-      "event_id": "bcuc-proceedings:f3cb8b363abc84350ab2",
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "bc-regulations:059046108caf788c4f35",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FEI 2027 LNG Rate Schedules 46 and 48 Permanent Rates — G-270-26: Docket filing"
+      "source_id": "bc-regulations",
+      "title": "454/2026 Amends B.C. Reg. 307/2004 — Special Direction IC2 to the British Columbia Utilities Commission 171/2026 December 4, 2026"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T07:23:33.125983Z",
-      "event_id": "bcuc-proceedings:a4ca1e94ccfa3fcb6aee",
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "finance-canada-news:68c7db03abec0a42215e",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "PNG West 2027 Revenue Stabilization Adjustment Mechanism Change — A-1: Panel Appointment"
+      "source_id": "finance-canada-news",
+      "title": "Minister of Finance brings provincial and territorial counterparts together to advance Canada's ambitious growth and innovation agenda"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T07:23:33.125983Z",
-      "event_id": "bcuc-proceedings:b3c2383c80707ae1f20b",
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "gazette-part-i:561f1ef2013ec3f96702",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "PNG West 2027 Revenue Stabilization Adjustment Mechanism Change — B-1: PACIFIC NORTHERN GAS (WEST) LTD. (PNG WEST) - 2027 Revenue Stabilization Adjustment Mechanism Change Application"
+      "source_id": "gazette-part-i",
+      "title": "Canada Gazette - Part I, December 12, 2026, volume 160, number 50"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T07:23:33.125983Z",
-      "event_id": "bcuc-proceedings:353d5c0150b85859a6d9",
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "house-committee-reports:6e0bea83e3d538896db7",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "PNG West 2027 Revenue Stabilization Adjustment Mechanism Change — G-266-26: Docket filing"
+      "source_id": "house-committee-reports",
+      "title": "Committee report presented: INDU — Supplementary Estimates (B), 2026-27: Votes 1b and 5b under Atlantic Canada Opportunities Agency, Vote 5b under Canadian Northern Economic Development Agency, Votes 1b, 5b and 10b under Canadian Space Agency, Votes 1b, 5b and 10b under Department of Industry, Votes 1b and 5b under Department of Western Economic Diversification, Votes 1b and 5b under Economic Development Agency of Canada for the Regions of Quebec, Votes 1b and 5b under Federal Economic Development Agency for Northern Ontario, Votes 1b and 5b under Federal Economic Development Agency for Southern Ontario, Votes 1b, 5b and 10b under National Research Council of Canada, Votes 1b and 5b under Natural Sciences and Engineering Research Council, Votes 1b and 5b under Pacific Economic Development Agency of Canada, Vote 5b under Social Sciences and Humanities Research Council, Vote 1b under Standards Council of Canada, Vote 1b under Statistics Canada"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T07:23:33.125983Z",
-      "event_id": "bcuc-proceedings:6a37c88b2415d6e1f1fd",
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "house-committee-reports:784b9a34f30dbe9770c4",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "PNG(NE) 2027 Revenue Stabilization Adjustment Mechanism Change — A-1: Panel Appointment"
+      "source_id": "house-committee-reports",
+      "title": "Committee report presented: JUST — Bill S-233, An Act to amend the Criminal Code (assault against persons who provide health services and first responders)"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T07:23:33.125983Z",
-      "event_id": "bcuc-proceedings:a103f71fc4de44d71983",
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "house-committee-reports:d99939143a16f2c55d63",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "PNG(NE) 2027 Revenue Stabilization Adjustment Mechanism Change — B-1: PACIFIC NORTHERN GAS (N.E.) LTD. (PNG(NE)) - 2027 Revenue Stabilization Adjustment Mechanism Change for Fort St. John/Dawson Creek and Tumbler Ridge Service Areas Application"
+      "source_id": "house-committee-reports",
+      "title": "Committee report presented: PACP — Professional Services Contracts—McKinsey & Company"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T07:23:33.125983Z",
-      "event_id": "bcuc-proceedings:a6c09e678cb1c3d37af1",
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "house-committee-reports:0e9937c55a4f2f281a47",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "PNG(NE) 2027 Revenue Stabilization Adjustment Mechanism Change — G-267-26: Docket filing"
+      "source_id": "house-committee-reports",
+      "title": "Government response due: JUST — Bill S-233, An Act to amend the Criminal Code (assault against persons who provide health services and first responders)"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T07:23:33.125983Z",
-      "event_id": "iaac-major-projects:6f7ee9040d71992ab8d9",
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "house-committee-reports:0103e04a16640a0e5926",
+      "schema_version": "1.0",
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: FEWO — Proposals from the House of Commons Standing Committee on Official Languages Regarding the Draft Proposed Regulations Under Part VII of the Official Languages Act"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "house-committee-reports:57c868aca789f8cfdc51",
+      "schema_version": "1.0",
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: NDDN — Bill C-38, An Act to amend the Excise Tax Act (extension of the federal fuel excise tax relief)"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "iaac-major-projects:024ca8b34887c8f195b5",
       "schema_version": "1.0",
       "source_id": "iaac-major-projects",
-      "title": "North Island Mine Project: — The public comment period on the summary of the Initial Project Description, British Columbia's Environmental Assessment Office's substitution request, and the funding application period are now closed."
+      "title": "Webequie Supply Road Project: — An administrative update has been made to the decision statement to correct editorial and translation errors."
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "statcan-daily:2484812ba5a88c73e594",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Building permits, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "statcan-daily:88c45e6847c1abc86fc1",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Canadian Sexual and Reproductive Health Survey, <span class=\"refper\">2024 to 2025</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "statcan-daily:164260938722e6e86c57",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Consumer goods rental sector, <span class=\"refper\">2025</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "statcan-daily:6ac1f4fb393bffe5d1e7",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Farm product prices, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "statcan-daily:46c008515c99798d34ff",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "National balance sheet and financial flow accounts, <span class=\"refper\">third quarter 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "statcan-daily:46419cf7147c9046996e",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Production and value of honey, <span class=\"refper\">2026</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-11T07:23:33.125983Z",
-      "event_id": "bcuc-proceedings:4dd1b2df74247190e364",
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "bcuc-deadlines:fb63de56dd85eb43377c",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Other — Wesgroup Strategic Ventures Limited Partnership and Wesgroup Strategic Ventures Ltd. Acquisition of a Reviewable Interest in River District Energy Limited Partnership and River District Ltd. — Wesgroup SV reply to letters of comment, if any, and final arguments"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "bcuc-proceedings:71f5a6b62ca01bc9a339",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — D-32: HUNT, R. (HUNT) – Letter of Comment"
+      "title": "Wesgroup SV Acquisition of a Reviewable Interest in RDE — Wesgroup SV reply to letters of comment, if any, and final arguments"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-11T07:23:33.125983Z",
-      "event_id": "bcuc-proceedings:72133a0a6d0ef453f855",
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "gazette-part-i:4b0c208a4029806c4c7e",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "PNG West Metering Infrastructure Replacement and AMR Expenditures — B-5: PNG submitting confirmation of social media reminder posts in compliance with Order G-199-26"
+      "source_id": "gazette-part-i",
+      "title": "Canada Gazette - Part I, October 24, 2026, volume 160, number 43"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-11T07:23:33.125983Z",
-      "event_id": "iaac-major-projects:abf30f90c15bb72de49a",
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "house-committee-reports:00aaab6663247fac7f41",
       "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "North Island Mine Project: — The Impact Assessment Agency of Canada and British Columbia’s Environmental Assessment Office invite Indigenous Peoples and the public to review the summary of the Initial Project Description for the North Island Mine"
+      "source_id": "house-committee-reports",
+      "title": "Committee report presented: HESA — Review of the Governor in Council’s and the Minister’s Exercise of Their Powers and Performance of Their Duties and Functions Under the Building Canada Act"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "house-committee-reports:dc7add722fa5e0fcbd80",
+      "schema_version": "1.0",
+      "source_id": "house-committee-reports",
+      "title": "Committee report presented: HUMA — Bill S-233, An Act to amend the Criminal Code (assault against persons who provide health services and first responders)"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "house-committee-reports:57263755eb8cc6daac88",
+      "schema_version": "1.0",
+      "source_id": "house-committee-reports",
+      "title": "Committee report presented: INDU — Supplementary Estimates (B), 2026-27: Votes 1b and 5b under Atlantic Canada Opportunities Agency, Vote 5b under Canadian Northern Economic Development Agency, Votes 1b, 5b and 10b under Canadian Space Agency, Votes 1b, 5b and 10b under Department of Industry, Votes 1b and 5b under Department of Western Economic Diversification, Votes 1b and 5b under Economic Development Agency of Canada for the Regions of Quebec, Votes 1b and 5b under Federal Economic Development Agency for Northern Ontario, Votes 1b and 5b under Federal Economic Development Agency for Southern Ontario, Votes 1b, 5b and 10b under National Research Council of Canada, Votes 1b and 5b under Natural Sciences and Engineering Research Council, Votes 1b and 5b under Pacific Economic Development Agency of Canada, Vote 5b under Social Sciences and Humanities Research Council, Vote 1b under Standards Council of Canada, Vote 1b under Statistics Canada"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "house-committee-reports:e94243617e776e66c8c1",
+      "schema_version": "1.0",
+      "source_id": "house-committee-reports",
+      "title": "Government response tabled: LANG — Proposals from the House of Commons Standing Committee on Official Languages Regarding the Draft Proposed Regulations Under Part VII of the Official Languages Act"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-11T19:18:26.477621Z",
+      "event_id": "statcan-key-indicators:e2b84631433d4a75e841",
+      "schema_version": "1.0",
+      "source_id": "statcan-key-indicators",
+      "title": "Canada's balance of international payments"
     }
   ],
-  "generated_at": "2026-12-11T07:23:33.125983+00:00",
-  "run_id": "20261211T072333Z-490ba230",
+  "generated_at": "2026-12-11T19:18:26.477621+00:00",
+  "run_id": "20261211T191826Z-3bfcd823",
   "schema_version": "1.0"
 }

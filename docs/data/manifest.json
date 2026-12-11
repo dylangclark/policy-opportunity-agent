@@ -1,56 +1,55 @@
 {
   "counts": {
-    "changes": 13,
-    "events": 594,
-    "opportunities": 471,
+    "changes": 28,
+    "events": 603,
+    "opportunities": 481,
     "sources": 31
   },
   "files": {
     "changes": {
-      "bytes": 5494,
-      "count": 13,
+      "bytes": 12928,
+      "count": 28,
       "path": "changes.json",
-      "sha256": "f4ef50db63b9105259cd455894dfecbc3b9f019bd6e976476027f8e8f4ee5176"
+      "sha256": "65d50893dfb675dd45aeb20f39cbfe86affc95cb49f22b38eae12cb7cd630043"
     },
     "events": {
-      "bytes": 948194,
-      "count": 594,
+      "bytes": 964785,
+      "count": 603,
       "path": "events.json",
-      "sha256": "17174bcfc0935d13e24b4e9cb17a4c521ba57cf6091c7236eb0b76bbed5f500c"
+      "sha256": "4cda34a8abc40810db654fd957d44f043738c5772ef30d3b056c321912f8fa90"
     },
     "heartbeat": {
-      "bytes": 265,
+      "bytes": 248,
       "path": "heartbeat.json",
-      "sha256": "8083376ba305e31f0e85c74bc4f3bebc5e9b36dddcac9737f4d91aff8ebf8c29"
+      "sha256": "a971b492a81b518e2713476e1dc1e147b80b8b1561af6e22310e61c6e0874e6d"
     },
     "opportunities": {
-      "bytes": 897455,
-      "count": 471,
+      "bytes": 917486,
+      "count": 481,
       "path": "opportunities.json",
-      "sha256": "d67b80aa82ff9c1f278827bab774f19d39bc7569520cbdf915e1acc8fd49d2de"
+      "sha256": "8879501425448b07f12c4628e186c51ccd47b35924ec9fa6c6535b060754629e"
     },
     "source_status": {
-      "bytes": 17545,
+      "bytes": 15659,
       "count": 31,
       "path": "source-status.json",
-      "sha256": "d12f499cee7d1941cde06effde3d143312a88c9972b1f034c35fc0e905370da1"
+      "sha256": "066dda6cc7767345e9e35fa4558992737de246e690ff965987b483424f8c819d"
     }
   },
-  "generated_at": "2026-12-11T07:23:33.125983Z",
+  "generated_at": "2026-12-11T19:18:26.477621Z",
   "horizons": {
     "execution_days": 14,
     "lookback_days": 14,
     "preparation_days": 30,
     "scouting_days": 90
   },
-  "run_id": "20261211T072333Z-490ba230",
+  "run_id": "20261211T191826Z-3bfcd823",
   "schema_version": "1.0",
   "source_summary": {
     "disabled": 3,
-    "failed": 1,
-    "not_modified": 7,
-    "ok": 17,
-    "partial": 3
+    "not_modified": 4,
+    "ok": 22,
+    "partial": 2
   },
   "status": "partial",
   "timezone": "America/Vancouver"
