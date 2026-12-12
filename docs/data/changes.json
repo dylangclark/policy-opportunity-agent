@@ -1,269 +1,421 @@
 {
   "changes": [
     {
-      "change_type": "changed",
-      "changed_fields": [
-        "title",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "statcan-daily:ce0c018e3188c86f0147",
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legal-orders:3137d21d585fd18faf80",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Exploring Mental Health Among Men and Boys in Canada, <span class=\"refper\">2025</span>"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "statcan-key-indicators:2047f243cd77610b7ff6",
-      "schema_version": "1.0",
-      "source_id": "statcan-key-indicators",
-      "title": "Building permits"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "description",
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "statcan-key-indicators:4ea32d59dbac8053c1f3",
-      "schema_version": "1.0",
-      "source_id": "statcan-key-indicators",
-      "title": "National balance sheet and financial flow accounts"
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 449: Public Service, s. 15 The described appointment made by OIC 438/2026 is rescinded, and Zachary Kenneth James Fletcher is appointed as Manager of Legislative Affairs in the Offic..."
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "bc-regulations:276f87d0022062d7b4be",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legal-orders:9edf3eed93524ffdeba5",
       "schema_version": "1.0",
-      "source_id": "bc-regulations",
-      "title": "453/2026 Amends, effective February 8, 2027, B.C. Regs. 4/2013 — Identification Card Regulation 26/58 — Motor Vehicle Act Regulations 172/2026 December 4, 2026"
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 450: Public Service, s. 15 Effective December 2, the appointments set out in the Appendix are made as described. [re: Administrative Coordinators and Administrative Assistants in var..."
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "bc-regulations:059046108caf788c4f35",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legal-orders:55ca3deb2e2f0136b793",
       "schema_version": "1.0",
-      "source_id": "bc-regulations",
-      "title": "454/2026 Amends B.C. Reg. 307/2004 — Special Direction IC2 to the British Columbia Utilities Commission 171/2026 December 4, 2026"
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 453: FINANCE Motor Vehicle Amendment, 2026, s. 11; Motor Vehicle, ss. 25 (14.1) and (14.2), 33.1 and 210 (3) Effective February 8, 2027, (a) sections 2, 3 and 5 to 7 of the Motor Veh..."
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "finance-canada-news:68c7db03abec0a42215e",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legal-orders:a89039d8290e88f8d488",
       "schema_version": "1.0",
-      "source_id": "finance-canada-news",
-      "title": "Minister of Finance brings provincial and territorial counterparts together to advance Canada's ambitious growth and innovation agenda"
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 454: FINANCE Insurance Corporation, ss. 44 and 47 The Special Direction IC2 to the British Columbia Utilities Commission, B.C. Reg. 307 /2004, is amended as set out in the Schedule."
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "gazette-part-i:561f1ef2013ec3f96702",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legal-orders:4d5f2b059f99647f9c04",
       "schema_version": "1.0",
-      "source_id": "gazette-part-i",
-      "title": "Canada Gazette - Part I, December 12, 2026, volume 160, number 50"
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 455: Public Service, s. 15 OIC 433/2026 is amended as described."
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "house-committee-reports:6e0bea83e3d538896db7",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:592c329a77d14ec3fb34",
       "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Committee report presented: INDU — Supplementary Estimates (B), 2026-27: Votes 1b and 5b under Atlantic Canada Opportunities Agency, Vote 5b under Canadian Northern Economic Development Agency, Votes 1b, 5b and 10b under Canadian Space Agency, Votes 1b, 5b and 10b under Department of Industry, Votes 1b and 5b under Department of Western Economic Diversification, Votes 1b and 5b under Economic Development Agency of Canada for the Regions of Quebec, Votes 1b and 5b under Federal Economic Development Agency for Northern Ontario, Votes 1b and 5b under Federal Economic Development Agency for Southern Ontario, Votes 1b, 5b and 10b under National Research Council of Canada, Votes 1b and 5b under Natural Sciences and Engineering Research Council, Votes 1b and 5b under Pacific Economic Development Agency of Canada, Vote 5b under Social Sciences and Humanities Research Council, Vote 1b under Standards Council of Canada, Vote 1b under Statistics Canada"
+      "source_id": "bc-legislature-calendar",
+      "title": "Budget Day"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "house-committee-reports:784b9a34f30dbe9770c4",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:c153485ed14349705528",
       "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Committee report presented: JUST — Bill S-233, An Act to amend the Criminal Code (assault against persons who provide health services and first responders)"
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "house-committee-reports:d99939143a16f2c55d63",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:ba9a5cca53810653f6f0",
       "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Committee report presented: PACP — Professional Services Contracts—McKinsey & Company"
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "house-committee-reports:0e9937c55a4f2f281a47",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:9e5bbea00dbad047dd10",
       "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response due: JUST — Bill S-233, An Act to amend the Criminal Code (assault against persons who provide health services and first responders)"
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "house-committee-reports:0103e04a16640a0e5926",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:5b701e3a4650a7692f6e",
       "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: FEWO — Proposals from the House of Commons Standing Committee on Official Languages Regarding the Draft Proposed Regulations Under Part VII of the Official Languages Act"
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "house-committee-reports:57c868aca789f8cfdc51",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:ce32752e5406a5994fe5",
       "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: NDDN — Bill C-38, An Act to amend the Excise Tax Act (extension of the federal fuel excise tax relief)"
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "iaac-major-projects:024ca8b34887c8f195b5",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:d6f0d5805352f59d28b1",
       "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Webequie Supply Road Project: — An administrative update has been made to the decision statement to correct editorial and translation errors."
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "statcan-daily:2484812ba5a88c73e594",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:7ee113ae5b6a07d7a883",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Building permits, <span class=\"refper\">October 2026</span>"
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "statcan-daily:88c45e6847c1abc86fc1",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:38e2d9f650dcfb7111e3",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Canadian Sexual and Reproductive Health Survey, <span class=\"refper\">2024 to 2025</span>"
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "statcan-daily:164260938722e6e86c57",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:a25c8c082dca7682e95b",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Consumer goods rental sector, <span class=\"refper\">2025</span>"
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "statcan-daily:6ac1f4fb393bffe5d1e7",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:9d7e2fe9af96a224f579",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Farm product prices, <span class=\"refper\">October 2026</span>"
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "statcan-daily:46c008515c99798d34ff",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:349fedcdb291cd1d921b",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "National balance sheet and financial flow accounts, <span class=\"refper\">third quarter 2026</span>"
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "statcan-daily:46419cf7147c9046996e",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:cd57d84e428022e2a67e",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Production and value of honey, <span class=\"refper\">2026</span>"
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
     },
     {
-      "change_type": "removed",
+      "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "bcuc-deadlines:fb63de56dd85eb43377c",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:0d975eb535b9e814d95c",
       "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "Other — Wesgroup Strategic Ventures Limited Partnership and Wesgroup Strategic Ventures Ltd. Acquisition of a Reviewable Interest in River District Energy Limited Partnership and River District Ltd. — Wesgroup SV reply to letters of comment, if any, and final arguments"
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
     },
     {
-      "change_type": "removed",
+      "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "bcuc-proceedings:71f5a6b62ca01bc9a339",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:f8886c32d32c9d658b60",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:af96fbf6182e3f8ec55f",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:02dd110cbe258a917abf",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:b19726ba2502d2237d03",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:332b25aaa72fa7c0738f",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:bfa765a920584a508492",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:14435d55039ec3fc950c",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:b67a257f17d9e4042d30",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:3cbb650d7f165156c800",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:92e027ba416adb43fd30",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "Speech from the Throne"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bcuc-proceedings:1f6cf869f62cf30a930f",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "Wesgroup SV Acquisition of a Reviewable Interest in RDE — Wesgroup SV reply to letters of comment, if any, and final arguments"
+      "title": "BC Hydro Optional Fixed Bill Plus Rate — D-3: ASSOCIATION OF MAJOR POWER CUSTOMERS (AMPC) - Letter of Comment"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bcuc-proceedings:95087dfcce6b8d6bb0c6",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — A-1: Panel Appointment"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bcuc-proceedings:3d3ca1e7e485c8ec1bb8",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — B-1-1: CONFIDENTIAL - Oakridge Energy submitting Appendix D to the Application"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bcuc-proceedings:29eed838cd13fd4b4e94",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — B-1-2: CONFIDENTIAL - Oakridge Energy submitting Appendix G to the Application"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bcuc-proceedings:0dd05e4ac2d705d843d8",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — B-1-3: CONFIDENTIAL - Oakridge Energy submitting Appendix H to the Application"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bcuc-proceedings:0532b815b1bb96e35bfb",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — B-1-4: CONFIDENTIAL - Oakridge Energy submitting Financial Model Excel"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bcuc-proceedings:aaff854415109451f4cd",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — B-1: PUBLIC - OAKRIDGE ENERGY LIMITED PARTNERSHIP (OAKRIDGE ENERGY) - 2027-2029 Delivery Revenue Requirements and Rates Application"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bcuc-proceedings:53f8f8bc5ad84193e4a2",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Powell River Energy Inc. Rates — B-4: PREI submitting response to BCUC Information Request No. 1"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bcuc-proceedings:e6b08801b8449c25cf6a",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Powell River Energy Inc. Rates — B-5: CONFIDENTIAL - PREI submitting response to BCUC Confidential Information Request No. 1"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "gazette-part-i:4b0c208a4029806c4c7e",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:e984cc2f48b759120a21",
       "schema_version": "1.0",
-      "source_id": "gazette-part-i",
-      "title": "Canada Gazette - Part I, October 24, 2026, volume 160, number 43"
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "house-committee-reports:00aaab6663247fac7f41",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:ab4ec68ce423854a1631",
       "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Committee report presented: HESA — Review of the Governor in Council’s and the Minister’s Exercise of Their Powers and Performance of Their Duties and Functions Under the Building Canada Act"
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "house-committee-reports:dc7add722fa5e0fcbd80",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:bd4e5ffc7d0422d4215b",
       "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Committee report presented: HUMA — Bill S-233, An Act to amend the Criminal Code (assault against persons who provide health services and first responders)"
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "house-committee-reports:57263755eb8cc6daac88",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:becd04fc2222094293eb",
       "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Committee report presented: INDU — Supplementary Estimates (B), 2026-27: Votes 1b and 5b under Atlantic Canada Opportunities Agency, Vote 5b under Canadian Northern Economic Development Agency, Votes 1b, 5b and 10b under Canadian Space Agency, Votes 1b, 5b and 10b under Department of Industry, Votes 1b and 5b under Department of Western Economic Diversification, Votes 1b and 5b under Economic Development Agency of Canada for the Regions of Quebec, Votes 1b and 5b under Federal Economic Development Agency for Northern Ontario, Votes 1b and 5b under Federal Economic Development Agency for Southern Ontario, Votes 1b, 5b and 10b under National Research Council of Canada, Votes 1b and 5b under Natural Sciences and Engineering Research Council, Votes 1b and 5b under Pacific Economic Development Agency of Canada, Vote 5b under Social Sciences and Humanities Research Council, Vote 1b under Standards Council of Canada, Vote 1b under Statistics Canada"
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "house-committee-reports:e94243617e776e66c8c1",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bc-legislature-calendar:d778de1251d99434849c",
       "schema_version": "1.0",
-      "source_id": "house-committee-reports",
-      "title": "Government response tabled: LANG — Proposals from the House of Commons Standing Committee on Official Languages Regarding the Draft Proposed Regulations Under Part VII of the Official Languages Act"
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-11T19:18:26.477621Z",
-      "event_id": "statcan-key-indicators:e2b84631433d4a75e841",
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bcuc-deadlines:d93ebc70470e30899677",
       "schema_version": "1.0",
-      "source_id": "statcan-key-indicators",
-      "title": "Canada's balance of international payments"
+      "source_id": "bcuc-deadlines",
+      "title": "Powell River Energy — Rates — PREI responses to BCUC IR No. 1"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "bcuc-proceedings:be345c2da4ec132e4493",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Powell River Energy Inc. Rates — PREI responses to BCUC IR No. 1"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-12T07:20:38.626658Z",
+      "event_id": "iaac-major-projects:2738b6996e2cf201d930",
+      "schema_version": "1.0",
+      "source_id": "iaac-major-projects",
+      "title": "Spruce Lake AI Data Centre Project: — The President of the Impact Assessment Agency of Canada has determined that the Spruce Lake AI Data Centre Project proposed by Beacon New Brunswick Inc."
     }
   ],
-  "generated_at": "2026-12-11T19:18:26.477621+00:00",
-  "run_id": "20261211T191826Z-3bfcd823",
+  "generated_at": "2026-12-12T07:20:38.626658+00:00",
+  "run_id": "20261212T072038Z-8f1d95d9",
   "schema_version": "1.0"
 }
