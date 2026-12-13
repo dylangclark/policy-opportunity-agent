@@ -3,14 +3,50 @@
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-12T19:19:04.457327Z",
-      "event_id": "boc-press-releases:df496099d22cf769e803",
+      "detected_at": "2026-12-13T07:17:49.088730Z",
+      "event_id": "bcuc-proceedings:b32714d8825bc71fe008",
       "schema_version": "1.0",
-      "source_id": "boc-press-releases",
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2½%"
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro TS 6 Amendment — C5-6: AMPC submitting Final Argument Extension Request"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-13T07:17:49.088730Z",
+      "event_id": "bcuc-proceedings:173973ef7718a496d536",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BCUC Metergy Status as a Public Utility — D-28: BOLDYRIEVA, Y. (BOLDYRIEVA) – Letter of Comment"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-13T07:17:49.088730Z",
+      "event_id": "bcuc-proceedings:5988ef1118adb24c564b",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "PNG West Metering Infrastructure Replacement and AMR Expenditures — B-6: PNG submitting response to District of Kitimat Letter of Comment"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-13T07:17:49.088730Z",
+      "event_id": "bcuc-proceedings:d73a286ea8e34e848722",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Powell River Energy Inc. Rates — B-2: PREI submitting extension request regarding Directive 5b of Order G-241-26"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-13T07:17:49.088730Z",
+      "event_id": "finance-canada-news:282512937cebe65c27de",
+      "schema_version": "1.0",
+      "source_id": "finance-canada-news",
+      "title": "Minister Champagne in Montréal to strengthen Canada-EU ties, promote closer economic collaboration"
     }
   ],
-  "generated_at": "2026-12-12T19:19:04.457327+00:00",
-  "run_id": "20261212T191904Z-23ed73ff",
+  "generated_at": "2026-12-13T07:17:49.088730+00:00",
+  "run_id": "20261213T071749Z-6f734045",
   "schema_version": "1.0"
 }
