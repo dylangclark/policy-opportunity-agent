@@ -1,6 +1,43 @@
 {
-  "changes": [],
-  "generated_at": "2026-12-13T19:17:24.867432+00:00",
-  "run_id": "20261213T191724Z-ec9a9da5",
+  "changes": [
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-14T07:15:44.656139Z",
+      "event_id": "bc-legal-orders:456ac57165c0dae81dbd",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Ministerial Order 339: FINANCE Budget Transparency and Accountability, s. 4 Effective September 10, 2026: (a) the persons identified in the schedule are members of the Economic Forecast Council as des..."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-14T07:15:44.656139Z",
+      "event_id": "bc-legal-orders:0db2611b8c037a0dd5cf",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 398: Public Service, s. 12 Effective September 14, 2026, Meaghan Hoyle is appointed as an Acting Associate Deputy Minister with the title of Acting Chief Executive Assessment Officer..."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-14T07:15:44.656139Z",
+      "event_id": "bcuc-proceedings:ea816aa03e57930cbbf5",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro TS 6 Amendment — A-9: Order G-245-26 amending the regulatory timetable"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-14T07:15:44.656139Z",
+      "event_id": "finance-canada-news:6f172fbe7c30bb628231",
+      "schema_version": "1.0",
+      "source_id": "finance-canada-news",
+      "title": "Legislation passes to extend the federal fuel excise tax relief for Canadians"
+    }
+  ],
+  "generated_at": "2026-12-14T07:15:44.656139+00:00",
+  "run_id": "20261214T071544Z-d853a175",
   "schema_version": "1.0"
 }
