@@ -3,58 +3,125 @@
     {
       "change_type": "changed",
       "changed_fields": [
-        "description",
-        "identifiers",
+        "source_url",
         "content_hash"
       ],
-      "detected_at": "2026-12-15T07:20:42.866728Z",
-      "event_id": "iaac-major-projects:829ff85e9dd7e4f504c5",
+      "detected_at": "2026-12-15T19:21:27.881017Z",
+      "event_id": "statcan-key-indicators:fb65f840d58a7d946fdc",
       "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Lazy Head Marine Terminal Project: — The Impact Assessment Agency of Canada issued the Summary of Issues to the proponent on December 7, 2026, for the preparation of its response to the Summary of Issues."
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "description",
-        "identifiers",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-15T07:20:42.866728Z",
-      "event_id": "iaac-major-projects:e1186c0555e0c7d8dfe7",
-      "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Marban Gold Mine Project: — The public comment period on the draft tailored information and studies guidelines closed on December 9, 2026."
+      "source_id": "statcan-key-indicators",
+      "title": "Wholesale trade"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-15T07:20:42.866728Z",
-      "event_id": "iaac-major-projects:33f2b1cfb3a4c1cb522a",
-      "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "15-Mile Processing Hub Project: — The Impact Assessment Agency of Canada extended the 180-day time limit by up to 90 days for the planning phase under the Impact Assessment Act for the 15-Mile Processing Hub Project."
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-15T07:20:42.866728Z",
-      "event_id": "bcuc-proceedings:566f2dbb9be2df68deed",
+      "detected_at": "2026-12-15T19:21:27.881017Z",
+      "event_id": "bcuc-proceedings:bd9a31657b17a40cbe1f",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — D-29: LIGHTHEART, E. (LIGHTHEART) – Letter of Comment"
+      "title": "BC Hydro 2025 Call for Power — B-1-2: CONFIDENTIAL - BC Hydro submitting four 2025 Call for Power Electricity Purchase Agreements"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-15T19:21:27.881017Z",
+      "event_id": "boc-speeches:f81d9fdbe75040b91506",
+      "schema_version": "1.0",
+      "source_id": "boc-speeches",
+      "title": "AI brings new risks to financial stability"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-15T19:21:27.881017Z",
+      "event_id": "boc-speeches:c641392449bffb63fd18",
+      "schema_version": "1.0",
+      "source_id": "boc-speeches",
+      "title": "Financial stability in the age of AI"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-15T19:21:27.881017Z",
+      "event_id": "statcan-daily:ee4868250ebf0338aba4",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Annual international trade in services, <span class=\"refper\">2025</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-15T19:21:27.881017Z",
+      "event_id": "statcan-daily:69ce935ea3aa8b215f75",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Business innovation and growth support, <span class=\"refper\">2024</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-15T19:21:27.881017Z",
+      "event_id": "statcan-daily:81257d064ce1598ffd6f",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Financial performance data, <span class=\"refper\">2025</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-15T19:21:27.881017Z",
+      "event_id": "statcan-daily:27c07a3a688fd8f5b072",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Job vacancies, <span class=\"refper\">third quarter 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-15T19:21:27.881017Z",
+      "event_id": "statcan-daily:22ce0efcc99e123c7132",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Preliminary national estimates on police-reported human trafficking incidents, <span class=\"refper\">2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-15T19:21:27.881017Z",
+      "event_id": "statcan-daily:343b9f3501d4f5550181",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Study: Factors related to the evolution of official language minority populations in Quebec and in Canada outside Quebec, <span class=\"refper\">2001 to 2021</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-15T19:21:27.881017Z",
+      "event_id": "statcan-daily:ffdf9969dcb65c6c014a",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Wholesale trade, <span class=\"refper\">October 2026</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-15T07:20:42.866728Z",
-      "event_id": "elections-finance-calendar:47a5154825048f741afe",
+      "detected_at": "2026-12-15T19:21:27.881017Z",
+      "event_id": "boc-speeches:cb89b041fcb66f6cbf24",
       "schema_version": "1.0",
-      "source_id": "elections-finance-calendar",
-      "title": "Political financing deadline — April 7 Candidates' and third parties' electoral campaign returns (, by-elections)"
+      "source_id": "boc-speeches",
+      "title": "Setting the scenario: Monetary policy communications in uncertain times"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-15T19:21:27.881017Z",
+      "event_id": "boc-speeches:44de81e9935ce0df4513",
+      "schema_version": "1.0",
+      "source_id": "boc-speeches",
+      "title": "Speech: Edmonton Chamber of Commerce"
     }
   ],
-  "generated_at": "2026-12-15T07:20:42.866728+00:00",
-  "run_id": "20261215T072042Z-3b01fc4e",
+  "generated_at": "2026-12-15T19:21:27.881017+00:00",
+  "run_id": "20261215T192127Z-7b29ec86",
   "schema_version": "1.0"
 }
