@@ -1,127 +1,34 @@
 {
   "changes": [
     {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-15T19:21:27.881017Z",
-      "event_id": "statcan-key-indicators:fb65f840d58a7d946fdc",
-      "schema_version": "1.0",
-      "source_id": "statcan-key-indicators",
-      "title": "Wholesale trade"
-    },
-    {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-15T19:21:27.881017Z",
-      "event_id": "bcuc-proceedings:bd9a31657b17a40cbe1f",
+      "detected_at": "2026-12-16T07:17:15.254866Z",
+      "event_id": "finance-canada-news:e2e9a92fb75c2075836b",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro 2025 Call for Power — B-1-2: CONFIDENTIAL - BC Hydro submitting four 2025 Call for Power Electricity Purchase Agreements"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-15T19:21:27.881017Z",
-      "event_id": "boc-speeches:f81d9fdbe75040b91506",
-      "schema_version": "1.0",
-      "source_id": "boc-speeches",
-      "title": "AI brings new risks to financial stability"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-15T19:21:27.881017Z",
-      "event_id": "boc-speeches:c641392449bffb63fd18",
-      "schema_version": "1.0",
-      "source_id": "boc-speeches",
-      "title": "Financial stability in the age of AI"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-15T19:21:27.881017Z",
-      "event_id": "statcan-daily:ee4868250ebf0338aba4",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Annual international trade in services, <span class=\"refper\">2025</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-15T19:21:27.881017Z",
-      "event_id": "statcan-daily:69ce935ea3aa8b215f75",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Business innovation and growth support, <span class=\"refper\">2024</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-15T19:21:27.881017Z",
-      "event_id": "statcan-daily:81257d064ce1598ffd6f",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Financial performance data, <span class=\"refper\">2025</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-15T19:21:27.881017Z",
-      "event_id": "statcan-daily:27c07a3a688fd8f5b072",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Job vacancies, <span class=\"refper\">third quarter 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-15T19:21:27.881017Z",
-      "event_id": "statcan-daily:22ce0efcc99e123c7132",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Preliminary national estimates on police-reported human trafficking incidents, <span class=\"refper\">2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-15T19:21:27.881017Z",
-      "event_id": "statcan-daily:343b9f3501d4f5550181",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Study: Factors related to the evolution of official language minority populations in Quebec and in Canada outside Quebec, <span class=\"refper\">2001 to 2021</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-15T19:21:27.881017Z",
-      "event_id": "statcan-daily:ffdf9969dcb65c6c014a",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Wholesale trade, <span class=\"refper\">October 2026</span>"
+      "source_id": "finance-canada-news",
+      "title": "Government of Canada announces appointments to the Canadian International Trade Tribunal and the Royal Canadian Mint"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-15T19:21:27.881017Z",
-      "event_id": "boc-speeches:cb89b041fcb66f6cbf24",
+      "detected_at": "2026-12-16T07:17:15.254866Z",
+      "event_id": "bc-legal-orders:6189e5ae65c3588403d8",
       "schema_version": "1.0",
-      "source_id": "boc-speeches",
-      "title": "Setting the scenario: Monetary policy communications in uncertain times"
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 399: HOUSING AND MUNICIPAL AFFAIRS Local Government, ss. 12, 44 and 46; Community Charter, s. 6 1. Letters Patent are issued for the Town of Comox. 2. Letters Patent are issued for t..."
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-15T19:21:27.881017Z",
-      "event_id": "boc-speeches:44de81e9935ce0df4513",
+      "detected_at": "2026-12-16T07:17:15.254866Z",
+      "event_id": "iaac-major-projects:e1186c0555e0c7d8dfe7",
       "schema_version": "1.0",
-      "source_id": "boc-speeches",
-      "title": "Speech: Edmonton Chamber of Commerce"
+      "source_id": "iaac-major-projects",
+      "title": "Marban Gold Mine Project: — The public comment period on the draft tailored information and studies guidelines closed on December 9, 2026."
     }
   ],
-  "generated_at": "2026-12-15T19:21:27.881017+00:00",
-  "run_id": "20261215T192127Z-7b29ec86",
+  "generated_at": "2026-12-16T07:17:15.254866+00:00",
+  "run_id": "20261216T071715Z-c3368137",
   "schema_version": "1.0"
 }
