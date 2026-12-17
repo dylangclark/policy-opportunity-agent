@@ -3,436 +3,281 @@
     {
       "change_type": "changed",
       "changed_fields": [
-        "title",
-        "description",
+        "source_url",
         "content_hash"
       ],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:b313fce89c77f4ecbc3b",
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "statcan-key-indicators:489464b1edf7bfd64349",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — A-8: BCUC Information Request No. 2 to Metergy"
+      "source_id": "statcan-key-indicators",
+      "title": "Canada's international transactions in securities"
     },
     {
       "change_type": "changed",
       "changed_fields": [
-        "title",
-        "description",
+        "source_url",
         "content_hash"
       ],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:49e7c4c2ea370a37769d",
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "statcan-key-indicators:95db3c190bd71883b4bd",
+      "schema_version": "1.0",
+      "source_id": "statcan-key-indicators",
+      "title": "Industrial product and raw materials price indexes"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "bc-regulations:c23c13e73f7c246931c7",
+      "schema_version": "1.0",
+      "source_id": "bc-regulations",
+      "title": "459/2026 Repeals B.C. Reg. 495/92 — Petroleum and Natural Gas Royalty and Freehold Production Tax Regulation, effective January 1, 2027 Enacts Petroleum and Natural Gas Royalty and Tax Regulation, effective January 1, 2027 173/2026 December 11, 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "bc-regulations:70a0fda5d3293066cbd2",
+      "schema_version": "1.0",
+      "source_id": "bc-regulations",
+      "title": "460/2026 Amends B.C. Reg. 102/2012 — Greenhouse Gas Reduction (Clean Energy) Regulation, effective January 1, 2027 174/2026 December 11, 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "bcuc-proceedings:893048077860705311b3",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — A-9: CONFIDENTIAL – BCUC Confidential Information Request No. 2 to Metergy"
+      "title": "BCUC Metergy Status as a Public Utility — B-12: Metergy submission regarding Public Notice"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-deadlines:a123d7c88558c5a0846a",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "FortisBC Inc. (electric) — 2026 Long-Term Electric Resource Plan — BCUC decision on intervener registrations and instructions on proceeding scope"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-deadlines:458fab206a36c0aaf224",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "FortisBC Inc. (electric) — 2026 Long-Term Electric Resource Plan — BCUC Information Request (IR) No. 1 to FBC"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-deadlines:c038d24181294b5d69d5",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "FortisBC Inc. (electric) — 2026 Long-Term Electric Resource Plan — Deadline for submitting letters of comment"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-deadlines:441d4cd72f1532ab6687",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "FortisBC Inc. (electric) — 2026 Long-Term Electric Resource Plan — FBC confirmation of compliance with public notice requirements"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-deadlines:afb8bf997a6fa99ce915",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "FortisBC Inc. (electric) — 2026 Long-Term Electric Resource Plan — FBC confirmation of compliance with social media reminder posts"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-deadlines:afd241017e3cca77c5be",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "FortisBC Inc. (electric) — 2026 Long-Term Electric Resource Plan — FBC final argument"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-deadlines:edebe9daa2d6712f253b",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "FortisBC Inc. (electric) — 2026 Long-Term Electric Resource Plan — FBC public notice of Application"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-deadlines:1cf7d1844b2a9da3295d",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "FortisBC Inc. (electric) — 2026 Long-Term Electric Resource Plan — FBC reply argument"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-deadlines:7b2978f1b4e99fe32bb5",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "FortisBC Inc. (electric) — 2026 Long-Term Electric Resource Plan — FBC responses to BCUC and Intervener IR No. 1"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-deadlines:e046881f0dc578720b36",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "FortisBC Inc. (electric) — 2026 Long-Term Electric Resource Plan — Intervener final argument"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-deadlines:fd80acb113471e7b64c1",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "FortisBC Inc. (electric) — 2026 Long-Term Electric Resource Plan — Intervener IR No. 1 to FBC"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-deadlines:5b995afd4ea2a5aeb0f4",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "FortisBC Inc. (electric) — 2026 Long-Term Electric Resource Plan — Intervener registration deadline"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:f094bfe685f9be5dda3d",
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "bcuc-proceedings:4a8e8a455ef975748743",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "BC Hydro Optional Fixed Bill Plus Rate — B-7: BC Hydro submitting confirmation of public notice in compliance with Order G-265-26"
+      "title": "FEI 2026 Review of Mains Extension and Connection Policies — G-275-26: Docket filing"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:6b8d6a59f93bfe19ba75",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — B-10: Metergy submitting response to BCUC Information Request No. 2"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:700bf53db6492c8c2efd",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — B-11: CONFIDENTIAL – Metergy submitting response to BCUC Confidential Information Request No. 2"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:2a98bd63b068e2910514",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2026 Long-Term Electric Resource Plan — A-1: Panel Appointment"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:db896b404d475882677d",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2026 Long-Term Electric Resource Plan — A-2: Order G-274-26 establishing a regulatory timetable"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:5b556ed31c8fc2c5dab8",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2026 Long-Term Electric Resource Plan — B-1-1: CONFIDENTIAL – FBC submitting 2026 Long Term Electric Resource Plan Application"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:451c344e135ef53710de",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2026 Long-Term Electric Resource Plan — B-1: PUBLIC – FORTISBC INC. (FBC) – 2026 Long Term Electric Resource Plan Application"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:dced1eb7736e39aba402",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2026 Long-Term Electric Resource Plan — BCUC decision on intervener registrations and instructions on proceeding scope"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:dee9da63e911307c34a3",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2026 Long-Term Electric Resource Plan — BCUC Information Request (IR) No. 1 to FBC"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:1b257b62351edc9c7781",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2026 Long-Term Electric Resource Plan — Deadline for submitting letters of comment"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:f6d0063e1aed82cfe614",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2026 Long-Term Electric Resource Plan — FBC confirmation of compliance with public notice requirements"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:1af7382a6b83f0220e58",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2026 Long-Term Electric Resource Plan — FBC confirmation of compliance with social media reminder posts"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:737277eb8323abc0ac79",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2026 Long-Term Electric Resource Plan — FBC final argument"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:5b3a2a9bcf048b7ad012",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2026 Long-Term Electric Resource Plan — FBC public notice of Application"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:3ab2af41e8c2697fe4a1",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2026 Long-Term Electric Resource Plan — FBC reply argument"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:ce45962fd3499a3e1bc0",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2026 Long-Term Electric Resource Plan — FBC responses to BCUC and Intervener IR No. 1"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:170439802531061f3028",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2026 Long-Term Electric Resource Plan — Intervener final argument"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:a7ca76b7029b188cf176",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2026 Long-Term Electric Resource Plan — Intervener IR No. 1 to FBC"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:9a94c7ff9543960d799e",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2026 Long-Term Electric Resource Plan — Intervener registration deadline"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "finance-canada-news:ca7c6ed6d7d27cd34653",
-      "schema_version": "1.0",
-      "source_id": "finance-canada-news",
-      "title": "Canada launches consultation to strengthen Canada's trade remedy system"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "finance-canada-news:55f2fdfd3cc2bf512411",
-      "schema_version": "1.0",
-      "source_id": "finance-canada-news",
-      "title": "Legislation passes to ease grocery costs, support homeownership, and encourage homebuilding"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "finance-canada-news:ada18b07e86bd432a1fa",
-      "schema_version": "1.0",
-      "source_id": "finance-canada-news",
-      "title": "Second piece of legislation passes to implement Budget 2025: Canada Strong"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-deadlines:6f5a44e17aa1cefadec0",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Hydro — Optional Fixed Bill Plus Rate — BC Hydro confirmation of compliance with public notice requirements to residential customers"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-deadlines:ed0706290e6865311e15",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Utilities Commission — Metergy Solutions Inc. Status as a Public Utility — Metergy responses to BCUC IR No. 2"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:a6cc11bfa9d660aeae5e",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro Optional Fixed Bill Plus Rate — BC Hydro confirmation of compliance with public notice requirements to residential customers"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:5ee930cd40b61e1dcb6e",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — D-30: ENERPRO SYSTEMS CORP. (ENERPRO) – Letter of Comment"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:0f3f7c193f2b963d7b4b",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — D-31: NEELIN, P. (NEELIN) – Letter of Comment"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:47167a8843f04e5d7287",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — Metergy responses to BCUC IR No. 2"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:c87b061467bc371c620e",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FAES-KVULP CPCN for the Kwasen Village District TES — A-7: BCUC Information Request No. 2 to to KVULP"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:d2d05dcfacd401437953",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Powell River Energy Inc. Rates — B-3: PREI submitting confirmation of public notice in compliance with G-241-26"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:a6b8db09bf5c1073dad9",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Wesgroup SV Acquisition of a Reviewable Interest in RDE — B-2: Wesgroup SV submitting confirmation of public notice in compliance with G-243-26"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "bcuc-proceedings:dc9af8e1186e5abcbbd5",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Wesgroup SV Acquisition of a Reviewable Interest in RDE — B-3: Wesgroup SV submitting evidentiary update regarding corporate name change"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-17T07:21:38.207533Z",
-      "event_id": "iaac-major-projects:96e8de0706dbcb8da7fe",
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "iaac-major-projects:aae10c1295e6e14fc602",
       "schema_version": "1.0",
       "source_id": "iaac-major-projects",
-      "title": "Suncor Base Plant Water Treatment Plant Project: — The President of the Impact Assessment Agency of Canada has determined that the Suncor Base Plant Water Treatment Plant Project proposed by Suncor Energy Inc."
+      "title": "Marban Gold Mine Project: — The Impact Assessment Agency of Canada posted the notice of commencement of an impact assessment and issued the tailored information and studies guidelines and required plans to the proponent for the preparation of its"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "statcan-daily:8698271e5fe35f62ee3d",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Canada's international transactions in securities, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "statcan-daily:66adcaf6e9356fb82577",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Industrial product and raw materials price indexes, <span class=\"refper\">November 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "statcan-daily:905d8bc857df9848f7e7",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Logging, <span class=\"refper\">2025</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "statcan-daily:e2a37126b81caaf13c48",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "New motor vehicle registrations, <span class=\"refper\">third quarter 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "statcan-daily:34284d1f8bc6ec009f00",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "New registrations, certifications and pathway indicators of registered apprentices in Canada, <span class=\"refper\">2025</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "statcan-daily:46bd9277d8220301d5e4",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Retail Services Price Index, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "statcan-daily:397f7b09d98260e63a8f",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Wholesale Services Price Index, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "bcuc-proceedings:0dd0ce7f9023cb7fa519",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "FEI 2027 LNG Rate Schedules 46 and 48 Permanent Rates — A-1: Panel Appointment"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "bcuc-proceedings:ebda1b71a9858ee612c1",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "FEI 2027 LNG Rate Schedules 46 and 48 Permanent Rates — B-1: FORTISBC ENERGY INC. (FEI) - 2027 LNG Rate Schedules 46 and 48 Permanent Rates Application"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "bcuc-proceedings:f3cb8b363abc84350ab2",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "FEI 2027 LNG Rate Schedules 46 and 48 Permanent Rates — G-270-26: Docket filing"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "bcuc-proceedings:a4ca1e94ccfa3fcb6aee",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "PNG West 2027 Revenue Stabilization Adjustment Mechanism Change — A-1: Panel Appointment"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "bcuc-proceedings:b3c2383c80707ae1f20b",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "PNG West 2027 Revenue Stabilization Adjustment Mechanism Change — B-1: PACIFIC NORTHERN GAS (WEST) LTD. (PNG WEST) - 2027 Revenue Stabilization Adjustment Mechanism Change Application"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "bcuc-proceedings:353d5c0150b85859a6d9",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "PNG West 2027 Revenue Stabilization Adjustment Mechanism Change — G-266-26: Docket filing"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "bcuc-proceedings:6a37c88b2415d6e1f1fd",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "PNG(NE) 2027 Revenue Stabilization Adjustment Mechanism Change — A-1: Panel Appointment"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "bcuc-proceedings:a103f71fc4de44d71983",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "PNG(NE) 2027 Revenue Stabilization Adjustment Mechanism Change — B-1: PACIFIC NORTHERN GAS (N.E.) LTD. (PNG(NE)) - 2027 Revenue Stabilization Adjustment Mechanism Change for Fort St. John/Dawson Creek and Tumbler Ridge Service Areas Application"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "bcuc-proceedings:a6c09e678cb1c3d37af1",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "PNG(NE) 2027 Revenue Stabilization Adjustment Mechanism Change — G-267-26: Docket filing"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "iaac-major-projects:6f7ee9040d71992ab8d9",
+      "schema_version": "1.0",
+      "source_id": "iaac-major-projects",
+      "title": "North Island Mine Project: — The public comment period on the summary of the Initial Project Description, British Columbia's Environmental Assessment Office's substitution request, and the funding application period are now closed."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "statcan-daily:5fa06cf73347a6f34ea6",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Canada's international transactions in securities, <span class=\"refper\">September 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "statcan-daily:c9fe027b099f87e2646f",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Environmental protection expenditures by businesses, <span class=\"refper\">2024</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "statcan-daily:d493dc42eaf83badf9ea",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Remaining useful service life ratios of non-residential capital stock, <span class=\"refper\">2025</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "statcan-daily:514143d4580aad95d684",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Statistics Canada launches free data literacy training"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "statcan-daily:2a6f2d56a8afe9f43c65",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Stock and consumption of fixed capital, <span class=\"refper\">2025</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-17T19:21:08.616224Z",
+      "event_id": "statcan-key-indicators:84b5255ffd5923cb0cae",
+      "schema_version": "1.0",
+      "source_id": "statcan-key-indicators",
+      "title": "Labour productivity, hourly compensation and unit labour cost"
     }
   ],
-  "generated_at": "2026-12-17T07:21:38.207533+00:00",
-  "run_id": "20261217T072138Z-4c839223",
+  "generated_at": "2026-12-17T19:21:08.616224+00:00",
+  "run_id": "20261217T192108Z-60cbeaaa",
   "schema_version": "1.0"
 }
