@@ -3,407 +3,236 @@
     {
       "change_type": "changed",
       "changed_fields": [
-        "start_at",
+        "source_url",
         "content_hash"
       ],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:008c1e9aeb9e45db00ca",
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "statcan-key-indicators:7052402f580ee461922a",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — Letters of comment deadline"
+      "source_id": "statcan-key-indicators",
+      "title": "Investment in building construction"
     },
     {
       "change_type": "changed",
       "changed_fields": [
-        "start_at",
+        "source_url",
         "content_hash"
       ],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:61e0e28b9a2166d40296",
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "statcan-key-indicators:876ac5a8f19bdf7f94c6",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — Metergy responses to letters of comment and final argument"
+      "source_id": "statcan-key-indicators",
+      "title": "Retail trade"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:eb42b4ffecefa8c9afc9",
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "finance-canada-news:588a11404942e9359416",
       "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Utilities Commission — Metergy Solutions Inc. Status as a Public Utility — Letters of comment deadline"
+      "source_id": "finance-canada-news",
+      "title": "G7 Finance Ministers final meeting of the year takes aim at global imbalances, economic impacts of Middle East conflict, and reaffirms unwavering support of Ukraine"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:bae0e2bc52112daaf503",
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "finance-canada-news:d14fccf116bbae65e0f8",
       "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Utilities Commission — Metergy Solutions Inc. Status as a Public Utility — Metergy responses to letters of comment and final argument"
+      "source_id": "finance-canada-news",
+      "title": "Government of Canada announces surtax expansion to protect Canada’s steel and aluminum industries"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:895de7cf4c9f77968075",
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "iaac-major-projects:d519773c1015e53b2a68",
       "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Utilities Commission — Metergy Solutions Inc. Status as a Public Utility — Metergy to post a copy of this Order and a further revised public notice"
+      "source_id": "iaac-major-projects",
+      "title": "Crawford Nickel Project: — To support federal permitting coordination for the Crawford Nickel Project, the Government of Canada has posted the detailed permitting plan."
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:b3adf4c4dff62639d34a",
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "statcan-daily:25b0377c48ffc788a8a1",
       "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Utilities Commission — Metergy Solutions Inc. Status as a Public Utility — Metergy to provide confirmation of compliance with further revised public notice requirements"
+      "source_id": "statcan-daily",
+      "title": "Annual Waste Management Survey: Waste Diversion, <span class=\"refper\">2024</span>"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:ab8a3cf3744f2d84f6c8",
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "statcan-daily:862d5f08823d1fec76d1",
       "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "Creative Energy — Mount Pleasant 2027 to 2029 Rates for the District Cooling System — BCUC decision on intervener registrations"
+      "source_id": "statcan-daily",
+      "title": "Environmental and Clean Technology Products Economic Account, <span class=\"refper\">2025</span>"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:eb500ef7e04c2bd9e52f",
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "statcan-daily:fb7790eace155e9df9cb",
       "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "Creative Energy — Mount Pleasant 2027 to 2029 Rates for the District Cooling System — BCUC Information Request (IR) No. 1 to CEMP"
+      "source_id": "statcan-daily",
+      "title": "Investment in building construction, <span class=\"refper\">October 2026</span>"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:675fc723dd0ff5fd1ed2",
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "statcan-daily:454dd74c2cb9875550ff",
       "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "Creative Energy — Mount Pleasant 2027 to 2029 Rates for the District Cooling System — BCUC supplemental information list to CEMP"
+      "source_id": "statcan-daily",
+      "title": "Monthly credit aggregates, <span class=\"refper\">October 2026</span>"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:5bd04d19615f02aa4682",
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "statcan-daily:84c3f0e71c29b6c563e4",
       "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "Creative Energy — Mount Pleasant 2027 to 2029 Rates for the District Cooling System — CEMP confirmation of compliance with public notice requirements, except social media reminder posts"
+      "source_id": "statcan-daily",
+      "title": "Police-reported incidents of online child sexual exploitation in Canada, <span class=\"refper\">2025</span>"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:268357a13a2af9986913",
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "statcan-daily:aed124e6df5ce81f0e78",
       "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "Creative Energy — Mount Pleasant 2027 to 2029 Rates for the District Cooling System — CEMP confirmation of compliance with social media reminder posts"
+      "source_id": "statcan-daily",
+      "title": "Provincial input-output tables, <span class=\"refper\">2023</span>"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:34f54ca946a8a35bdbad",
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "statcan-daily:75db8e2706b69ce9bbd1",
       "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "Creative Energy — Mount Pleasant 2027 to 2029 Rates for the District Cooling System — CEMP final argument"
+      "source_id": "statcan-daily",
+      "title": "Retail trade, <span class=\"refper\">October 2026</span>"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:2788e40f248d2a161eaa",
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "statcan-daily:ec79dd483791cc2498c4",
       "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "Creative Energy — Mount Pleasant 2027 to 2029 Rates for the District Cooling System — CEMP public notice of application"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:bb90ba6798b9df1f11b9",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "Creative Energy — Mount Pleasant 2027 to 2029 Rates for the District Cooling System — CEMP reply argument"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:5fd5d0751cefb5ecdd5a",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "Creative Energy — Mount Pleasant 2027 to 2029 Rates for the District Cooling System — CEMP responses to BCUC and Intervener IR No. 1"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:9802cf73fa0f37d4e77f",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "Creative Energy — Mount Pleasant 2027 to 2029 Rates for the District Cooling System — CEMP responses to BCUC supplemental information list"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:6c13308407a705e660e6",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "Creative Energy — Mount Pleasant 2027 to 2029 Rates for the District Cooling System — Intervener final argument"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:3c321389415a06be8f1f",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "Creative Energy — Mount Pleasant 2027 to 2029 Rates for the District Cooling System — Intervener IR No. 1 to CEMP"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:dce0e95fb3246fe4dddd",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "Creative Energy — Mount Pleasant 2027 to 2029 Rates for the District Cooling System — Intervener registration deadline"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:83957a1a88650766f526",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "Creative Energy — Mount Pleasant 2027 to 2029 Rates for the District Cooling System — Letters of comment deadline"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:3408bd02322fe298a0cf",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro 2025 Call for Power — E-29-26: Docket filing"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:bee5fc445b11f68004c8",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro Section 41 UCA Applicability to Wilsey Facilities — G-277-26: Docket filing"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:e00b330984e02aae7e8b",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — A-10: Order G-279-26 further amending the regulatory timetable with public notice"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:751667e13aec1cdfabff",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — Metergy to post a copy of this Order and a further revised public notice"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:3596a71516afff63cfdf",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BCUC Metergy Status as a Public Utility — Metergy to provide confirmation of compliance with further revised public notice requirements"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:ea501882208b6e6a768d",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — A-2: Order G-278-26 establishing a regulatory timetable with public notice"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:20d8ab419bf2be15a5dc",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — BCUC decision on intervener registrations"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:a751653c66db32c6a74d",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — BCUC Information Request (IR) No. 1 to CEMP"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:cd0826109183ac3cff99",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — BCUC supplemental information list to CEMP"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:dd5371db78498ea446ff",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — CEMP confirmation of compliance with public notice requirements, except social media reminder posts"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:eeca2a0b6641a6f67c8b",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — CEMP confirmation of compliance with social media reminder posts"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:70541da2b1e7527210d2",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — CEMP final argument"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:da5a2fce6703d9d58a66",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — CEMP public notice of application"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:b8604ba2a0e3d91be860",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — CEMP reply argument"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:c7d1595ead6c4d9232a6",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — CEMP responses to BCUC and Intervener IR No. 1"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:27bb57ccac664c10c5e7",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — CEMP responses to BCUC supplemental information list"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:30793493dc7e20706b92",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — Intervener final argument"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:2f40eed1ef30856aa6c1",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — Intervener IR No. 1 to CEMP"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:e51eef39d2c52851e8ef",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — Intervener registration deadline"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:89a5d7f02497c537a8c6",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — Letters of comment deadline"
+      "source_id": "statcan-daily",
+      "title": "Urban public transit, <span class=\"refper\">October 2026</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bc-legal-orders:55b0dfa2003d2ee4efb1",
-      "schema_version": "1.0",
-      "source_id": "bc-legal-orders",
-      "title": "B.C. Order in Council 400: Public Service, s. 15 Effective September 22, 2026, the appointment of Adrienne Melody Lillian MacCoy, made by OIC 26/2025, is rescinded, and Adrienne Melody Lillian MacCoy is a..."
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:677fec3c572c0239b3da",
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "bcuc-deadlines:073a10c523062b6a1c1c",
       "schema_version": "1.0",
       "source_id": "bcuc-deadlines",
-      "title": "BC Utilities Commission — Metergy Solutions Inc. Status as a Public Utility — Letters of comment deadline"
+      "title": "Powell River Energy — Rates — Letters of comment deadline"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-deadlines:ebe76f7822aed7af67b6",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Utilities Commission — Metergy Solutions Inc. Status as a Public Utility — Metergy responses to letters of comment and final argument"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T07:16:12.384834Z",
-      "event_id": "bcuc-proceedings:270f876115bec55027e9",
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "bcuc-proceedings:208a6d099153ef895692",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "Wesgroup SV Acquisition of a Reviewable Interest in RDE — A-3: BCUC Information Request No. 1 to Wesgroup SV"
+      "title": "Powell River Energy Inc. Rates — Letters of comment deadline"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "gazette-part-i:706b616ef6d7b0dd73a6",
+      "schema_version": "1.0",
+      "source_id": "gazette-part-i",
+      "title": "Canada Gazette - Part I, October 31, 2026, volume 160, number 44"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "iaac-major-projects:829ff85e9dd7e4f504c5",
+      "schema_version": "1.0",
+      "source_id": "iaac-major-projects",
+      "title": "Lazy Head Marine Terminal Project: — The Impact Assessment Agency of Canada issued the Summary of Issues to the proponent on December 7, 2026, for the preparation of its response to the Summary of Issues."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "statcan-daily:be830148d9bdba8aba2b",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "2026 Census geographic and reference products"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "statcan-daily:448f1ebd6063e156390b",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Canada's population estimates: Census families and households, <span class=\"refper\">2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "statcan-daily:3f38efa0629cb614dc11",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Employment Insurance, <span class=\"refper\">September 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "statcan-daily:301fa2366fae9e9da526",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Health Reports, <span class=\"refper\">November 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "statcan-daily:24a80c2d2e0c5b8c5c16",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Intimate partner violence in Canada, <span class=\"refper\">2025</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "statcan-daily:c46c46df78984e016f38",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "New Housing Price Index, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "statcan-key-indicators:c8114cc4dc1edc45afe2",
+      "schema_version": "1.0",
+      "source_id": "statcan-key-indicators",
+      "title": "Labour Force Survey"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-18T19:22:52.758884Z",
+      "event_id": "statcan-key-indicators:9c0fe6101e53a9873260",
+      "schema_version": "1.0",
+      "source_id": "statcan-key-indicators",
+      "title": "Production of principal field crops"
     }
   ],
-  "generated_at": "2026-12-18T07:16:12.384834+00:00",
-  "run_id": "20261218T071612Z-bcd69b74",
+  "generated_at": "2026-12-18T19:22:52.758884+00:00",
+  "run_id": "20261218T192252Z-d382bbf1",
   "schema_version": "1.0"
 }
