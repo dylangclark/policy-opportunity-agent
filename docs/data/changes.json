@@ -1,238 +1,232 @@
 {
   "changes": [
     {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "statcan-key-indicators:7052402f580ee461922a",
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bc-legal-orders:5e527e365b217d81a8d8",
       "schema_version": "1.0",
-      "source_id": "statcan-key-indicators",
-      "title": "Investment in building construction"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "statcan-key-indicators:876ac5a8f19bdf7f94c6",
-      "schema_version": "1.0",
-      "source_id": "statcan-key-indicators",
-      "title": "Retail trade"
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 457: Public Service, s. 15 Triptjot Rai is appointed as a Ministerial Assistant in the Office of the Minister of Transportation and Infrastructure, as described."
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "finance-canada-news:588a11404942e9359416",
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bc-legal-orders:b07364103b4435be26ca",
       "schema_version": "1.0",
-      "source_id": "finance-canada-news",
-      "title": "G7 Finance Ministers final meeting of the year takes aim at global imbalances, economic impacts of Middle East conflict, and reaffirms unwavering support of Ukraine"
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 459: ENERGY, MINES AND PETROLEUM RESOURCES Petroleum and Natural Gas, ss. 73 and 80 Effective January 1, 2027, (a) the Petroleum and Natural Gas Royalty and Freehold Production Tax R..."
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "finance-canada-news:d14fccf116bbae65e0f8",
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bc-legal-orders:a5f50fe449cf380b4cec",
       "schema_version": "1.0",
-      "source_id": "finance-canada-news",
-      "title": "Government of Canada announces surtax expansion to protect Canada’s steel and aluminum industries"
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 460: ENERGY, MINES AND PETROLEUM RESOURCES Petroleum and Natural Gas, ss. 73 and 80 Effective January 1, 2027, (a) the Net Profit Royalty Regulation, B.C. Reg. 98/2008, is amended as..."
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "iaac-major-projects:d519773c1015e53b2a68",
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bc-legal-orders:e0c7e09a80404980ebe6",
       "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Crawford Nickel Project: — To support federal permitting coordination for the Crawford Nickel Project, the Government of Canada has posted the detailed permitting plan."
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 461: ENVIRONMENT Environmental Assessment, s. 1 (a) the Responsible Minister (Environmental Assessment Act) Order, 2019, OIC 613/2019, is rescinded, and (b) the attached Responsibl..."
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "statcan-daily:25b0377c48ffc788a8a1",
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bc-legal-orders:0666af47e2471b18559d",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Annual Waste Management Survey: Waste Diversion, <span class=\"refper\">2024</span>"
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 463: Public Service, s. 15 Effective December 14, 2026, the appointments set out in the Appendix are made as described. [re: various positions in Ministers' Offices]"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "statcan-daily:862d5f08823d1fec76d1",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Environmental and Clean Technology Products Economic Account, <span class=\"refper\">2025</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "statcan-daily:fb7790eace155e9df9cb",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Investment in building construction, <span class=\"refper\">October 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "statcan-daily:454dd74c2cb9875550ff",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Monthly credit aggregates, <span class=\"refper\">October 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "statcan-daily:84c3f0e71c29b6c563e4",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Police-reported incidents of online child sexual exploitation in Canada, <span class=\"refper\">2025</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "statcan-daily:aed124e6df5ce81f0e78",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Provincial input-output tables, <span class=\"refper\">2023</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "statcan-daily:75db8e2706b69ce9bbd1",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Retail trade, <span class=\"refper\">October 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "statcan-daily:ec79dd483791cc2498c4",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Urban public transit, <span class=\"refper\">October 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "bcuc-deadlines:073a10c523062b6a1c1c",
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-deadlines:8a17b8b2bab386b9bd7f",
       "schema_version": "1.0",
       "source_id": "bcuc-deadlines",
-      "title": "Powell River Energy — Rates — Letters of comment deadline"
+      "title": "Corix — Corix OE Reorganization of Interest in Oakridge Energy LP — BCUC Information Request (IR) No. 1 to Corix OE"
     },
     {
-      "change_type": "removed",
+      "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "bcuc-proceedings:208a6d099153ef895692",
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-deadlines:7e91614ba8eafa12266b",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Corix — Corix OE Reorganization of Interest in Oakridge Energy LP — Corix OE confirmation of compliance with public notice directives"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-deadlines:7a535b709cb8688f51d3",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Corix — Corix OE Reorganization of Interest in Oakridge Energy LP — Corix OE public notice of application"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-deadlines:888c49506104208c6daf",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Corix — Corix OE Reorganization of Interest in Oakridge Energy LP — Corix OE reply to letters of comment, if any, and final argument"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-deadlines:3dafc453f9b679b8dc5b",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Corix — Corix OE Reorganization of Interest in Oakridge Energy LP — Corix OE response to BCUC IR No. 1"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-deadlines:353d6c9b59d119b78cc5",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Corix — Corix OE Reorganization of Interest in Oakridge Energy LP — Letters of comment deadline"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-proceedings:3d7e2c19bac3f800bf76",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "Powell River Energy Inc. Rates — Letters of comment deadline"
+      "title": "BCUC Metergy Status as a Public Utility — D-34: LI, J. (LI) – Letter of Comment"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-proceedings:45a4ea7ca0f15ddd5c6b",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Corix OE Reorganization of Interest in Oakridge Energy LP — A-1: Panel Appointment"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-proceedings:33ec14b4c32aaa2afbae",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Corix OE Reorganization of Interest in Oakridge Energy LP — A-2: Order G-281-26 establishing a regulatory timetable with public notice"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-proceedings:7979dd1701c5cbca6fde",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Corix OE Reorganization of Interest in Oakridge Energy LP — B-1-1: CONFIDENTIAL – Corix Reorganization of Interest in Oakridge Energy LP Application"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-proceedings:3108935944e112bc3c1d",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Corix OE Reorganization of Interest in Oakridge Energy LP — B-1: PUBLIC – CORIX OE HOLDINGS LIMITED PARTNERSHIP (CORIX) – Reorganization of Interest in Oakridge Energy LP Application"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-proceedings:cfd7012b3a5d376ee1f7",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Corix OE Reorganization of Interest in Oakridge Energy LP — BCUC Information Request (IR) No. 1 to Corix OE"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-proceedings:0524a025d1a8a490c4a1",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Corix OE Reorganization of Interest in Oakridge Energy LP — Corix OE confirmation of compliance with public notice directives"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-proceedings:ea1cacd201b06b921c5d",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Corix OE Reorganization of Interest in Oakridge Energy LP — Corix OE public notice of application"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-proceedings:089cc5760562a1525f8e",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Corix OE Reorganization of Interest in Oakridge Energy LP — Corix OE reply to letters of comment, if any, and final argument"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-proceedings:3751dfd16f7fe48fb951",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Corix OE Reorganization of Interest in Oakridge Energy LP — Corix OE response to BCUC IR No. 1"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-proceedings:a8e3d4976afa77e526d3",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Corix OE Reorganization of Interest in Oakridge Energy LP — Letters of comment deadline"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "gazette-part-i:706b616ef6d7b0dd73a6",
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-proceedings:b994958e983372599d68",
       "schema_version": "1.0",
-      "source_id": "gazette-part-i",
-      "title": "Canada Gazette - Part I, October 31, 2026, volume 160, number 44"
+      "source_id": "bcuc-proceedings",
+      "title": "BCUC Metergy Status as a Public Utility — D-33: GREWAL, V. (GREWAL) – Letter of Comment"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "iaac-major-projects:829ff85e9dd7e4f504c5",
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-proceedings:517fcb92b88ef6f3c134",
       "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Lazy Head Marine Terminal Project: — The Impact Assessment Agency of Canada issued the Summary of Issues to the proponent on December 7, 2026, for the preparation of its response to the Summary of Issues."
+      "source_id": "bcuc-proceedings",
+      "title": "Powell River Energy Inc. Rates — A-3: Order G-249-26 amending the regulatory timetable"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "statcan-daily:be830148d9bdba8aba2b",
+      "detected_at": "2026-12-19T07:17:25.253964Z",
+      "event_id": "bcuc-proceedings:eb0191c1ebd6947ee429",
       "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "2026 Census geographic and reference products"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "statcan-daily:448f1ebd6063e156390b",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Canada's population estimates: Census families and households, <span class=\"refper\">2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "statcan-daily:3f38efa0629cb614dc11",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Employment Insurance, <span class=\"refper\">September 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "statcan-daily:301fa2366fae9e9da526",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Health Reports, <span class=\"refper\">November 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "statcan-daily:24a80c2d2e0c5b8c5c16",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Intimate partner violence in Canada, <span class=\"refper\">2025</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "statcan-daily:c46c46df78984e016f38",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "New Housing Price Index, <span class=\"refper\">October 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "statcan-key-indicators:c8114cc4dc1edc45afe2",
-      "schema_version": "1.0",
-      "source_id": "statcan-key-indicators",
-      "title": "Labour Force Survey"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-18T19:22:52.758884Z",
-      "event_id": "statcan-key-indicators:9c0fe6101e53a9873260",
-      "schema_version": "1.0",
-      "source_id": "statcan-key-indicators",
-      "title": "Production of principal field crops"
+      "source_id": "bcuc-proceedings",
+      "title": "Powell River Energy Inc. Rates — D-1: GOLDMAN, L. (GOLDMAN) – Letter of Comment"
     }
   ],
-  "generated_at": "2026-12-18T19:22:52.758884+00:00",
-  "run_id": "20261218T192252Z-d382bbf1",
+  "generated_at": "2026-12-19T07:17:25.253964+00:00",
+  "run_id": "20261219T071725Z-3209f740",
   "schema_version": "1.0"
 }
