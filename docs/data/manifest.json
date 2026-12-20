@@ -1,49 +1,49 @@
 {
   "counts": {
-    "changes": 1,
-    "events": 696,
-    "opportunities": 545,
+    "changes": 25,
+    "events": 695,
+    "opportunities": 567,
     "sources": 31
   },
   "files": {
     "changes": {
-      "bytes": 565,
-      "count": 1,
+      "bytes": 8898,
+      "count": 25,
       "path": "changes.json",
-      "sha256": "e11394f224743ff75e70499b5ad0cdcf251eeb787a4f5afe5776a0453b8024bd"
+      "sha256": "33ebda745f589628d1f8d5156b915be70befc11aeef8f76fb7cb56a54174f730"
     },
     "events": {
-      "bytes": 1095057,
-      "count": 696,
+      "bytes": 1093428,
+      "count": 695,
       "path": "events.json",
-      "sha256": "a788dae067e2e9a9fbc9ccf2b0638c9c76676d6bc2d2a622f9c959717b094bc3"
+      "sha256": "ad20e7bd73439a60efdfaaf708489702a3476ecaa898245f747152f8de33b432"
     },
     "heartbeat": {
       "bytes": 265,
       "path": "heartbeat.json",
-      "sha256": "7f06bce7c835dc4dc86146c96445e91288714360e83545598223901a3d040359"
+      "sha256": "e75204cab865d0c2046bf0e8f84e793926a8d369cc8893e9708255c3238ca4f5"
     },
     "opportunities": {
-      "bytes": 1034752,
-      "count": 545,
+      "bytes": 1067341,
+      "count": 567,
       "path": "opportunities.json",
-      "sha256": "4ee9f98ed8f0b6df24040c5971ba193ecc4a38cc3394b3c38b3d91c97227fc33"
+      "sha256": "e5d1c7375cd749061ad55321a9e7502b3450af4285109e26b8df2a32cfb58d5a"
     },
     "source_status": {
       "bytes": 17613,
       "count": 31,
       "path": "source-status.json",
-      "sha256": "23f51476a1b3b22a5d5747c83c042254e274e9afdba8d89d55b48681cfb82f20"
+      "sha256": "34d8c92b569b17a2910d1834e471ad45f07010d02de044d83f0fe46dd2625d00"
     }
   },
-  "generated_at": "2026-12-20T07:21:28.124346Z",
+  "generated_at": "2026-12-20T19:18:55.913170Z",
   "horizons": {
     "execution_days": 14,
     "lookback_days": 14,
     "preparation_days": 30,
     "scouting_days": 90
   },
-  "run_id": "20261220T072128Z-82a0dde4",
+  "run_id": "20261220T191855Z-af2113d0",
   "schema_version": "1.0",
   "source_summary": {
     "disabled": 3,

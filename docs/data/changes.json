@@ -1,16 +1,304 @@
 {
   "changes": [
     {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:592c329a77d14ec3fb34",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "Budget Day"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:c153485ed14349705528",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:ba9a5cca53810653f6f0",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:9e5bbea00dbad047dd10",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:5b701e3a4650a7692f6e",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:ce32752e5406a5994fe5",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:d6f0d5805352f59d28b1",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:7ee113ae5b6a07d7a883",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:38e2d9f650dcfb7111e3",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:a25c8c082dca7682e95b",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:9d7e2fe9af96a224f579",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:349fedcdb291cd1d921b",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:cd57d84e428022e2a67e",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:0d975eb535b9e814d95c",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:f8886c32d32c9d658b60",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:af96fbf6182e3f8ec55f",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:02dd110cbe258a917abf",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:b19726ba2502d2237d03",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:332b25aaa72fa7c0738f",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:bfa765a920584a508492",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:14435d55039ec3fc950c",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:b67a257f17d9e4042d30",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:3cbb650d7f165156c800",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "bc-legislature-calendar:92e027ba416adb43fd30",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "Speech from the Throne"
+    },
+    {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-20T07:21:28.124346Z",
-      "event_id": "iaac-major-projects:024ca8b34887c8f195b5",
+      "detected_at": "2026-12-20T19:18:55.913170Z",
+      "event_id": "boc-press-releases:6f42778ba9ae2f8bea5a",
       "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Webequie Supply Road Project: — An administrative update has been made to the decision statement to correct editorial and translation errors."
+      "source_id": "boc-press-releases",
+      "title": "Joint Statement of the Government of Canada and the Bank of Canada on the Renewal of the Monetary Policy Framework"
     }
   ],
-  "generated_at": "2026-12-20T07:21:28.124346+00:00",
-  "run_id": "20261220T072128Z-82a0dde4",
+  "generated_at": "2026-12-20T19:18:55.913170+00:00",
+  "run_id": "20261220T191855Z-af2113d0",
   "schema_version": "1.0"
 }
