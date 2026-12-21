@@ -6,353 +6,239 @@
         "source_url",
         "content_hash"
       ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:592c329a77d14ec3fb34",
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "statcan-key-indicators:4b4bb4dcfdefe16f699d",
       "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "Budget Day"
+      "source_id": "statcan-key-indicators",
+      "title": "Travel between Canada and other countries"
     },
     {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:c153485ed14349705528",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:ba9a5cca53810653f6f0",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:9e5bbea00dbad047dd10",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:5b701e3a4650a7692f6e",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:ce32752e5406a5994fe5",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:d6f0d5805352f59d28b1",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:7ee113ae5b6a07d7a883",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:38e2d9f650dcfb7111e3",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:a25c8c082dca7682e95b",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:9d7e2fe9af96a224f579",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:349fedcdb291cd1d921b",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:cd57d84e428022e2a67e",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:0d975eb535b9e814d95c",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:f8886c32d32c9d658b60",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:af96fbf6182e3f8ec55f",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:02dd110cbe258a917abf",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:b19726ba2502d2237d03",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:332b25aaa72fa7c0738f",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:bfa765a920584a508492",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:14435d55039ec3fc950c",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:b67a257f17d9e4042d30",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:3cbb650d7f165156c800",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legislature-calendar:92e027ba416adb43fd30",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "Speech from the Throne"
-    },
-    {
-      "change_type": "removed",
+      "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legal-orders:f29d60159892b66f3680",
-      "schema_version": "1.0",
-      "source_id": "bc-legal-orders",
-      "title": "B.C. Order in Council 404: WATER, LAND AND RESOURCE STEWARDSHIP Environment and Land Use, s. 7 The Kitsumkalum Interim Protection Area Order is made."
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legal-orders:064eda8065e135bb44c5",
-      "schema_version": "1.0",
-      "source_id": "bc-legal-orders",
-      "title": "B.C. Order in Council 405: WATER, LAND AND RESOURCE STEWARDSHIP Environment and Land Use, s. 7 The Kitselas Interim Protection Area Order is made."
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legal-orders:e998c8a7756956ade928",
-      "schema_version": "1.0",
-      "source_id": "bc-legal-orders",
-      "title": "B.C. Order in Council 406: FORESTS Forest, s. 169 (a) B.C. Reg. 134/2023 is amended in paragraph (b) by striking out \"September 30, 2026\" and substituting \"September 30, 2028\", and (b) B.C. Reg. 34/2024 i..."
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legal-orders:c8a3b9a2406d84579962",
-      "schema_version": "1.0",
-      "source_id": "bc-legal-orders",
-      "title": "B.C. Order in Council 407: FINANCE Provincial Sales Tax, s. 240 (a) Effective November 1, 2026, the Designated Accommodation Area Tax Regulation, B.C. Reg. 93/2013, is amended as set out in Schedule 1, an..."
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legal-orders:4af42d2979341f7d8b42",
-      "schema_version": "1.0",
-      "source_id": "bc-legal-orders",
-      "title": "B.C. Order in Council 408: FINANCE Provincial Sales Tax, ss. 236 and 241 (a) Effective September 30, 2026, B.C. Reg. 114/2026 is amended by repealing section 4 of Schedule 1 and section 4 of Schedule 2, a..."
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "bc-legal-orders:0e7a54cc020e660dc102",
-      "schema_version": "1.0",
-      "source_id": "bc-legal-orders",
-      "title": "B.C. Order in Council 409: JOBS AND ECONOMIC GROWTH Trade Recognition, s. 15 Effective October 1, 2026, the Trade Recognition Act, S.B.C. 2026, c. 3, is brought into force."
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T07:23:51.933433Z",
-      "event_id": "finance-canada-news:81374cde3517e8d1c86e",
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "finance-canada-news:27b26935c8d9a0a8177e",
       "schema_version": "1.0",
       "source_id": "finance-canada-news",
-      "title": "Government of Canada releases Budget 2026: Masters of our destiny"
+      "title": "Government of Canada moves forward with measures to give Canadian homebuyers more mortgage options"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "finance-canada-news:226214d79db8b8241860",
+      "schema_version": "1.0",
+      "source_id": "finance-canada-news",
+      "title": "Low Ratio Mortgage Insurance Rule Changes"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "finance-canada-news:96804c06d649812009e3",
+      "schema_version": "1.0",
+      "source_id": "finance-canada-news",
+      "title": "Minister Champagne welcomes IMF recognition of Canada's economic resilience and investment agenda"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "gazette-part-i:a35a12fdd389e9274687",
+      "schema_version": "1.0",
+      "source_id": "gazette-part-i",
+      "title": "Canada Gazette - Part I, December 21, 2026, volume 160, extra number 10"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "iaac-major-projects:faa0922bcf097383ec64",
+      "schema_version": "1.0",
+      "source_id": "iaac-major-projects",
+      "title": "Berg Copper Project: Relevance: 799.98 Surge Copper Corp."
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "statcan-daily:8b4233b7fd8357b22acd",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Employment Insurance Beneficiaries in Rural and Small Town Canada: Interactive Dashboard, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "statcan-daily:7ffca2dd4c284a29ff5a",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Monthly Energy Transportation and Storage Survey, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "statcan-daily:862156c695eefef9202f",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Monthly estimates of business openings and closures, <span class=\"refper\">September 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "statcan-daily:f68a0d74f79fa6fb541f",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Monthly Mineral Production Survey, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "statcan-daily:8682a3e0e15211d1b6db",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Natural gas supply and disposition, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "statcan-daily:b73ba73a2efca0f8116d",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Travel between Canada and other countries, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "bcuc-proceedings:925c43288f91a90bfc7d",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "FEI 2026 Long-Term Gas Resource Plan — G-272-26: Docket filing"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "gazette-part-i:98905c0088bfc43f481b",
+      "schema_version": "1.0",
+      "source_id": "gazette-part-i",
+      "title": "Canada Gazette - Part I, November 6, 2026, volume 160, extra number 8"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "statcan-daily:ab7f0551710c20798a32",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Canada's natural resource wealth, <span class=\"refper\">2025</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "statcan-daily:a674c80dbfa9a47842fa",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Commercial rents in key Canadian economic markets, <span class=\"refper\">third quarter 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "statcan-daily:ffb8de84bb03585e79b1",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Consolidated Canadian Government Finance Statistics, <span class=\"refper\">2025</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "statcan-daily:8789306c1717379f6325",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Industrial product and raw materials price indexes, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "statcan-daily:44ad8c73e91beda31f12",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Investment in building construction, <span class=\"refper\">September 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "statcan-daily:8428f7eb3e8382e5bdf2",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Monthly credit aggregates, <span class=\"refper\">September 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "statcan-daily:e851abc62be0b8738ab9",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Monthly Energy Transportation and Storage Survey, <span class=\"refper\">September 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "statcan-daily:788ffe2e060eec9188a7",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Monthly Mineral Production Survey, <span class=\"refper\">September 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "statcan-daily:614df13529799f20f7dd",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "National and provincial input-output multipliers, <span class=\"refper\">2023</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "statcan-daily:dd6cf126bbd0dc65f8b6",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Public Sector Universe, <span class=\"refper\">2025</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "statcan-daily:404b06af24984bba9a15",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Retail trade, <span class=\"refper\">September 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "event_id": "statcan-daily:fa0609b46d7a4567d3f7",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Updated data tables informing housing indicator in Canada's Quality of Life Framework, <span class=\"refper\">2024</span>"
     }
   ],
-  "generated_at": "2026-12-21T07:23:51.933433+00:00",
-  "run_id": "20261221T072351Z-a61a404f",
+  "generated_at": "2026-12-21T19:23:00.707008+00:00",
+  "run_id": "20261221T192300Z-c112e424",
   "schema_version": "1.0"
 }
