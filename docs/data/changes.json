@@ -1,244 +1,394 @@
 {
   "changes": [
     {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "statcan-key-indicators:4b4bb4dcfdefe16f699d",
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-deadlines:a3aed65813ba204c0f94",
       "schema_version": "1.0",
-      "source_id": "statcan-key-indicators",
-      "title": "Travel between Canada and other countries"
+      "source_id": "bcuc-deadlines",
+      "title": "Oakridge Energy — 2027 to 2029 Revenue Requirements and Rates — BCUC decision on intervener registrations and instructions on proceeding scope"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "finance-canada-news:27b26935c8d9a0a8177e",
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-deadlines:37d643f6616482245b20",
       "schema_version": "1.0",
-      "source_id": "finance-canada-news",
-      "title": "Government of Canada moves forward with measures to give Canadian homebuyers more mortgage options"
+      "source_id": "bcuc-deadlines",
+      "title": "Oakridge Energy — 2027 to 2029 Revenue Requirements and Rates — BCUC Information Request (IR) No. 1 to Oakridge Energy"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "finance-canada-news:226214d79db8b8241860",
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-deadlines:6ce4408781f376fd86f0",
       "schema_version": "1.0",
-      "source_id": "finance-canada-news",
-      "title": "Low Ratio Mortgage Insurance Rule Changes"
+      "source_id": "bcuc-deadlines",
+      "title": "Oakridge Energy — 2027 to 2029 Revenue Requirements and Rates — BCUC IR No. 2 to Oakridge Energy"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "finance-canada-news:96804c06d649812009e3",
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-deadlines:dc1256ac6663f72aeee1",
       "schema_version": "1.0",
-      "source_id": "finance-canada-news",
-      "title": "Minister Champagne welcomes IMF recognition of Canada's economic resilience and investment agenda"
+      "source_id": "bcuc-deadlines",
+      "title": "Oakridge Energy — 2027 to 2029 Revenue Requirements and Rates — Intervener final argument"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "gazette-part-i:a35a12fdd389e9274687",
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-deadlines:89314c6c93c0be44f531",
       "schema_version": "1.0",
-      "source_id": "gazette-part-i",
-      "title": "Canada Gazette - Part I, December 21, 2026, volume 160, extra number 10"
+      "source_id": "bcuc-deadlines",
+      "title": "Oakridge Energy — 2027 to 2029 Revenue Requirements and Rates — Intervener IR No. 1 to Oakridge Energy"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-deadlines:ff8cc697bcd12e4a24dc",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Oakridge Energy — 2027 to 2029 Revenue Requirements and Rates — Intervener IR No. 2 to Oakridge Energy"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-deadlines:5d2d73ffa8072ab0d6d7",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Oakridge Energy — 2027 to 2029 Revenue Requirements and Rates — Intervener registration deadline"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-deadlines:9d6045dd4bae7e3e6e8d",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Oakridge Energy — 2027 to 2029 Revenue Requirements and Rates — Letters of comment deadline"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-deadlines:df4c43d639b9d4d60aab",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Oakridge Energy — 2027 to 2029 Revenue Requirements and Rates — Oakridge Energy confirmation of compliance with public notice requirements"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-deadlines:c87e0e17ef980fa0b4ce",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Oakridge Energy — 2027 to 2029 Revenue Requirements and Rates — Oakridge Energy confirmation of compliance with social media reminder posts"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-deadlines:cd8419eaa28652f017ec",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Oakridge Energy — 2027 to 2029 Revenue Requirements and Rates — Oakridge Energy evidentiary update and responses to BCUC and Intervener IR No. 1"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-deadlines:29b43464ed0fe2607759",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Oakridge Energy — 2027 to 2029 Revenue Requirements and Rates — Oakridge Energy public notice of Application"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-deadlines:c482c508169ac97d6201",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Oakridge Energy — 2027 to 2029 Revenue Requirements and Rates — Oakridge Energy reply argument"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-deadlines:05431b1fc760b2e90a57",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Oakridge Energy — 2027 to 2029 Revenue Requirements and Rates — Oakridge Energy response to letters of comment (if any) and final argument"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-deadlines:e9567e441cae69f7a057",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Oakridge Energy — 2027 to 2029 Revenue Requirements and Rates — Oakridge Energy responses to BCUC and Intervener IR No. 2"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-deadlines:6803190983b2528e77d0",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Oakridge Energy — 2027 to 2029 Revenue Requirements and Rates — Oakridge Energy to provide supplemental information"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:6fff563187496ebb8da5",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro TS 6 Amendment — G-285-26: Docket filing"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:504a04ad2ecec8819f08",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — A-2: Order G-283-26 establishing a regulatory timetable with public notice"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:ec67eeda76a1463ca7e0",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — BCUC decision on intervener registrations and instructions on proceeding scope"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:9ef15c0996588aee8925",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — BCUC Information Request (IR) No. 1 to Oakridge Energy"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:676c768aee0bd298278f",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — BCUC IR No. 2 to Oakridge Energy"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:0e01b4a3cd33e2bbe0cc",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — Intervener final argument"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:0969504bdafd13af96c6",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — Intervener IR No. 1 to Oakridge Energy"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:d2258f5e73f5687adb2d",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — Intervener IR No. 2 to Oakridge Energy"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:de16e20b11f56aebcbb8",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — Intervener registration deadline"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:efb3c6bb367ff3a92d7b",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — Letters of comment deadline"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:4b88870464920dc87fc9",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — Oakridge Energy confirmation of compliance with public notice requirements"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:f2c0545ee745a75604c2",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — Oakridge Energy confirmation of compliance with social media reminder posts"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:e69912dc5379d285ccfd",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — Oakridge Energy evidentiary update and responses to BCUC and Intervener IR No. 1"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:13e3af7113cba2e1ee92",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — Oakridge Energy public notice of Application"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:415032e1d42ced0d9dcb",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — Oakridge Energy reply argument"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:d2aa6c54c9bdc2b1c432",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — Oakridge Energy response to letters of comment (if any) and final argument"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:7e379330fe610b4dd616",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — Oakridge Energy responses to BCUC and Intervener IR No. 2"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:b51b4dd16b80fabd88ef",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — Oakridge Energy to provide supplemental information"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:f3021e9bce4bf06bfd35",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Wesgroup SV Acquisition of a Reviewable Interest in RDE — G-284-26: Docket filing"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "iaac-major-projects:a0621cb6ecdbfc86a1cf",
+      "schema_version": "1.0",
+      "source_id": "iaac-major-projects",
+      "title": "Berg Copper Project: Relevance: 799.92 Surge Copper Corp."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bc-legal-orders:742f9a70c5f1cdf5e7b6",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Ministerial Order 346: EMERGENCY MANAGEMENT AND CLIMATE READINESS Emergency and Disaster Management, s. 68 The Peace River Regional District Emergency Measures Order, made by MO 214/2026, is repealed."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bc-legal-orders:105c79bdd2d42fdfdcbf",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Ministerial Order 354: HOUSING AND MUNICIPAL AFFAIRS Local Government, ss. 50, 71 (2) (a), 71 (5), 77 (6), 85, and 167 Effective July 25, 2026, an exception is provided to the District of Summerland r..."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-deadlines:895de7cf4c9f77968075",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "BC Utilities Commission — Metergy Solutions Inc. Status as a Public Utility — Metergy to post a copy of this Order and a further revised public notice"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-deadlines:b3adf4c4dff62639d34a",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "BC Utilities Commission — Metergy Solutions Inc. Status as a Public Utility — Metergy to provide confirmation of compliance with further revised public notice requirements"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:751667e13aec1cdfabff",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BCUC Metergy Status as a Public Utility — Metergy to post a copy of this Order and a further revised public notice"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
+      "event_id": "bcuc-proceedings:3596a71516afff63cfdf",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "BCUC Metergy Status as a Public Utility — Metergy to provide confirmation of compliance with further revised public notice requirements"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-22T07:17:36.953893Z",
       "event_id": "iaac-major-projects:faa0922bcf097383ec64",
       "schema_version": "1.0",
       "source_id": "iaac-major-projects",
       "title": "Berg Copper Project: Relevance: 799.98 Surge Copper Corp."
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "statcan-daily:8b4233b7fd8357b22acd",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Employment Insurance Beneficiaries in Rural and Small Town Canada: Interactive Dashboard, <span class=\"refper\">October 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "statcan-daily:7ffca2dd4c284a29ff5a",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Monthly Energy Transportation and Storage Survey, <span class=\"refper\">October 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "statcan-daily:862156c695eefef9202f",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Monthly estimates of business openings and closures, <span class=\"refper\">September 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "statcan-daily:f68a0d74f79fa6fb541f",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Monthly Mineral Production Survey, <span class=\"refper\">October 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "statcan-daily:8682a3e0e15211d1b6db",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Natural gas supply and disposition, <span class=\"refper\">October 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "statcan-daily:b73ba73a2efca0f8116d",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Travel between Canada and other countries, <span class=\"refper\">October 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "bcuc-proceedings:925c43288f91a90bfc7d",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FEI 2026 Long-Term Gas Resource Plan — G-272-26: Docket filing"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "gazette-part-i:98905c0088bfc43f481b",
-      "schema_version": "1.0",
-      "source_id": "gazette-part-i",
-      "title": "Canada Gazette - Part I, November 6, 2026, volume 160, extra number 8"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "statcan-daily:ab7f0551710c20798a32",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Canada's natural resource wealth, <span class=\"refper\">2025</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "statcan-daily:a674c80dbfa9a47842fa",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Commercial rents in key Canadian economic markets, <span class=\"refper\">third quarter 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "statcan-daily:ffb8de84bb03585e79b1",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Consolidated Canadian Government Finance Statistics, <span class=\"refper\">2025</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "statcan-daily:8789306c1717379f6325",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Industrial product and raw materials price indexes, <span class=\"refper\">October 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "statcan-daily:44ad8c73e91beda31f12",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Investment in building construction, <span class=\"refper\">September 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "statcan-daily:8428f7eb3e8382e5bdf2",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Monthly credit aggregates, <span class=\"refper\">September 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "statcan-daily:e851abc62be0b8738ab9",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Monthly Energy Transportation and Storage Survey, <span class=\"refper\">September 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "statcan-daily:788ffe2e060eec9188a7",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Monthly Mineral Production Survey, <span class=\"refper\">September 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "statcan-daily:614df13529799f20f7dd",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "National and provincial input-output multipliers, <span class=\"refper\">2023</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "statcan-daily:dd6cf126bbd0dc65f8b6",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Public Sector Universe, <span class=\"refper\">2025</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "statcan-daily:404b06af24984bba9a15",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Retail trade, <span class=\"refper\">September 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-21T19:23:00.707008Z",
-      "event_id": "statcan-daily:fa0609b46d7a4567d3f7",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Updated data tables informing housing indicator in Canada's Quality of Life Framework, <span class=\"refper\">2024</span>"
     }
   ],
-  "generated_at": "2026-12-21T19:23:00.707008+00:00",
-  "run_id": "20261221T192300Z-c112e424",
+  "generated_at": "2026-12-22T07:17:36.953893+00:00",
+  "run_id": "20261222T071736Z-e80019a8",
   "schema_version": "1.0"
 }
