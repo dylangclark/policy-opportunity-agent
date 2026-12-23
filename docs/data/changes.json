@@ -3,229 +3,107 @@
     {
       "change_type": "changed",
       "changed_fields": [
-        "description",
-        "identifiers",
+        "start_at",
         "content_hash"
       ],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "iaac-major-projects:33f2b1cfb3a4c1cb522a",
-      "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "15-Mile Processing Hub Project: — The Impact Assessment Agency of Canada extended the 180-day time limit by up to 90 days for the planning phase under the Impact Assessment Act for the 15-Mile Processing Hub Project."
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "description",
-        "identifiers",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "iaac-major-projects:aae10c1295e6e14fc602",
-      "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Marban Gold Mine Project: — The Impact Assessment Agency of Canada posted the notice of commencement of an impact assessment and issued the tailored information and studies guidelines and required plans to the proponent for the preparation of its"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "bcuc-proceedings:f918402fa6f612c70547",
+      "detected_at": "2026-12-23T07:18:30.853221Z",
+      "event_id": "bcuc-proceedings:df052142c518dcadde83",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — C2-3: CEC submitting final argument extension request"
+      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — BC Hydro reply argument"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "bcuc-proceedings:678dcd7a70f3879651eb",
+      "detected_at": "2026-12-23T07:18:30.853221Z",
+      "event_id": "bcuc-deadlines:bfb4b41fa295d7a6b562",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2026 Long-Term Electric Resource Plan — B-2: FBC submitting confirmation of public notice in compliance with G-274-26"
+      "source_id": "bcuc-deadlines",
+      "title": "BC Hydro — Certificate of Public Convenience and Necessity for the Mica Units 1 and 2 Turbine Upgrade — BC Hydro reply argument"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "finance-canada-news:fac81312902388a888d3",
-      "schema_version": "1.0",
-      "source_id": "finance-canada-news",
-      "title": "Government consults Canadians on Budget 2026 tax measures"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "iaac-major-projects:42a2002f7518a13aa0c3",
-      "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Berg Copper Project: Relevance: 799.87 Surge Copper Corp."
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "statcan-daily:df918d3314686eecedd7",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Annual Survey of Manufacturing Industries, <span class=\"refper\">2025</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "statcan-daily:c3351275c0730d7ce36d",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Experiences of discrimination in Canada: A focus on religious affiliation, <span class=\"refper\">2025</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "statcan-daily:32a6bd1fc29229ede254",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Monthly Survey of Manufacturing: Advance indicator, <span class=\"refper\">November 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "statcan-daily:c064b0d0d7bb8eb7a4af",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "New Housing Price Index, <span class=\"refper\">November 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "statcan-daily:e9ce86b4d065cbedb3c8",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Railway carloadings, <span class=\"refper\">October 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "statcan-daily:ac649026b1493231acfa",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Refined petroleum products, <span class=\"refper\">November 2026</span>"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "statcan-daily:05f09135f301e0760d9d",
-      "schema_version": "1.0",
-      "source_id": "statcan-daily",
-      "title": "Survey Methodology, <span class=\"refper\">December 2026</span>"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "bcuc-deadlines:bb4ca035db46491fa581",
+      "detected_at": "2026-12-23T07:18:30.853221Z",
+      "event_id": "bcuc-deadlines:d8cc4020cbed637e4e89",
       "schema_version": "1.0",
       "source_id": "bcuc-deadlines",
       "title": "BC Hydro — Certificate of Public Convenience and Necessity for the Mica Units 1 and 2 Turbine Upgrade — Intervener final argument"
     },
     {
-      "change_type": "removed",
+      "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "bcuc-deadlines:72211e13eea05f2786a2",
+      "detected_at": "2026-12-23T07:18:30.853221Z",
+      "event_id": "bcuc-proceedings:3dd0305ee81736d9e88f",
       "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Hydro — Optional Fixed Bill Plus Rate — Letters of comment deadline"
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — A-6: Order G-286-26 amending the regulatory timetable"
     },
     {
-      "change_type": "removed",
+      "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "bcuc-deadlines:441d4cd72f1532ab6687",
+      "detected_at": "2026-12-23T07:18:30.853221Z",
+      "event_id": "bcuc-proceedings:5dcdec3f6b4500504bd7",
       "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "FortisBC Inc. (electric) — 2026 Long-Term Electric Resource Plan — FBC confirmation of compliance with public notice requirements"
+      "source_id": "bcuc-proceedings",
+      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — B-7: BC Hydro submitting reply argument extension request"
     },
     {
-      "change_type": "removed",
+      "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "bcuc-deadlines:edebe9daa2d6712f253b",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "FortisBC Inc. (electric) — 2026 Long-Term Electric Resource Plan — FBC public notice of Application"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
+      "detected_at": "2026-12-23T07:18:30.853221Z",
       "event_id": "bcuc-proceedings:fb4648096d3c0dc908ef",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
       "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — Intervener final argument"
     },
     {
-      "change_type": "removed",
+      "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "bcuc-proceedings:859d466127f98f6a6f73",
+      "detected_at": "2026-12-23T07:18:30.853221Z",
+      "event_id": "finance-canada-news:b3e3c2b9aa351fed2fce",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro Optional Fixed Bill Plus Rate — Letters of comment deadline"
+      "source_id": "finance-canada-news",
+      "title": "Government Announces the 2027 Automobile Deduction Limits and Expense Benefit Rates for Businesses"
     },
     {
-      "change_type": "removed",
+      "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "bcuc-proceedings:f6d0063e1aed82cfe614",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2026 Long-Term Electric Resource Plan — FBC confirmation of compliance with public notice requirements"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "bcuc-proceedings:5b3a2a9bcf048b7ad012",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "FBC 2026 Long-Term Electric Resource Plan — FBC public notice of Application"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "iaac-major-projects:a0621cb6ecdbfc86a1cf",
+      "detected_at": "2026-12-23T07:18:30.853221Z",
+      "event_id": "iaac-major-projects:7472050e4420b40dde6f",
       "schema_version": "1.0",
       "source_id": "iaac-major-projects",
-      "title": "Berg Copper Project: Relevance: 799.92 Surge Copper Corp."
+      "title": "Berg Copper Project: Relevance: 799.81 Surge Copper Corp."
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "iaac-major-projects:f603312542b5f6cb6def",
+      "detected_at": "2026-12-23T07:18:30.853221Z",
+      "event_id": "bcuc-deadlines:d6ec0c34c9601c724531",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "BC Hydro — Certificate of Public Convenience and Necessity for the Mica Units 1 and 2 Turbine Upgrade — BC Hydro reply argument"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T07:18:30.853221Z",
+      "event_id": "iaac-major-projects:33f2b1cfb3a4c1cb522a",
       "schema_version": "1.0",
       "source_id": "iaac-major-projects",
-      "title": "Bruce C Nuclear Project: — The Impact Assessment Agency of Canada received the proponent's Impact Statement on November 27, 2026."
+      "title": "15-Mile Processing Hub Project: — The Impact Assessment Agency of Canada extended the 180-day time limit by up to 90 days for the planning phase under the Impact Assessment Act for the 15-Mile Processing Hub Project."
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-22T19:23:00.529253Z",
-      "event_id": "statcan-key-indicators:00f3e4e63e17ababdf60",
+      "detected_at": "2026-12-23T07:18:30.853221Z",
+      "event_id": "iaac-major-projects:42a2002f7518a13aa0c3",
       "schema_version": "1.0",
-      "source_id": "statcan-key-indicators",
-      "title": "Canadian international merchandise trade"
+      "source_id": "iaac-major-projects",
+      "title": "Berg Copper Project: Relevance: 799.87 Surge Copper Corp."
     }
   ],
-  "generated_at": "2026-12-22T19:23:00.529253+00:00",
-  "run_id": "20261222T192300Z-d5494464",
+  "generated_at": "2026-12-23T07:18:30.853221+00:00",
+  "run_id": "20261223T071830Z-c77f5838",
   "schema_version": "1.0"
 }

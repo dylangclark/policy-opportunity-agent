@@ -1,54 +1,54 @@
 {
   "counts": {
-    "changes": 24,
-    "events": 714,
-    "opportunities": 556,
+    "changes": 11,
+    "events": 718,
+    "opportunities": 558,
     "sources": 31
   },
   "files": {
     "changes": {
-      "bytes": 9146,
-      "count": 24,
+      "bytes": 4397,
+      "count": 11,
       "path": "changes.json",
-      "sha256": "b6415968815ee9de17fe2fb5cdc731c8779934fb0efbdf9c834bdc3140a8952b"
+      "sha256": "3dc48d70a793e0610a79a409c1baa771f58b42d0ab96184296ae23967e3cba5b"
     },
     "events": {
-      "bytes": 1115151,
-      "count": 714,
+      "bytes": 1119342,
+      "count": 718,
       "path": "events.json",
-      "sha256": "50ff4829f2619b3248220837d4b24c4ff866912f77bd6a797b674f4bd2b263f0"
+      "sha256": "f5e483c0b0dd2f23de9106e7e7112b31de06eec4f13f982a70b4832581e5d9ef"
     },
     "heartbeat": {
       "bytes": 248,
       "path": "heartbeat.json",
-      "sha256": "e3f82ad35e039fbe62b03dd6344a45cc69250f0682176935ee1a4d17ecb26f0a"
+      "sha256": "385cb414b5ce96024f10f54a955be2b7090971a1f47fd867ce5890ec717d0745"
     },
     "opportunities": {
-      "bytes": 1056343,
-      "count": 556,
+      "bytes": 1059851,
+      "count": 558,
       "path": "opportunities.json",
-      "sha256": "46d363b828c19645d2ef5f7018e11dee5693795d8d1be3bc7e1aa46e6015225b"
+      "sha256": "8241fcc7242b2d6d2cb3a39f6303de92796ec7533046ba1cc1bb96b408108edc"
     },
     "source_status": {
-      "bytes": 15585,
+      "bytes": 15625,
       "count": 31,
       "path": "source-status.json",
-      "sha256": "67d564d61f4ea1cfa2bf3339c63b008c9bb8237b85919a40872942d83c8f08d0"
+      "sha256": "2399ad6f3358d57a5a9926e6434e798f5b5f1e5195a17c92e43882264e4cd2b8"
     }
   },
-  "generated_at": "2026-12-22T19:23:00.529253Z",
+  "generated_at": "2026-12-23T07:18:30.853221Z",
   "horizons": {
     "execution_days": 14,
     "lookback_days": 14,
     "preparation_days": 30,
     "scouting_days": 90
   },
-  "run_id": "20261222T192300Z-d5494464",
+  "run_id": "20261223T071830Z-c77f5838",
   "schema_version": "1.0",
   "source_summary": {
     "disabled": 3,
-    "not_modified": 5,
-    "ok": 21,
+    "not_modified": 9,
+    "ok": 17,
     "partial": 2
   },
   "status": "partial",
