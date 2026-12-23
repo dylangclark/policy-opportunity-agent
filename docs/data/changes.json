@@ -4,72 +4,371 @@
       "change_type": "changed",
       "changed_fields": [
         "start_at",
+        "end_at",
         "content_hash"
       ],
-      "detected_at": "2026-12-23T07:18:30.853221Z",
-      "event_id": "bcuc-proceedings:df052142c518dcadde83",
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bc-legislature-calendar:c153485ed14349705528",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "start_at",
+        "end_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bc-legislature-calendar:ba9a5cca53810653f6f0",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "start_at",
+        "end_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bc-legislature-calendar:9e5bbea00dbad047dd10",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "start_at",
+        "end_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bc-legislature-calendar:5b701e3a4650a7692f6e",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "start_at",
+        "end_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bc-legislature-calendar:b67a257f17d9e4042d30",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "start_at",
+        "end_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bc-legislature-calendar:3cbb650d7f165156c800",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "In Session"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "start_at",
+        "end_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bc-legislature-calendar:92e027ba416adb43fd30",
+      "schema_version": "1.0",
+      "source_id": "bc-legislature-calendar",
+      "title": "Speech from the Throne"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "title",
+        "description",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bcuc-proceedings:3108935944e112bc3c1d",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — BC Hydro reply argument"
+      "title": "Corix OE Reorganization of Interest in Oakridge Energy LP — B-1: PUBLIC – CORIX OE HOLDINGS LIMITED PARTNERSHIP (CORIX OE) – Reorganization of Interest in Oakridge Energy LP Application"
     },
     {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-23T07:18:30.853221Z",
-      "event_id": "bcuc-deadlines:bfb4b41fa295d7a6b562",
+      "change_type": "changed",
+      "changed_fields": [
+        "description",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "statcan-daily:c3351275c0730d7ce36d",
       "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Hydro — Certificate of Public Convenience and Necessity for the Mica Units 1 and 2 Turbine Upgrade — BC Hydro reply argument"
+      "source_id": "statcan-daily",
+      "title": "Experiences of discrimination in Canada: A focus on religious affiliation, <span class=\"refper\">2025</span>"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "statcan-key-indicators:9741018db0becb9a1ad8",
+      "schema_version": "1.0",
+      "source_id": "statcan-key-indicators",
+      "title": "Gross domestic product by industry"
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "source_url",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "statcan-key-indicators:e3658ab046c0c6c149fc",
+      "schema_version": "1.0",
+      "source_id": "statcan-key-indicators",
+      "title": "Payroll employment, earnings and hours, and job vacancies"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-23T07:18:30.853221Z",
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bcuc-proceedings:0fcccd3c00b58e1f81ad",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Corix OE Reorganization of Interest in Oakridge Energy LP — A-3: BCUC Information Request No. 1 to Corix OE"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bcuc-proceedings:ac36b325e3d1bf8de64b",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Corix OE Reorganization of Interest in Oakridge Energy LP — A-4: CONFIDENTIAL – BCUC Confidential Information Request No. 1 to Corix OE"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bcuc-proceedings:7ecee37994c63a14b133",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Corix OE Reorganization of Interest in Oakridge Energy LP — B-2: Corix OE submitting confirmation of public notice in compliance with G-281-26"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bcuc-proceedings:4a228a9402ff67f01796",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "PNG West Metering Infrastructure Replacement and AMR Expenditures — B-7: PNG submitting response to BCUC Information Request No. 2"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "boc-upcoming:66594660ec6f2d9c1bd2",
+      "schema_version": "1.0",
+      "source_id": "boc-upcoming",
+      "title": "Release: Senior Loan Officer Survey"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "boc-upcoming:cd1d1b198e5a6412c8f5",
+      "schema_version": "1.0",
+      "source_id": "boc-upcoming",
+      "title": "Speech: Nicolas Vincent, Deputy Governor"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "iaac-major-projects:1645c93566a8b9a595ac",
+      "schema_version": "1.0",
+      "source_id": "iaac-major-projects",
+      "title": "Berg Copper Project: Relevance: 799.76 Surge Copper Corp."
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "statcan-daily:60aff8e6e8a631d66498",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Aircraft movement statistics, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "statcan-daily:b4f60e5ba098c9958c53",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Couriers and Messengers Services Price Index, <span class=\"refper\">November 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "statcan-daily:3a8525579eac7d3a8be9",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Economic and Social Reports, <span class=\"refper\">December 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "statcan-daily:90e1b7b79134d8a7b274",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Food services and drinking places, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "statcan-daily:5c6e15239e16abe341ee",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Gross domestic product by industry, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "statcan-daily:cc60d3a05c1b6aa8df49",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Payroll employment, earnings and hours, and job vacancies, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
       "event_id": "bcuc-deadlines:d8cc4020cbed637e4e89",
       "schema_version": "1.0",
       "source_id": "bcuc-deadlines",
       "title": "BC Hydro — Certificate of Public Convenience and Necessity for the Mica Units 1 and 2 Turbine Upgrade — Intervener final argument"
     },
     {
-      "change_type": "new",
+      "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-23T07:18:30.853221Z",
-      "event_id": "bcuc-proceedings:3dd0305ee81736d9e88f",
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bcuc-deadlines:8a17b8b2bab386b9bd7f",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — A-6: Order G-286-26 amending the regulatory timetable"
+      "source_id": "bcuc-deadlines",
+      "title": "Corix — Corix OE Reorganization of Interest in Oakridge Energy LP — BCUC Information Request (IR) No. 1 to Corix OE"
     },
     {
-      "change_type": "new",
+      "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-23T07:18:30.853221Z",
-      "event_id": "bcuc-proceedings:5dcdec3f6b4500504bd7",
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bcuc-deadlines:7e91614ba8eafa12266b",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — B-7: BC Hydro submitting reply argument extension request"
+      "source_id": "bcuc-deadlines",
+      "title": "Corix — Corix OE Reorganization of Interest in Oakridge Energy LP — Corix OE confirmation of compliance with public notice directives"
     },
     {
-      "change_type": "new",
+      "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-23T07:18:30.853221Z",
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bcuc-deadlines:7a535b709cb8688f51d3",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Corix — Corix OE Reorganization of Interest in Oakridge Energy LP — Corix OE public notice of application"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bcuc-deadlines:9464e30a9716e0a4e97f",
+      "schema_version": "1.0",
+      "source_id": "bcuc-deadlines",
+      "title": "Pacific Northern Gas — West Division Metering Infrastructure Replacement and Automated Meter Reading Expenditures — PNG responses to BCUC IR No. 2"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
       "event_id": "bcuc-proceedings:fb4648096d3c0dc908ef",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
       "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — Intervener final argument"
     },
     {
-      "change_type": "new",
+      "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-23T07:18:30.853221Z",
-      "event_id": "finance-canada-news:b3e3c2b9aa351fed2fce",
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bcuc-proceedings:cfd7012b3a5d376ee1f7",
       "schema_version": "1.0",
-      "source_id": "finance-canada-news",
-      "title": "Government Announces the 2027 Automobile Deduction Limits and Expense Benefit Rates for Businesses"
+      "source_id": "bcuc-proceedings",
+      "title": "Corix OE Reorganization of Interest in Oakridge Energy LP — BCUC Information Request (IR) No. 1 to Corix OE"
     },
     {
-      "change_type": "new",
+      "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-23T07:18:30.853221Z",
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bcuc-proceedings:0524a025d1a8a490c4a1",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Corix OE Reorganization of Interest in Oakridge Energy LP — Corix OE confirmation of compliance with public notice directives"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bcuc-proceedings:ea1cacd201b06b921c5d",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Corix OE Reorganization of Interest in Oakridge Energy LP — Corix OE public notice of application"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "bcuc-proceedings:5c307aac6b212f55bcc1",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "PNG West Metering Infrastructure Replacement and AMR Expenditures — PNG responses to BCUC IR No. 2"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "boc-upcoming:7917e51192dfcd838aa7",
+      "schema_version": "1.0",
+      "source_id": "boc-upcoming",
+      "title": "Interest Rate Announcement"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "boc-upcoming:286759d827e203209971",
+      "schema_version": "1.0",
+      "source_id": "boc-upcoming",
+      "title": "Publication: Summary of Deliberations"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
       "event_id": "iaac-major-projects:7472050e4420b40dde6f",
       "schema_version": "1.0",
       "source_id": "iaac-major-projects",
@@ -78,32 +377,68 @@
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-23T07:18:30.853221Z",
-      "event_id": "bcuc-deadlines:d6ec0c34c9601c724531",
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "statcan-daily:7daecacdcc82fc28a732",
       "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "BC Hydro — Certificate of Public Convenience and Necessity for the Mica Units 1 and 2 Turbine Upgrade — BC Hydro reply argument"
+      "source_id": "statcan-daily",
+      "title": "Employment Insurance Beneficiaries in Rural and Small Town Canada: Interactive Dashboard, <span class=\"refper\">September 2026</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-23T07:18:30.853221Z",
-      "event_id": "iaac-major-projects:33f2b1cfb3a4c1cb522a",
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "statcan-daily:0a44379070711169f82e",
       "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "15-Mile Processing Hub Project: — The Impact Assessment Agency of Canada extended the 180-day time limit by up to 90 days for the planning phase under the Impact Assessment Act for the 15-Mile Processing Hub Project."
+      "source_id": "statcan-daily",
+      "title": "Monthly Survey of Manufacturing: Advance indicator, <span class=\"refper\">October 2026</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-23T07:18:30.853221Z",
-      "event_id": "iaac-major-projects:42a2002f7518a13aa0c3",
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "statcan-daily:450b4cb33b05f0334870",
       "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Berg Copper Project: Relevance: 799.87 Surge Copper Corp."
+      "source_id": "statcan-daily",
+      "title": "Natural gas supply and disposition, <span class=\"refper\">September 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "statcan-daily:1ee61cc9e7f7c428d23c",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Quarterly financial statistics for enterprises, <span class=\"refper\">third quarter 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "statcan-daily:e23d036b20b0cdcdebb0",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Refined petroleum products, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "statcan-daily:64154ee2df152995257f",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Residential and non-residential property assessment values, <span class=\"refper\">2025</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-23T19:17:41.839213Z",
+      "event_id": "statcan-daily:d3bc9d86fad827f26665",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Travel between Canada and other countries, <span class=\"refper\">September 2026</span>"
     }
   ],
-  "generated_at": "2026-12-23T07:18:30.853221+00:00",
-  "run_id": "20261223T071830Z-c77f5838",
+  "generated_at": "2026-12-23T19:17:41.839213+00:00",
+  "run_id": "20261223T191741Z-759d91ec",
   "schema_version": "1.0"
 }
