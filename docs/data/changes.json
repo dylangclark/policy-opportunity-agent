@@ -1,18 +1,265 @@
 {
   "changes": [
     {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-24T07:16:53.396910Z",
-      "event_id": "bcuc-proceedings:53a56dd49f31bb98f1eb",
+      "change_type": "changed",
+      "changed_fields": [
+        "description",
+        "published_at",
+        "content_hash"
+      ],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "fiscal-monitor:39a8db5513fa84d5397f",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — A-3: BCUC supplemental information list to CEMP"
+      "source_id": "fiscal-monitor",
+      "title": "Fiscal Monitor publication page changed"
     },
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-24T07:16:53.396910Z",
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "bc-regulations:7618acfd0131cf77b5d0",
+      "schema_version": "1.0",
+      "source_id": "bc-regulations",
+      "title": "473/2026 Amends B.C. Reg. 304/2010 — Port Land Valuation Regulation 176/2026 December 18, 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "bc-regulations:ffb3a736e95b58426cb1",
+      "schema_version": "1.0",
+      "source_id": "bc-regulations",
+      "title": "474/2026 Amends B.C. Reg. 236/2017 — Restricted-Use Property Valuation Regulation 177/2026 December 18, 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "bc-regulations:a12698386429efc77fb3",
+      "schema_version": "1.0",
+      "source_id": "bc-regulations",
+      "title": "475/2026 Repeals B.C. Reg. 234/2012 — British Columbia's Energy Objectives Regulation Enacts British Columbia’s Energy Objectives Regulation 178/2026 December 18, 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "bc-regulations:6d9923eada89c5eb2d45",
+      "schema_version": "1.0",
+      "source_id": "bc-regulations",
+      "title": "476/2026 Amends B.C. Regs. 245/2025 — Restricted Insurance Agent Licence Regulation 246/2025 179/2026 December 18, 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "bc-regulations:9b9bfd4d6decb9367d64",
+      "schema_version": "1.0",
+      "source_id": "bc-regulations",
+      "title": "477/2026 Amends B.C. Reg. 309/2010 — Eligible Port Property Designation Regulation 180/2026 December 18, 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "bc-regulations:44799babab3fc0a8add3",
+      "schema_version": "1.0",
+      "source_id": "bc-regulations",
+      "title": "478/2026 Amends B.C. Reg. 93/2013 — Designated Accommodation Area Tax Regulation, parts effective January 1, February 1, and April 1, 2027 181/2026 December 18, 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "bc-regulations:f94a5805b2ce6be4347c",
+      "schema_version": "1.0",
+      "source_id": "bc-regulations",
+      "title": "479/2026 Amends B.C. Reg. 158/2003 — Designated Institutions Regulation 182/2026 December 18, 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "bc-regulations:5e83701608c1aff271c3",
+      "schema_version": "1.0",
+      "source_id": "bc-regulations",
+      "title": "British Columbia Assessment Authority Amends B.C. Reg. 203/86 — Railway and Pipeline Corporations Valuation Regulation 185/2026 December 18, 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "bc-regulations:2714b38700ceba70c24c",
+      "schema_version": "1.0",
+      "source_id": "bc-regulations",
+      "title": "British Columbia Assessment Authority Amends B.C. Reg. 217/86 — Electrical Power Corporations Valuation Regulation 183/2026 December 18, 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "bc-regulations:7ad8767035cdf0d805e8",
+      "schema_version": "1.0",
+      "source_id": "bc-regulations",
+      "title": "British Columbia Assessment Authority Amends B.C. Reg. 218/86 — Railway, Pipeline, Electric Power and Telecommunications Corporation Rights of Way Valuation Regulation 186/2026 December 18, 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "bc-regulations:36f5b5a8df6b4bd6df3a",
+      "schema_version": "1.0",
+      "source_id": "bc-regulations",
+      "title": "British Columbia Assessment Authority Amends B.C. Reg. 226/86 — Telecommunications Corporations Valuation Regulation 187/2026 December 18, 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "bc-regulations:fdc3eb065393d6a9701d",
+      "schema_version": "1.0",
+      "source_id": "bc-regulations",
+      "title": "British Columbia Assessment Authority Amends B.C. Reg. 90/2000 — Managed Forest Land and Cut Timber Values Regulation 184/2026 December 18, 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "bc-regulations:fdecb3d2d332bebf64eb",
+      "schema_version": "1.0",
+      "source_id": "bc-regulations",
+      "title": "British Columbia Securities Commission Amends, effective December 29, 2026, B.C. Regs. 58/2008 — Multilateral Instrument 11-102 Passport System 223/2021 — National Instrument 52-112 Non-GAAP and Other Financial Measures Disclosure 175/2026 December 18, 2026"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "boc-upcoming:7917e51192dfcd838aa7",
+      "schema_version": "1.0",
+      "source_id": "boc-upcoming",
+      "title": "Interest Rate Announcement"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "gazette-part-i:d2325075a5b4b3ea58d2",
+      "schema_version": "1.0",
+      "source_id": "gazette-part-i",
+      "title": "Canada Gazette - Part I, December 19, 2026, volume 160, number 51"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "gazette-part-i:40ede668a1fc1f0c1403",
+      "schema_version": "1.0",
+      "source_id": "gazette-part-i",
+      "title": "Canada Gazette - Part I, December 26, 2026, volume 160, number 52"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "iaac-major-projects:346aca0d32b2b6ba5e49",
+      "schema_version": "1.0",
+      "source_id": "iaac-major-projects",
+      "title": "Berg Copper Project: Relevance: 799.65 Surge Copper Corp."
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "statcan-daily:0496bd408ca7e99c99d0",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Energy statistics, <span class=\"refper\">October 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "statcan-daily:5472dad662a0279f883e",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Freight Rail Services Price Index, <span class=\"refper\">December 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "statcan-daily:4cde440068c4743aa166",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Oilseed crushing statistics, <span class=\"refper\">November 2026</span>"
+    },
+    {
+      "change_type": "new",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "statcan-daily:a61e71e19b6a3ffa195e",
+      "schema_version": "1.0",
+      "source_id": "statcan-daily",
+      "title": "Wholesale trade: Advance indicator, <span class=\"refper\">November 2026</span>"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "boc-speeches:914ff464f39a3a4f0647",
+      "schema_version": "1.0",
+      "source_id": "boc-speeches",
+      "title": "Canada’s monetary policy framework: A trusted anchor in uncertain waters"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "boc-speeches:724ce0beb1c0b19b0430",
+      "schema_version": "1.0",
+      "source_id": "boc-speeches",
+      "title": "Keeping inflation low and stable in an uncertain world"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "boc-speeches:d516bbac4ff99f2ffb78",
+      "schema_version": "1.0",
+      "source_id": "boc-speeches",
+      "title": "Media Availability: Economic Club of Canada"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "boc-speeches:9ace8ef39c54844bf0bd",
+      "schema_version": "1.0",
+      "source_id": "boc-speeches",
+      "title": "Speech: Economic Club of Canada"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "boc-upcoming:a8c11261649e7e16aaef",
+      "schema_version": "1.0",
+      "source_id": "boc-upcoming",
+      "title": "Publication: Summary of Deliberations"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "gazette-part-i:d60b497edaaa49636688",
+      "schema_version": "1.0",
+      "source_id": "gazette-part-i",
+      "title": "Canada Gazette - Part I, November 7, 2026, volume 160, number 45"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-24T19:23:48.886330Z",
       "event_id": "iaac-major-projects:374d16a65b95c9d507a0",
       "schema_version": "1.0",
       "source_id": "iaac-major-projects",
@@ -21,113 +268,68 @@
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-24T07:16:53.396910Z",
-      "event_id": "bcuc-deadlines:675fc723dd0ff5fd1ed2",
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "statcan-daily:ff46187a1d0e1b7539c8",
       "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "Creative Energy — Mount Pleasant 2027 to 2029 Rates for the District Cooling System — BCUC supplemental information list to CEMP"
+      "source_id": "statcan-daily",
+      "title": "Farm cash receipts, <span class=\"refper\">January to September 2026</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-24T07:16:53.396910Z",
-      "event_id": "bcuc-proceedings:aad521b27e8fe5b6608f",
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "statcan-daily:6e6640025e177e87827a",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — B-1-4: PUBLIC – BC Hydro submitting Errata No. 2 to the application"
+      "source_id": "statcan-daily",
+      "title": "Farm income, <span class=\"refper\">2025 (revised data)</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-24T07:16:53.396910Z",
-      "event_id": "bcuc-proceedings:bcd2b84b4ba8c6c27c73",
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "statcan-daily:9bb7d037603159d9fc07",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — B-1-5: CONFIDENTIAL – BC Hydro submitting Errata No. 2 to the application"
+      "source_id": "statcan-daily",
+      "title": "New demographic document: Changes in the regional distribution of new immigrants within Canadian provinces, <span class=\"refper\">2001/2002 to 2024/2025</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-24T07:16:53.396910Z",
-      "event_id": "bcuc-proceedings:e92a49e101288081d689",
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "statcan-daily:979367dae220971eba0d",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — B-4-1: CONFIDENTIAL – BC Hydro submitting response to BCUC Information Request No. 1"
+      "source_id": "statcan-daily",
+      "title": "Oilseed crushing statistics, <span class=\"refper\">October 2026</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-24T07:16:53.396910Z",
-      "event_id": "bcuc-proceedings:df0f94fffa74deb01c9e",
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "statcan-daily:9ace1ad01a246169e0ad",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — B-4: PUBLIC – BC Hydro submitting response to BCUC Information Request No. 1"
+      "source_id": "statcan-daily",
+      "title": "Urban public transit, <span class=\"refper\">September 2026</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-24T07:16:53.396910Z",
-      "event_id": "bcuc-proceedings:eec7a0a21d10d0c7a0f3",
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "statcan-daily:7af68fb13d4ed2af6229",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — B-5: CONFIDENTIAL – BC Hydro submitting response to Confidential BCUC Information Request No. 1"
+      "source_id": "statcan-daily",
+      "title": "Use of prescription medications by Canadians, <span class=\"refper\">2022 to 2024</span>"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-24T07:16:53.396910Z",
-      "event_id": "bcuc-proceedings:0f67dfa3e3364681a8db",
+      "detected_at": "2026-12-24T19:23:48.886330Z",
+      "event_id": "statcan-key-indicators:e738468976405fe765d6",
       "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — B-6-1: CONFIDENTIAL – BC Hydro submitting response to Intervener Information Request No. 1"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-24T07:16:53.396910Z",
-      "event_id": "bcuc-proceedings:0c2f7fe8a79c1987bd15",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "BC Hydro CPCN for the Mica Units 1 and 2 Turbine Upgrade — B-6: PUBLIC – BC Hydro submitting response to Intervener Information Request No. 1"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-24T07:16:53.396910Z",
-      "event_id": "bcuc-proceedings:cd0826109183ac3cff99",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — BCUC supplemental information list to CEMP"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-24T07:16:53.396910Z",
-      "event_id": "bcuc-proceedings:2737f30aada69bc9c7d1",
-      "schema_version": "1.0",
-      "source_id": "bcuc-proceedings",
-      "title": "PNG West Metering Infrastructure Replacement and AMR Expenditures — A-5: Order G-250-26 amending the regulatory timetable"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-24T07:16:53.396910Z",
-      "event_id": "iaac-major-projects:1645c93566a8b9a595ac",
-      "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Berg Copper Project: Relevance: 799.76 Surge Copper Corp."
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-24T07:16:53.396910Z",
-      "event_id": "iaac-major-projects:d519773c1015e53b2a68",
-      "schema_version": "1.0",
-      "source_id": "iaac-major-projects",
-      "title": "Crawford Nickel Project: — To support federal permitting coordination for the Crawford Nickel Project, the Government of Canada has posted the detailed permitting plan."
+      "source_id": "statcan-key-indicators",
+      "title": "Canada's international investment position"
     }
   ],
-  "generated_at": "2026-12-24T07:16:53.396910+00:00",
-  "run_id": "20261224T071653Z-4dc4d7d7",
+  "generated_at": "2026-12-24T19:23:48.886330+00:00",
+  "run_id": "20261224T192348Z-3d89a6c9",
   "schema_version": "1.0"
 }
