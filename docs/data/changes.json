@@ -3,23 +3,23 @@
     {
       "change_type": "new",
       "changed_fields": [],
-      "detected_at": "2026-12-25T07:22:20.075904Z",
-      "event_id": "iaac-major-projects:f7b8aa57b4aa9070c7b1",
+      "detected_at": "2026-12-25T19:23:53.973823Z",
+      "event_id": "iaac-major-projects:931b3bb797edf3e632fb",
       "schema_version": "1.0",
       "source_id": "iaac-major-projects",
-      "title": "Berg Copper Project: Relevance: 799.59 Surge Copper Corp."
+      "title": "Berg Copper Project: Relevance: 799.54 Surge Copper Corp."
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-25T07:22:20.075904Z",
-      "event_id": "iaac-major-projects:346aca0d32b2b6ba5e49",
+      "detected_at": "2026-12-25T19:23:53.973823Z",
+      "event_id": "iaac-major-projects:f7b8aa57b4aa9070c7b1",
       "schema_version": "1.0",
       "source_id": "iaac-major-projects",
-      "title": "Berg Copper Project: Relevance: 799.65 Surge Copper Corp."
+      "title": "Berg Copper Project: Relevance: 799.59 Surge Copper Corp."
     }
   ],
-  "generated_at": "2026-12-25T07:22:20.075904+00:00",
-  "run_id": "20261225T072220Z-7b002758",
+  "generated_at": "2026-12-25T19:23:53.973823+00:00",
+  "run_id": "20261225T192353Z-dc8b695a",
   "schema_version": "1.0"
 }

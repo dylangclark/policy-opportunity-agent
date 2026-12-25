@@ -10,40 +10,40 @@
       "bytes": 810,
       "count": 2,
       "path": "changes.json",
-      "sha256": "3405d60b5e09368c3a35bc58acb5509b685340d8f43b28ec1a8c59d890968474"
+      "sha256": "e2fb5570cdd04058bb2607558cc8da5b58652fef3923dac1148e92147f7c1b68"
     },
     "events": {
       "bytes": 1102482,
       "count": 708,
       "path": "events.json",
-      "sha256": "63d05614dbcc93a08a22ab465938f9080ba704d336e69616686da72a2c8e8bb6"
+      "sha256": "7433b6132b117d7480314763e7df4ff4d7a9ea28de388e843d81a99ce8ac5a7b"
     },
     "heartbeat": {
       "bytes": 248,
       "path": "heartbeat.json",
-      "sha256": "ba91c6cb12e9a7de85f686da8a220071ea6ef05d70d8ba15249ae848df174f15"
+      "sha256": "4285264567355ec762fe8615d3f12fe94227cb88bfcfb00c5112cb548a74ba56"
     },
     "opportunities": {
-      "bytes": 1040362,
+      "bytes": 1039291,
       "count": 548,
       "path": "opportunities.json",
-      "sha256": "f2680e3558ac4028c0a7574577c7e1662fc87605172aa81bbc07bb629e29ac2b"
+      "sha256": "f3cc1504bc671679347666dde9a15bed3b5f2965c7808a3696e6303468296a38"
     },
     "source_status": {
       "bytes": 15615,
       "count": 31,
       "path": "source-status.json",
-      "sha256": "997e5d97696d63646cc9700254e162a932d93ae8d5f55d1bb7d4358251102d89"
+      "sha256": "a56e0a91a2a1cf46c5218b87301019977d043185719d62217d09186b13a69f37"
     }
   },
-  "generated_at": "2026-12-25T07:22:20.075904Z",
+  "generated_at": "2026-12-25T19:23:53.973823Z",
   "horizons": {
     "execution_days": 14,
     "lookback_days": 14,
     "preparation_days": 30,
     "scouting_days": 90
   },
-  "run_id": "20261225T072220Z-7b002758",
+  "run_id": "20261225T192353Z-dc8b695a",
   "schema_version": "1.0",
   "source_summary": {
     "disabled": 3,
