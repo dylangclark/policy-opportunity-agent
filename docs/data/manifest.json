@@ -1,54 +1,54 @@
 {
   "counts": {
-    "changes": 3,
+    "changes": 0,
     "events": 703,
     "opportunities": 547,
     "sources": 31
   },
   "files": {
     "changes": {
-      "bytes": 1328,
-      "count": 3,
+      "bytes": 142,
+      "count": 0,
       "path": "changes.json",
-      "sha256": "66fc31f9c0ad33ca26836939ef7f831e6c9d9ac7c031f61291fb3fa96befab39"
+      "sha256": "5d4f851bb2edd59e07cf0e57d923fb272751ac70cfdf5ee5348b7b79336cac78"
     },
     "events": {
       "bytes": 1094796,
       "count": 703,
       "path": "events.json",
-      "sha256": "ed5764211ee4589cef221bd339d94a3b90b0bff41d3c32971e4b91f5f0c93966"
+      "sha256": "43040968611af584d16c280cdcc20bff88d2d47a1259cc73dbfc0a14504af57c"
     },
     "heartbeat": {
       "bytes": 248,
       "path": "heartbeat.json",
-      "sha256": "7e75baf724856e8325d9dbd47191e1984806b0bc32eb6bb5d9d6a90858ceb0de"
+      "sha256": "ea618515ff537d2eec4c0ac27e973bc0475f9f86672411aba9a916b10b56837f"
     },
     "opportunities": {
-      "bytes": 1037518,
+      "bytes": 1037383,
       "count": 547,
       "path": "opportunities.json",
-      "sha256": "ba20070ceed1ba10c8a2fdf1a21e3d9b83992877d039b79f88c2305d181a6297"
+      "sha256": "cfde35368a9e9bded3ee706799dfd1385f7c19895c112b4110acf137efdb03d3"
     },
     "source_status": {
-      "bytes": 15860,
+      "bytes": 15870,
       "count": 31,
       "path": "source-status.json",
-      "sha256": "5a71384d4e1040d325dde1fb3f091108f151ae67d46bf6c5bfd1f90991fb78ce"
+      "sha256": "e988fadc9ea8c6dced7f1b72506e37a6bd61cde3548ed34a8569b4ae21eabfd1"
     }
   },
-  "generated_at": "2026-12-27T07:20:07.928803Z",
+  "generated_at": "2026-12-27T19:24:53.228810Z",
   "horizons": {
     "execution_days": 14,
     "lookback_days": 14,
     "preparation_days": 30,
     "scouting_days": 90
   },
-  "run_id": "20261227T072007Z-6f142279",
+  "run_id": "20261227T192453Z-7473691d",
   "schema_version": "1.0",
   "source_summary": {
     "disabled": 3,
-    "not_modified": 8,
-    "ok": 17,
+    "not_modified": 9,
+    "ok": 16,
     "partial": 3
   },
   "status": "partial",
