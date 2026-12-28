@@ -1,6 +1,169 @@
 {
-  "changes": [],
-  "generated_at": "2026-12-27T19:24:53.228810+00:00",
-  "run_id": "20261227T192453Z-7473691d",
+  "changes": [
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-28T07:25:27.363679Z",
+      "event_id": "bcuc-anticipated:f936d23eb665235c0820",
+      "schema_version": "1.0",
+      "source_id": "bcuc-anticipated",
+      "title": "BC Hydro: 2025 Call for Power EPAs Application"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-28T07:25:27.363679Z",
+      "event_id": "bcuc-anticipated:f299fc12866c65cb83a0",
+      "schema_version": "1.0",
+      "source_id": "bcuc-anticipated",
+      "title": "BC Hydro: Brandywine Creek EPA Renewal"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-28T07:25:27.363679Z",
+      "event_id": "bcuc-anticipated:5464963d0296948e9f7e",
+      "schema_version": "1.0",
+      "source_id": "bcuc-anticipated",
+      "title": "BC Hydro: Lower Mainland Reactive Power Reinforcement Project"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-28T07:25:27.363679Z",
+      "event_id": "bcuc-anticipated:7dbbb8078a3dcc5171e9",
+      "schema_version": "1.0",
+      "source_id": "bcuc-anticipated",
+      "title": "BC Hydro: MRS Assessment Report No. 19"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-28T07:25:27.363679Z",
+      "event_id": "bcuc-anticipated:6886533b658f271eb9fc",
+      "schema_version": "1.0",
+      "source_id": "bcuc-anticipated",
+      "title": "BC Hydro: Tariff Supplement No. 6 Review and TS 96 Interim Transmission Interconnection Agreement"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-28T07:25:27.363679Z",
+      "event_id": "bcuc-anticipated:fcd6742c29a92e8f7c3c",
+      "schema_version": "1.0",
+      "source_id": "bcuc-anticipated",
+      "title": "BC Hydro: Walden North EPA Renewal"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-28T07:25:27.363679Z",
+      "event_id": "bcuc-anticipated:30cc631d67a1e99a3c41",
+      "schema_version": "1.0",
+      "source_id": "bcuc-anticipated",
+      "title": "Big White: Revenue Requirement and Rates Application"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-28T07:25:27.363679Z",
+      "event_id": "bcuc-anticipated:7db7a760e4e4a971b65c",
+      "schema_version": "1.0",
+      "source_id": "bcuc-anticipated",
+      "title": "Creative Energy Thompson Rivers: TRU Rates Application"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-28T07:25:27.363679Z",
+      "event_id": "bcuc-anticipated:9e7f4be20e20de1de269",
+      "schema_version": "1.0",
+      "source_id": "bcuc-anticipated",
+      "title": "Creative Energy Vancouver Platforms: General Terms of Service for Core TES"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-28T07:25:27.363679Z",
+      "event_id": "bcuc-anticipated:281e71fc4815644dab27",
+      "schema_version": "1.0",
+      "source_id": "bcuc-anticipated",
+      "title": "FAES: Application for Approval of Delta School District TES Cost of Service Rate for 2026/27"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-28T07:25:27.363679Z",
+      "event_id": "bcuc-anticipated:7b64c1f37cd17660710a",
+      "schema_version": "1.0",
+      "source_id": "bcuc-anticipated",
+      "title": "FAES: Thermal Energy Service (TES) Project CPCN Application"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-28T07:25:27.363679Z",
+      "event_id": "bcuc-anticipated:5ab2d45e48c4706035c2",
+      "schema_version": "1.0",
+      "source_id": "bcuc-anticipated",
+      "title": "FBC: South Slocan Spillway CPCN Application"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-28T07:25:27.363679Z",
+      "event_id": "bcuc-anticipated:b96abcc8dd2f640c4c68",
+      "schema_version": "1.0",
+      "source_id": "bcuc-anticipated",
+      "title": "FEI: Mains Extension Test Review"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-28T07:25:27.363679Z",
+      "event_id": "bcuc-anticipated:bfac3ccbdae07a1bbd06",
+      "schema_version": "1.0",
+      "source_id": "bcuc-anticipated",
+      "title": "Nelson Hydro: Application for Certificate of Public Convenience and Necessity regarding Advanced Metering Infrastructure (AMI)"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-28T07:25:27.363679Z",
+      "event_id": "bcuc-anticipated:d0310f14c741ddbffabd",
+      "schema_version": "1.0",
+      "source_id": "bcuc-anticipated",
+      "title": "PNG West: Application for Automated Meter Reading (AMR)"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-28T07:25:27.363679Z",
+      "event_id": "bcuc-anticipated:8dce65d2bef7df3cbf56",
+      "schema_version": "1.0",
+      "source_id": "bcuc-anticipated",
+      "title": "PNG(NE): Dawson Creek High Pressure Supply CPCN Application"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-28T07:25:27.363679Z",
+      "event_id": "finance-canada-news:12f26c435749dc84afff",
+      "schema_version": "1.0",
+      "source_id": "finance-canada-news",
+      "title": "Government of Canada adjusts the taxable value threshold for zero-emission vehicles"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-28T07:25:27.363679Z",
+      "event_id": "finance-canada-news:2efe740277709c85b763",
+      "schema_version": "1.0",
+      "source_id": "finance-canada-news",
+      "title": "Minister Champagne in Toronto to highlight Budget 2026"
+    }
+  ],
+  "generated_at": "2026-12-28T07:25:27.363679+00:00",
+  "run_id": "20261228T072527Z-d9a4a9e2",
   "schema_version": "1.0"
 }
