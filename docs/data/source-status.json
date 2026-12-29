@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T07:24:11.835876+00:00",
-  "run_id": "20261229T072411Z-4f4f5c62",
+  "generated_at": "2026-12-29T19:20:40.723173+00:00",
+  "run_id": "20261229T192040Z-8819bac7",
   "schema_version": "1.0",
   "sources": [
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "rss",
       "event_count": 10,
       "http_status": 200,
@@ -18,21 +18,21 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "rss",
-      "event_count": 0,
-      "http_status": 304,
-      "retained_previous_count": 3,
+      "event_count": 3,
+      "http_status": 200,
+      "retained_previous_count": 0,
       "schema_version": "1.0",
       "source_id": "boc-press-releases",
       "source_name": "Bank of Canada press releases",
       "stale": false,
-      "status": "not_modified",
+      "status": "ok",
       "url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "rss",
       "event_count": 6,
       "http_status": 200,
@@ -46,7 +46,7 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "statcan_schedule",
       "event_count": 0,
       "http_status": 304,
@@ -60,7 +60,7 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "rss",
       "event_count": 0,
       "http_status": 304,
@@ -74,7 +74,7 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "bcuc_anticipated_pdf",
       "event_count": 45,
       "http_status": 200,
@@ -88,9 +88,9 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "bcuc_deadlines",
-      "event_count": 51,
+      "event_count": 50,
       "http_status": 200,
       "retained_previous_count": 0,
       "schema_version": "1.0",
@@ -102,9 +102,9 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "bcuc_proceedings",
-      "event_count": 125,
+      "event_count": 117,
       "http_status": 200,
       "retained_previous_count": 0,
       "schema_version": "1.0",
@@ -122,7 +122,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "rss",
       "event_count": 100,
       "http_status": 200,
@@ -136,7 +136,7 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "rss",
       "event_count": 100,
       "http_status": 200,
@@ -150,7 +150,7 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "rss",
       "event_count": 0,
       "http_status": 304,
@@ -164,7 +164,7 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "rss",
       "event_count": 0,
       "http_status": 304,
@@ -178,7 +178,7 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "rss",
       "event_count": 0,
       "http_status": 304,
@@ -192,7 +192,7 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "federal_consultations",
       "event_count": 0,
       "http_status": 200,
@@ -206,7 +206,7 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "govtogether",
       "event_count": 52,
       "http_status": 200,
@@ -220,21 +220,21 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "bc_laws_regulations",
-      "event_count": 0,
-      "http_status": 304,
-      "retained_previous_count": 29,
+      "event_count": 29,
+      "http_status": 200,
+      "retained_previous_count": 0,
       "schema_version": "1.0",
       "source_id": "bc-regulations",
       "source_name": "B.C. Regulations Bulletin",
       "stale": false,
-      "status": "not_modified",
+      "status": "ok",
       "url": "https://www.bclaws.gov.bc.ca/civix/document/id/regulationbulletin/regulationbulletin/2026cumulati",
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "house_committees",
       "event_count": 0,
       "http_status": 200,
@@ -250,7 +250,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "html_date_list",
       "event_count": 10,
       "http_status": 200,
@@ -264,7 +264,7 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "bc_legislature_calendar",
       "event_count": 24,
       "http_status": 200,
@@ -278,7 +278,7 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "html_date_list",
       "event_count": 0,
       "retained_previous_count": 0,
@@ -291,9 +291,9 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "rss",
-      "event_count": 27,
+      "event_count": 26,
       "http_status": 200,
       "retained_previous_count": 0,
       "schema_version": "1.0",
@@ -305,7 +305,7 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "rss",
       "event_count": 2,
       "http_status": 200,
@@ -319,7 +319,7 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "page_watch",
       "event_count": 0,
       "retained_previous_count": 0,
@@ -332,7 +332,7 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "page_watch",
       "event_count": 0,
       "retained_previous_count": 0,
@@ -345,7 +345,7 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "page_watch",
       "event_count": 0,
       "http_status": 200,
@@ -359,7 +359,7 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "page_watch",
       "event_count": 0,
       "http_status": 304,
@@ -373,9 +373,9 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "bc_orders",
-      "event_count": 41,
+      "event_count": 62,
       "http_status": 200,
       "retained_previous_count": 0,
       "schema_version": "1.0",
@@ -387,7 +387,7 @@
       "warnings": []
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "federal_regulatory_plans",
       "event_count": 1,
       "http_status": 200,
@@ -403,7 +403,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "bc_eao_milestones",
       "event_count": 0,
       "http_status": 200,
@@ -419,7 +419,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "iaac_milestones",
       "event_count": 0,
       "http_status": 200,
@@ -436,7 +436,7 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T07:24:11.835876Z",
+      "checked_at": "2026-12-29T19:20:40.723173Z",
       "collector": "house_committee_reports",
       "event_count": 61,
       "http_status": 200,
