@@ -1,49 +1,49 @@
 {
   "counts": {
-    "changes": 55,
-    "events": 692,
-    "opportunities": 569,
+    "changes": 28,
+    "events": 694,
+    "opportunities": 570,
     "sources": 31
   },
   "files": {
     "changes": {
-      "bytes": 21952,
-      "count": 55,
+      "bytes": 9851,
+      "count": 28,
       "path": "changes.json",
-      "sha256": "b6aa40c97fb4b9f9531a15f77b8ea573f4e184abd46e777fb56f473b22a6212d"
+      "sha256": "bf5fe89dec229f9b9da5aec689a25154343328c0ea0a2d36d2e2bea7d4c73ac3"
     },
     "events": {
-      "bytes": 1081797,
-      "count": 692,
+      "bytes": 1084940,
+      "count": 694,
       "path": "events.json",
-      "sha256": "751ea38ba4809011e3549bce0863ee47aea54965190c232df2cce75132cdd54c"
+      "sha256": "35a6febc6a8ef38b28619bf42f3e720ff7ac3ee55cfbda030328caeedaffaa03"
     },
     "heartbeat": {
       "bytes": 248,
       "path": "heartbeat.json",
-      "sha256": "9ff988a384d22782a8876f7aa5c5fec4ce2e977c5b04950adc773094c681cfc3"
+      "sha256": "6066392acc4a876037a92aae1651b0a9d8054dcee45c35f35a28d00dfdce149c"
     },
     "opportunities": {
-      "bytes": 1078726,
-      "count": 569,
+      "bytes": 1078578,
+      "count": 570,
       "path": "opportunities.json",
-      "sha256": "a8eed5d058905fed830a9958b779205f05013a286575e6fada4b5b738e8438c1"
+      "sha256": "9eea150cb36d9996ab5e2598ce5a55e8479ceef00483d91bb7c247302262b8cd"
     },
     "source_status": {
       "bytes": 15850,
       "count": 31,
       "path": "source-status.json",
-      "sha256": "14cb27a18be5977964d6bba996110337927c94cfee9af45cdc837544081a6a5d"
+      "sha256": "2c1ae76021dea6b584ddfcd7df69b511db44a46cdb5566c99d301794843dddaf"
     }
   },
-  "generated_at": "2026-12-29T19:20:40.723173Z",
+  "generated_at": "2026-12-30T07:17:23.640508Z",
   "horizons": {
     "execution_days": 14,
     "lookback_days": 14,
     "preparation_days": 30,
     "scouting_days": 90
   },
-  "run_id": "20261229T192040Z-8819bac7",
+  "run_id": "20261230T071723Z-f57e27d3",
   "schema_version": "1.0",
   "source_summary": {
     "disabled": 3,
