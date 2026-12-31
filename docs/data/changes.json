@@ -1,367 +1,61 @@
 {
   "changes": [
     {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:592c329a77d14ec3fb34",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "Budget Day"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:c153485ed14349705528",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:ba9a5cca53810653f6f0",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:9e5bbea00dbad047dd10",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:5b701e3a4650a7692f6e",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:ce32752e5406a5994fe5",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:d6f0d5805352f59d28b1",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:7ee113ae5b6a07d7a883",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:38e2d9f650dcfb7111e3",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:a25c8c082dca7682e95b",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:9d7e2fe9af96a224f579",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:349fedcdb291cd1d921b",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:cd57d84e428022e2a67e",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:0d975eb535b9e814d95c",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:f8886c32d32c9d658b60",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:af96fbf6182e3f8ec55f",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:02dd110cbe258a917abf",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:b19726ba2502d2237d03",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:332b25aaa72fa7c0738f",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:bfa765a920584a508492",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:14435d55039ec3fc950c",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:b67a257f17d9e4042d30",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:3cbb650d7f165156c800",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "In Session"
-    },
-    {
-      "change_type": "changed",
-      "changed_fields": [
-        "source_url",
-        "content_hash"
-      ],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bc-legislature-calendar:92e027ba416adb43fd30",
-      "schema_version": "1.0",
-      "source_id": "bc-legislature-calendar",
-      "title": "Speech from the Throne"
-    },
-    {
-      "change_type": "new",
+      "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "gazette-part-ii:ece85ee9ae4c9a17d1ed",
+      "detected_at": "2026-12-31T07:22:07.014901Z",
+      "event_id": "bc-legal-orders:bf7f2f004ac97ae71519",
       "schema_version": "1.0",
-      "source_id": "gazette-part-ii",
-      "title": "Canada Gazette - Part II, December 16, 2026, volume 160, number 25"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "gazette-part-ii:d1efe438c8634c211f46",
-      "schema_version": "1.0",
-      "source_id": "gazette-part-ii",
-      "title": "Canada Gazette - Part II, December 30, 2026, volume 160, number 26"
-    },
-    {
-      "change_type": "new",
-      "changed_fields": [],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "gazette-part-iii:db45203e24e35fde686b",
-      "schema_version": "1.0",
-      "source_id": "gazette-part-iii",
-      "title": "Canada Gazette — Part III, volume 49, number 1"
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 411: Passenger Transportation, s. 6 Effective October 1, 2026, Patricia Ellen Bood is designated as acting chair of the Passenger Transportation Board for a term ending January 31, 2..."
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bcuc-deadlines:2788e40f248d2a161eaa",
-      "schema_version": "1.0",
-      "source_id": "bcuc-deadlines",
-      "title": "Creative Energy — Mount Pleasant 2027 to 2029 Rates for the District Cooling System — CEMP public notice of application"
-    },
-    {
-      "change_type": "removed",
-      "changed_fields": [],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "bcuc-proceedings:da5a2fce6703d9d58a66",
+      "detected_at": "2026-12-31T07:22:07.014901Z",
+      "event_id": "bcuc-proceedings:3d3ca1e7e485c8ec1bb8",
       "schema_version": "1.0",
       "source_id": "bcuc-proceedings",
-      "title": "Creative Energy Mount Pleasant 2027 to 2029 Rates for the DCS — CEMP public notice of application"
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — B-1-1: CONFIDENTIAL - Oakridge Energy submitting Appendix D to the Application"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "gazette-part-ii:9604dcf3116e65210326",
+      "detected_at": "2026-12-31T07:22:07.014901Z",
+      "event_id": "bcuc-proceedings:29eed838cd13fd4b4e94",
       "schema_version": "1.0",
-      "source_id": "gazette-part-ii",
-      "title": "Canada Gazette - Consolidated Index of Statutory Instruments (January 1, 1955 to June 30, 2026)"
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — B-1-2: CONFIDENTIAL - Oakridge Energy submitting Appendix G to the Application"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "gazette-part-ii:28cdf7d47e72bb443f84",
+      "detected_at": "2026-12-31T07:22:07.014901Z",
+      "event_id": "bcuc-proceedings:0dd05e4ac2d705d843d8",
       "schema_version": "1.0",
-      "source_id": "gazette-part-ii",
-      "title": "Canada Gazette - Part II, September 23, 2026, volume 160, number 19"
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — B-1-3: CONFIDENTIAL - Oakridge Energy submitting Appendix H to the Application"
     },
     {
       "change_type": "removed",
       "changed_fields": [],
-      "detected_at": "2026-12-30T19:19:36.122101Z",
-      "event_id": "gazette-part-ii:670e9fd8f80056ae9b87",
+      "detected_at": "2026-12-31T07:22:07.014901Z",
+      "event_id": "bcuc-proceedings:0532b815b1bb96e35bfb",
       "schema_version": "1.0",
-      "source_id": "gazette-part-ii",
-      "title": "Canada Gazette - Part II, September 9, 2026, volume 160, number 18"
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — B-1-4: CONFIDENTIAL - Oakridge Energy submitting Financial Model Excel"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2026-12-31T07:22:07.014901Z",
+      "event_id": "bcuc-proceedings:aaff854415109451f4cd",
+      "schema_version": "1.0",
+      "source_id": "bcuc-proceedings",
+      "title": "Oakridge Energy 2027 to 2029 Revenue Requirements and Rates — B-1: PUBLIC - OAKRIDGE ENERGY LIMITED PARTNERSHIP (OAKRIDGE ENERGY) - 2027-2029 Delivery Revenue Requirements and Rates Application"
     }
   ],
-  "generated_at": "2026-12-30T19:19:36.122101+00:00",
-  "run_id": "20261230T191936Z-c44527c7",
+  "generated_at": "2026-12-31T07:22:07.014901+00:00",
+  "run_id": "20261231T072207Z-9a11024b",
   "schema_version": "1.0"
 }
