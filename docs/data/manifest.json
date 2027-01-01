@@ -1,55 +1,55 @@
 {
   "counts": {
-    "changes": 51,
+    "changes": 0,
     "events": 679,
-    "opportunities": 549,
+    "opportunities": 524,
     "sources": 31
   },
   "files": {
     "changes": {
-      "bytes": 19029,
-      "count": 51,
+      "bytes": 142,
+      "count": 0,
       "path": "changes.json",
-      "sha256": "ada0284178cf7ffa662e1db3fadf7a47b568f5d7379c70f4892dfe5447cf357c"
+      "sha256": "3fab2aa04ed2acb371dd4a5adcc483e76f5d84dbe6c308f66c9ea4b258031a12"
     },
     "events": {
       "bytes": 1061944,
       "count": 679,
       "path": "events.json",
-      "sha256": "8bc4a8715143c4efdcac982e1a7b3483d2ac88ad2d0e4a5b1bf7796ec52e6b8b"
+      "sha256": "51ccb5bc92578cc4b26b9656fa0399254bd22c1e05636b04adb8f763e7150de3"
     },
     "heartbeat": {
       "bytes": 265,
       "path": "heartbeat.json",
-      "sha256": "03751242d260d1b4c0f04837d301632848bdc02ec3377802c7cb099a3fecb25c"
+      "sha256": "5488b14b40145095a89b139ade80f315c0dd6605b51dc3bc254d765bb5e92d76"
     },
     "opportunities": {
-      "bytes": 1036146,
-      "count": 549,
+      "bytes": 989455,
+      "count": 524,
       "path": "opportunities.json",
-      "sha256": "aefe12c23f02dbbd93b566d23394160ea3679d67644c96bfafce2fffee232070"
+      "sha256": "7dfafdd8dc2071301ca109373a9cc2e4b03b60b5dd20823971c7ac5f670a3749"
     },
     "source_status": {
-      "bytes": 16101,
+      "bytes": 16081,
       "count": 31,
       "path": "source-status.json",
-      "sha256": "66a362d450c517828c579bb029ddc8f6789c064a8e9357ff1baffd082ae0a563"
+      "sha256": "739eec07128f173b97ba23880c3e208e53dc4a7f2261a13fd7063c7d515a29a2"
     }
   },
-  "generated_at": "2027-01-01T07:22:52.789391Z",
+  "generated_at": "2027-01-01T19:22:38.958158Z",
   "horizons": {
     "execution_days": 14,
     "lookback_days": 14,
     "preparation_days": 30,
     "scouting_days": 90
   },
-  "run_id": "20270101T072252Z-b78c0c31",
+  "run_id": "20270101T192238Z-8b425e65",
   "schema_version": "1.0",
   "source_summary": {
     "disabled": 3,
     "failed": 1,
-    "not_modified": 9,
-    "ok": 15,
+    "not_modified": 7,
+    "ok": 17,
     "partial": 3
   },
   "status": "partial",
