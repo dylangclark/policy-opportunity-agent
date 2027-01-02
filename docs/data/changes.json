@@ -1,6 +1,135 @@
 {
-  "changes": [],
-  "generated_at": "2027-01-01T19:22:38.958158+00:00",
-  "run_id": "20270101T192238Z-8b425e65",
+  "changes": [
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "lifecycle",
+        "start_at",
+        "content_hash"
+      ],
+      "detected_at": "2027-01-02T07:19:14.845467Z",
+      "event_id": "bc-legal-orders:e180541d3c7a6f0b39b7",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Ministerial Order 403: EDUCATION AND CHILD CARE School, s. 168 (2) Effective January 1, 2027, the Required Areas of Learning in an Educational Program Order, MO 640/95, and the Graduation Program Orde..."
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "lifecycle",
+        "start_at",
+        "content_hash"
+      ],
+      "detected_at": "2027-01-02T07:19:14.845467Z",
+      "event_id": "bc-legal-orders:b07364103b4435be26ca",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 459: ENERGY, MINES AND PETROLEUM RESOURCES Petroleum and Natural Gas, ss. 73 and 80 Effective January 1, 2027, (a) the Petroleum and Natural Gas Royalty and Freehold Production Tax R..."
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "lifecycle",
+        "start_at",
+        "content_hash"
+      ],
+      "detected_at": "2027-01-02T07:19:14.845467Z",
+      "event_id": "bc-legal-orders:a5f50fe449cf380b4cec",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 460: ENERGY, MINES AND PETROLEUM RESOURCES Petroleum and Natural Gas, ss. 73 and 80 Effective January 1, 2027, (a) the Net Profit Royalty Regulation, B.C. Reg. 98/2008, is amended as..."
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "lifecycle",
+        "start_at",
+        "content_hash"
+      ],
+      "detected_at": "2027-01-02T07:19:14.845467Z",
+      "event_id": "bc-legal-orders:49396c833b665f25153c",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 478: FINANCE Provincial Sales Tax, s. 240 (a) effective January 1, 2027, the Designated Accommodation Area Tax Regulation, B.C. Reg. 93/2013, is amended as set out in Appendix 1, (b)..."
+    },
+    {
+      "change_type": "changed",
+      "changed_fields": [
+        "lifecycle",
+        "start_at",
+        "content_hash"
+      ],
+      "detected_at": "2027-01-02T07:19:14.845467Z",
+      "event_id": "bc-legal-orders:c85e5081944f5d752f7c",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 483: WATER, LAND AND NATURAL RESOURCE OPERATIONS Environment and Land Use, s. 7 Effective January 1, 2027, the Northeast District Cumulative Impacts (Treaty 8) Order No. 2 is made."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2027-01-02T07:19:14.845467Z",
+      "event_id": "bc-legal-orders:3cccb3b4093db72b25f4",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Ministerial Order 272: HOUSING AND MUNICIPAL AFFAIRS Local Government, s. 44 (6) Effective January 1, 2027, the jurisdiction for a street lighting service is transferred from the Regional District of..."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2027-01-02T07:19:14.845467Z",
+      "event_id": "bc-legal-orders:fa6cedb752585d137a70",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Ministerial Order 281: EMERGENCY MANAGEMENT AND CLIMATE READINESS Emergency and Disaster Management, s. 57 Effective January 1, 2027, the Northern Rockies Regional Municipality Risk Assessment and Eme..."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2027-01-02T07:19:14.845467Z",
+      "event_id": "bc-legal-orders:64d98d018cea4b3fe37e",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 186: EMERGENCY MANAGEMENT AND CLIMATE READINESS Animal Health, ss. 96 (3) and 98; Emergency and Disaster Management, ss. 164, 166, 167, 172, 173 and 209; Strata Property, s. 292 (2)..."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2027-01-02T07:19:14.845467Z",
+      "event_id": "bc-legal-orders:5f9579a73af2468a782f",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 302: FINANCE Home Owner Grant, s. 18 Effective January 1, 2027, the Home Owner Grant Regulation, B.C. Reg. 100/2002, is amended as set out in the Schedule."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2027-01-02T07:19:14.845467Z",
+      "event_id": "bc-legal-orders:4fcfbf9ae840b8c258f1",
+      "schema_version": "1.0",
+      "source_id": "bc-legal-orders",
+      "title": "B.C. Order in Council 55: WATER, LAND AND RESOURCE STEWARDSHIP Water Sustainability, ss. 116, 124, 127; Riparian Areas Protection, ss. 13 and 13.1 (a) The Water Sustainability Regulation, B.C. Reg. 36/20..."
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2027-01-02T07:19:14.845467Z",
+      "event_id": "finance-canada-news:ea3fd2d3e10dcb1647fc",
+      "schema_version": "1.0",
+      "source_id": "finance-canada-news",
+      "title": "Biographical Notes – Ellen Yifan Chen"
+    },
+    {
+      "change_type": "removed",
+      "changed_fields": [],
+      "detected_at": "2027-01-02T07:19:14.845467Z",
+      "event_id": "finance-canada-news:9d050f18ff6711ed5249",
+      "schema_version": "1.0",
+      "source_id": "finance-canada-news",
+      "title": "Biographical Notes – Francis A. Mensah"
+    }
+  ],
+  "generated_at": "2027-01-02T07:19:14.845467+00:00",
+  "run_id": "20270102T071914Z-368d88d2",
   "schema_version": "1.0"
 }
